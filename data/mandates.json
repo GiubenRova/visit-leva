@@ -1,0 +1,1163 @@
+[
+  {
+    "id": "m-41",
+    "governorId": "re-boz",
+    "number": 41,
+    "startDay": 3202,
+    "endDay": 3202,
+    "affiliation": "-",
+    "sourceAffiliation": "-"
+  },
+  {
+    "id": "m-42",
+    "governorId": "paolo-simone",
+    "number": 42,
+    "startDay": 3202,
+    "endDay": 3282,
+    "affiliation": "Sviluppo",
+    "sourceAffiliation": "Sviluppo"
+  },
+  {
+    "id": "m-43",
+    "governorId": "elio-tesini",
+    "number": 43,
+    "startDay": 3282,
+    "endDay": 3300,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-44",
+    "governorId": "gioele-vinnali",
+    "number": 44,
+    "startDay": 3300,
+    "endDay": 3350,
+    "affiliation": "Verdi",
+    "sourceAffiliation": "Verdi"
+  },
+  {
+    "id": "m-45",
+    "governorId": "ademo-ademi",
+    "number": 45,
+    "startDay": 3350,
+    "endDay": 3433,
+    "affiliation": "Sviluppo",
+    "sourceAffiliation": "Sviluppo"
+  },
+  {
+    "id": "m-46",
+    "governorId": "giustino-ademi",
+    "number": 46,
+    "startDay": 3433,
+    "endDay": 3435,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-47",
+    "governorId": "patrizio-morrissi",
+    "number": 47,
+    "startDay": 3435,
+    "endDay": 3450,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-48",
+    "governorId": "pal-vilagin",
+    "number": 48,
+    "startDay": 3450,
+    "endDay": 3459,
+    "affiliation": "Coloniali Svil.",
+    "sourceAffiliation": "Coloniali Svil."
+  },
+  {
+    "id": "m-49",
+    "governorId": "pal-kalcutin",
+    "number": 49,
+    "startDay": 3459,
+    "endDay": 3461,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-50",
+    "governorId": "gaetano-poppi",
+    "number": 50,
+    "startDay": 3461,
+    "endDay": 3500,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-51",
+    "governorId": "todd-tergi",
+    "number": 51,
+    "startDay": 3500,
+    "endDay": 3750,
+    "affiliation": "Sviluppo",
+    "sourceAffiliation": "Sviluppo"
+  },
+  {
+    "id": "m-52",
+    "governorId": "nero-necchis",
+    "number": 52,
+    "startDay": 3750,
+    "endDay": 3752,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-53",
+    "governorId": "fiorenzo-giganti",
+    "number": 53,
+    "startDay": 3752,
+    "endDay": 3762,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-54",
+    "governorId": "brianno-adami",
+    "number": 54,
+    "startDay": 3762,
+    "endDay": 3800,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-55",
+    "governorId": "gianni-eltoni",
+    "number": 55,
+    "startDay": 3800,
+    "endDay": null,
+    "affiliation": "Coloniali",
+    "sourceAffiliation": "Coloniali"
+  },
+  {
+    "id": "m-57",
+    "governorId": "bjorno-ulvausi",
+    "number": 57,
+    "startDay": 3810,
+    "endDay": 3816,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-58",
+    "governorId": "ozzo-sborni",
+    "number": 58,
+    "startDay": 3816,
+    "endDay": 3817,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-59",
+    "governorId": "gaudenzio-lori",
+    "number": 59,
+    "startDay": 3817,
+    "endDay": 3819,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-60",
+    "governorId": "stefano-breburi",
+    "number": 60,
+    "startDay": 3819,
+    "endDay": 3821,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-61",
+    "governorId": "fulgenzio-baresi",
+    "number": 61,
+    "startDay": 3821,
+    "endDay": 3826,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-62",
+    "governorId": "battista-sfilacci",
+    "number": 62,
+    "startDay": 3826,
+    "endDay": 3826,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-63",
+    "governorId": "filippo-belli",
+    "number": 63,
+    "startDay": 3826,
+    "endDay": 3826,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-64",
+    "governorId": "franco-draffetti",
+    "number": 64,
+    "startDay": 3826,
+    "endDay": 3828,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-65",
+    "governorId": "giorgio-risoni",
+    "number": 65,
+    "startDay": 3828,
+    "endDay": 3830,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-66",
+    "governorId": "abelardo-bianchi",
+    "number": 66,
+    "startDay": 3830,
+    "endDay": 3831,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-67",
+    "governorId": "vittorio-esterni",
+    "number": 67,
+    "startDay": 3831,
+    "endDay": 3845,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-68",
+    "governorId": "emilio-festoni",
+    "number": 68,
+    "startDay": 3845,
+    "endDay": 3847,
+    "affiliation": "Sviluppo",
+    "sourceAffiliation": "Sviluppo"
+  },
+  {
+    "id": "m-69",
+    "governorId": "gianni-strummeri",
+    "number": 69,
+    "startDay": 3847,
+    "endDay": 3847,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-70",
+    "governorId": "vittorio-del-progresso",
+    "number": 70,
+    "startDay": 3847,
+    "endDay": 3852,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-71",
+    "governorId": "vittorino-del-progresso",
+    "number": 71,
+    "startDay": 3852,
+    "endDay": 3856,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-72",
+    "governorId": "lucio-del-progresso",
+    "number": 72,
+    "startDay": 3856,
+    "endDay": 3857,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-73",
+    "governorId": "luciano-del-progresso",
+    "number": 73,
+    "startDay": 3857,
+    "endDay": 3857,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-74",
+    "governorId": "reginaldo-del-progresso",
+    "number": 74,
+    "startDay": 3857,
+    "endDay": 3858,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-75",
+    "governorId": "reginaldo-ii-del-progresso",
+    "number": 75,
+    "startDay": 3858,
+    "endDay": 3858,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-76",
+    "governorId": "reginaldo-iii-del-progresso",
+    "number": 76,
+    "startDay": 3858,
+    "endDay": 3858,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-77",
+    "governorId": "vittorio-ii-del-progresso",
+    "number": 77,
+    "startDay": 3858,
+    "endDay": 3861,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-78",
+    "governorId": "vittorino-ii-del-progresso",
+    "number": 78,
+    "startDay": 3861,
+    "endDay": 3861,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-79",
+    "governorId": "cristiano-del-progresso",
+    "number": 79,
+    "startDay": 3861,
+    "endDay": 3893,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-80",
+    "governorId": "cristiano-ii-del-progresso",
+    "number": 80,
+    "startDay": 3893,
+    "endDay": 3894,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-81",
+    "governorId": "cristiano-iii-del-progresso",
+    "number": 81,
+    "startDay": 3894,
+    "endDay": 3917,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-82",
+    "governorId": "cristiano-iv-del-progresso",
+    "number": 82,
+    "startDay": 3917,
+    "endDay": 3944,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-83",
+    "governorId": "elone-del-progresso",
+    "number": 83,
+    "startDay": 3944,
+    "endDay": 3945,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-84",
+    "governorId": "aurelio-del-progresso-i",
+    "number": 84,
+    "startDay": 3945,
+    "endDay": 3947,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-85",
+    "governorId": "lorenzo-brianni",
+    "number": 85,
+    "startDay": 3947,
+    "endDay": 3951,
+    "affiliation": "Riformisti",
+    "sourceAffiliation": "Riformisti"
+  },
+  {
+    "id": "m-86",
+    "governorId": "tempesto-brianni",
+    "number": 86,
+    "startDay": 3951,
+    "endDay": 3978,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-87",
+    "governorId": "gioele-brianni",
+    "number": 87,
+    "startDay": 3978,
+    "endDay": 3992,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-88",
+    "governorId": "felice-brianni-i",
+    "number": 88,
+    "startDay": 3992,
+    "endDay": 3997,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-89",
+    "governorId": "raspo-dello-sviluppo",
+    "number": 89,
+    "startDay": 3997,
+    "endDay": 4028,
+    "affiliation": "Unione Sviluppo",
+    "sourceAffiliation": "Unione Sviluppo"
+  },
+  {
+    "id": "m-90",
+    "governorId": "bildo-dello-sviluppo",
+    "number": 90,
+    "startDay": 4028,
+    "endDay": 4039,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-91",
+    "governorId": "gentile-dello-sviluppo",
+    "number": 91,
+    "startDay": 4039,
+    "endDay": 4044,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-92",
+    "governorId": "filippo-dello-sviluppo",
+    "number": 92,
+    "startDay": 4044,
+    "endDay": 4053,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-93",
+    "governorId": "filippo-di-filippo-d-s",
+    "number": 93,
+    "startDay": 4053,
+    "endDay": 4076,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-94",
+    "governorId": "filippetto-dello-sviluppo",
+    "number": 94,
+    "startDay": 4076,
+    "endDay": 4078,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-95",
+    "governorId": "tommaso-di-filippo-d-s",
+    "number": 95,
+    "startDay": 4078,
+    "endDay": 4088,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-96",
+    "governorId": "tomaso-di-tommaso-d-f-d-s-i",
+    "number": 96,
+    "startDay": 4088,
+    "endDay": 4145,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-97",
+    "governorId": "dimitri-cardini",
+    "number": 97,
+    "startDay": 4145,
+    "endDay": 4200,
+    "affiliation": "Partito Nazionale",
+    "sourceAffiliation": "Partito Nazionale"
+  },
+  {
+    "id": "m-98",
+    "governorId": "pietro-farini",
+    "number": 98,
+    "startDay": 4200,
+    "endDay": 4245,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-99",
+    "governorId": "gilberto-tre",
+    "number": 99,
+    "startDay": 4245,
+    "endDay": 4249,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-100",
+    "governorId": "giacomo-lennoni",
+    "number": 100,
+    "startDay": 4249,
+    "endDay": 4250,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-101",
+    "governorId": "tomaso-di-tommaso-d-f-d-s-ii",
+    "number": 101,
+    "startDay": 4250,
+    "endDay": 4263,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-102",
+    "governorId": "carlo-tre",
+    "number": 102,
+    "startDay": 4263,
+    "endDay": 4271,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-103",
+    "governorId": "filippo-tre",
+    "number": 103,
+    "startDay": 4271,
+    "endDay": 4281,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-104",
+    "governorId": "aurelio-del-progresso-ii",
+    "number": 104,
+    "startDay": 4281,
+    "endDay": 4323,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-105",
+    "governorId": "felice-brianni-ii",
+    "number": 105,
+    "startDay": 4323,
+    "endDay": 4324,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-106",
+    "governorId": "ludovico-sitroni",
+    "number": 106,
+    "startDay": 4324,
+    "endDay": 4325,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-107",
+    "governorId": "alessandro-armi",
+    "number": 107,
+    "startDay": 4325,
+    "endDay": 4326,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-108",
+    "governorId": "noran-telmi",
+    "number": 108,
+    "startDay": 4326,
+    "endDay": 4327,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-109",
+    "governorId": "fante-del-progresso-sitroni",
+    "number": 109,
+    "startDay": 4327,
+    "endDay": 4337,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-110",
+    "governorId": "roberto-dominici",
+    "number": 110,
+    "startDay": 4337,
+    "endDay": 4393,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-111",
+    "governorId": "manfredi-del-progresso",
+    "number": 111,
+    "startDay": 4393,
+    "endDay": 4395,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-112",
+    "governorId": "roberto-carlo-dominici",
+    "number": 112,
+    "startDay": 4395,
+    "endDay": 4417,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-113",
+    "governorId": "todd-andres-tergi",
+    "number": 113,
+    "startDay": 4417,
+    "endDay": 4458,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-114",
+    "governorId": "ludvigo-tergi",
+    "number": 114,
+    "startDay": 4458,
+    "endDay": 4464,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-115",
+    "governorId": "carles-tergi-dominici",
+    "number": 115,
+    "startDay": 4464,
+    "endDay": 4478,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-116",
+    "governorId": "andres-svensoni",
+    "number": 116,
+    "startDay": 4478,
+    "endDay": 4498,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-117",
+    "governorId": "prudenzio-mattana",
+    "number": 117,
+    "startDay": 4498,
+    "endDay": 4509,
+    "affiliation": "Partito Direttoriale",
+    "sourceAffiliation": "Partito Direttoriale"
+  },
+  {
+    "id": "m-118",
+    "governorId": "arnoldo-occhineri",
+    "number": 118,
+    "startDay": 4509,
+    "endDay": 4526,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-119",
+    "governorId": "ciriaco-marchesi",
+    "number": 119,
+    "startDay": 4526,
+    "endDay": 4604,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-120",
+    "governorId": "tiberio-casadio",
+    "number": 120,
+    "startDay": 4604,
+    "endDay": 4619,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-121",
+    "governorId": "carlo-navarra",
+    "number": 121,
+    "startDay": 4619,
+    "endDay": 4645,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-122",
+    "governorId": "davide-postini",
+    "number": 122,
+    "startDay": 4645,
+    "endDay": 4667,
+    "affiliation": "Partito Ecologista",
+    "sourceAffiliation": "Partito Ecologista"
+  },
+  {
+    "id": "m-123",
+    "governorId": "carlo-vinnali",
+    "number": 123,
+    "startDay": 4667,
+    "endDay": 4679,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-124",
+    "governorId": "oleg-mornintoni",
+    "number": 124,
+    "startDay": 4679,
+    "endDay": 4763,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-125",
+    "governorId": "paolo-cartini",
+    "number": 125,
+    "startDay": 4763,
+    "endDay": 4765,
+    "affiliation": "Ordine e Sviluppo",
+    "sourceAffiliation": "Ordine e Sviluppo"
+  },
+  {
+    "id": "m-126",
+    "governorId": "alessandro-arrisoni",
+    "number": 126,
+    "startDay": 4765,
+    "endDay": 4804,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-127",
+    "governorId": "nico-vinnisoci",
+    "number": 127,
+    "startDay": 4804,
+    "endDay": 4886,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-128",
+    "governorId": "felice-cob-ra",
+    "number": 128,
+    "startDay": 4886,
+    "endDay": 4889,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-129",
+    "governorId": "elezario-cob-ra",
+    "number": 129,
+    "startDay": 4889,
+    "endDay": 4892,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-130",
+    "governorId": "lucio-vinnisoci",
+    "number": 130,
+    "startDay": 4892,
+    "endDay": 5031,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-131",
+    "governorId": "giacomo-parri",
+    "number": 131,
+    "startDay": 5031,
+    "endDay": 5031,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-132",
+    "governorId": "silvio-parri",
+    "number": 132,
+    "startDay": 5031,
+    "endDay": 5064,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-133",
+    "governorId": "giuseppe-carsoni",
+    "number": 133,
+    "startDay": 5064,
+    "endDay": 5147,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-134",
+    "governorId": "giacomo-croce",
+    "number": 134,
+    "startDay": 5147,
+    "endDay": 5152,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-135",
+    "governorId": "alessandro-croce",
+    "number": 135,
+    "startDay": 5152,
+    "endDay": 5153,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-136",
+    "governorId": "giulio-croce",
+    "number": 136,
+    "startDay": 5153,
+    "endDay": 5248,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-137",
+    "governorId": "gianni-vescovi",
+    "number": 137,
+    "startDay": 5248,
+    "endDay": 5259,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-138",
+    "governorId": "alessandro-masoni",
+    "number": 138,
+    "startDay": 5259,
+    "endDay": 5306,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-139",
+    "governorId": "giuseppe-bentivogli",
+    "number": 139,
+    "startDay": 5306,
+    "endDay": 5307,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-140",
+    "governorId": "andrea-consoli",
+    "number": 140,
+    "startDay": 5307,
+    "endDay": 5327,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-141",
+    "governorId": "filippo-turchi",
+    "number": 141,
+    "startDay": 5327,
+    "endDay": 5693,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-142",
+    "governorId": "omobono-campionesi",
+    "number": 142,
+    "startDay": 5693,
+    "endDay": 5914,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-143",
+    "governorId": "caio-vinti",
+    "number": 143,
+    "startDay": 5914,
+    "endDay": 5919,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-144",
+    "governorId": "riccardo-anvisi",
+    "number": 144,
+    "startDay": 5919,
+    "endDay": 5920,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-145",
+    "governorId": "gaudenzio-donati",
+    "number": 145,
+    "startDay": 5920,
+    "endDay": 5921,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-146",
+    "governorId": "giovanni-portinari",
+    "number": 146,
+    "startDay": 5921,
+    "endDay": 5922,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-147",
+    "governorId": "giovanni-cercati",
+    "number": 147,
+    "startDay": 5922,
+    "endDay": 6087,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-148",
+    "governorId": "orazio-balli",
+    "number": 148,
+    "startDay": 6087,
+    "endDay": 6104,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-149",
+    "governorId": "michele-palini",
+    "number": 149,
+    "startDay": 6104,
+    "endDay": 6106,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-150",
+    "governorId": "dario-labanti",
+    "number": 150,
+    "startDay": 6106,
+    "endDay": 6140,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-151",
+    "governorId": "carlo-federici",
+    "number": 151,
+    "startDay": 6140,
+    "endDay": 6141,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-152",
+    "governorId": "nuccio-altanti",
+    "number": 152,
+    "startDay": 6141,
+    "endDay": 6217,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-153",
+    "governorId": "pietro-agnesi",
+    "number": 153,
+    "startDay": 6217,
+    "endDay": 6226,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-154",
+    "governorId": "giobbe-arisini-il-demolitore",
+    "number": 154,
+    "startDay": 6226,
+    "endDay": 6317,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-155",
+    "governorId": "luigi-galli",
+    "number": 155,
+    "startDay": 6317,
+    "endDay": 6485,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-156",
+    "governorId": "giuseppe-crescenti-l-artista",
+    "number": 156,
+    "startDay": 6485,
+    "endDay": 6497,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-157",
+    "governorId": "andrea-galeri",
+    "number": 157,
+    "startDay": 6497,
+    "endDay": 6502,
+    "affiliation": null,
+    "sourceAffiliation": "Nuova Frontiera"
+  },
+  {
+    "id": "m-158",
+    "governorId": "giacomo-stadeli",
+    "number": 158,
+    "startDay": 6502,
+    "endDay": 6503,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-159",
+    "governorId": "gianni-pitini",
+    "number": 159,
+    "startDay": 6503,
+    "endDay": 6509,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-160",
+    "governorId": "cristiano-derasi",
+    "number": 160,
+    "startDay": 6509,
+    "endDay": 6575,
+    "affiliation": null,
+    "sourceAffiliation": "Fed. Unit."
+  },
+  {
+    "id": "m-161",
+    "governorId": "luciano-vesti",
+    "number": 161,
+    "startDay": 6575,
+    "endDay": 7040,
+    "affiliation": null,
+    "sourceAffiliation": "Partito Sviluppo, Partito Federalista"
+  },
+  {
+    "id": "m-162",
+    "governorId": "alessandro-pasini",
+    "number": 162,
+    "startDay": 7040,
+    "endDay": 7041,
+    "affiliation": null,
+    "sourceAffiliation": "Partito Federalista"
+  },
+  {
+    "id": "m-163",
+    "governorId": "rocco-loggia",
+    "number": 163,
+    "startDay": 7041,
+    "endDay": 7209,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-164",
+    "governorId": "andrea-delle-camelie",
+    "number": 164,
+    "startDay": 7209,
+    "endDay": 7211,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-165",
+    "governorId": "teodoro-amada",
+    "number": 165,
+    "startDay": 7211,
+    "endDay": 7213,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-166",
+    "governorId": "attilio-amada",
+    "number": 166,
+    "startDay": 7213,
+    "endDay": 7215,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-167",
+    "governorId": "alessandro-castri",
+    "number": 167,
+    "startDay": 7215,
+    "endDay": 7217,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-168",
+    "governorId": "gervasio-boni",
+    "number": 168,
+    "startDay": 7217,
+    "endDay": 7218,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-169",
+    "governorId": "galeazzo-pirani",
+    "number": 169,
+    "startDay": 7218,
+    "endDay": 7221,
+    "affiliation": null,
+    "sourceAffiliation": null
+  },
+  {
+    "id": "m-170",
+    "governorId": "pietro-levanti",
+    "number": 170,
+    "startDay": 7221,
+    "endDay": null,
+    "affiliation": null,
+    "sourceAffiliation": null
+  }
+]

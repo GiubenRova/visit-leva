@@ -1,0 +1,25 @@
+{
+  "name": "Cismarina",
+  "publisher": "Tourism Authority of Cismarina",
+  "legacyUrl": "",
+  "heroImage": "",
+  "logo": "",
+  "mapImage": "",
+  "cities": [
+    {
+      "name": "Cismarina",
+      "image": "",
+      "logo": ""
+    },
+    {
+      "name": "Grontolom",
+      "image": "",
+      "logo": ""
+    },
+    {
+      "name": "Vestia",
+      "image": "",
+      "logo": ""
+    }
+  ]
+}

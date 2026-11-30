@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Royal era",
+    "startDay": 1,
+    "endDay": 3202
+  },
+  {
+    "name": "First Republic",
+    "startDay": 3202,
+    "endDay": 3818
+  },
+  {
+    "name": "Instability",
+    "startDay": 3818,
+    "endDay": 4145
+  },
+  {
+    "name": "Unità Nazionale",
+    "startDay": 4145,
+    "endDay": 4498
+  },
+  {
+    "name": "Directory and Consulate",
+    "startDay": 4498,
+    "endDay": 4645
+  },
+  {
+    "name": "Second Republic",
+    "startDay": 4645,
+    "endDay": 7000
+  },
+  {
+    "name": "Third Republic",
+    "startDay": 7000,
+    "endDay": null
+  }
+]

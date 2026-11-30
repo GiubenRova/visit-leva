@@ -1,0 +1,30 @@
+[
+  {
+    "id": "federal republic",
+    "name": "Federal Republic",
+    "description": "",
+    "logo": "",
+    "suggestedAsset": "assets/logos/federal-republic.png"
+  },
+  {
+    "id": "cismarina",
+    "name": "Cismarina",
+    "description": "",
+    "logo": "",
+    "suggestedAsset": "assets/logos/cismarina.png"
+  },
+  {
+    "id": "grontolom",
+    "name": "Grontolom",
+    "description": "",
+    "logo": "",
+    "suggestedAsset": "assets/logos/grontolom.png"
+  },
+  {
+    "id": "vestia",
+    "name": "Vestia",
+    "description": "",
+    "logo": "",
+    "suggestedAsset": "assets/logos/vestia.png"
+  }
+]

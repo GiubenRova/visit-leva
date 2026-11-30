@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "cismarina-quartiere-1-villa",
+    "city": "Cismarina",
+    "name": "Quartiere 1 - Villa",
+    "paragraphs": [
+      "Il Quartiere Villa è tra i più importanti per la storia della Città di Cismarina: sulla sua costa c'è stato il primo approdo di Re Paolo III Magno che, navigando da Grontolom verso ovest, ha scoperto il nuovo territorio; lo stesso Quartiere prende il nome dalla poderosa Villa costruita sulla costa, affianco al luogo esatto del primo approdo.",
+      "Originariamente il terreno della zona era collinare e tutto fuorché pianeggiante, ed è rimasta tale fino a svariati cicli dopo la costruzione della Villa. Addirittura, il difficile territorio di Villa rimase inutilizzato ben dopo la costruzione dei primi importanti edifici del Quartiere Chirichia e del Centro Storico.",
+      "Lo spianamento del terreno di fronte alla Villa aprì vastissimi spazi per la successiva costruzione del Teatro Comunale, della Piazza di Villa e delle larghe strade che portano verso sud al Monte e verso ovest alla grande Cattedrale di Cismarina."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-1-villa-villa-di-cismarina",
+        "name": "Villa di Cismarina",
+        "paragraphs": [
+          "Costruita in Epoca Reale, data non registrata",
+          "La Villa di Cismarina è un capolavoro di ingegneria: qui per primo vennero studiate nuove tecniche di costruzione, come per le volte degli enormi corridoi della galleria costruita al primo piano con affaccio sul mare. Le volte della casa vennero riempite di terra per mantenere la caratteristica forma curva durante la costruzione dei pavimenti e per evitare che, nel buio vuoto tra la volta e il pavimento, non crescessero mostri.",
+          "Inoltre, vennero costruite enormi sale al piano terreno e al primo piano dedicate allo svago e allo studio, nel primo esempio a Cismarina di connubio tra estetica e utilizzo.",
+          "La Villa di Cismarina è tutt'ora uno degli edifici più imponenti della Città e rimane l’abitazione governativa più grande di tutte quelle costruite."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-1-villa-il-campidoglio",
+        "name": "Il Campidoglio",
+        "paragraphs": [
+          "Costruito in Epoca Reale, data non registrata",
+          "Il Campidoglio, costruito sulla collina a nord ovest della Villa, è stato per anni l'edificio più alto della Città. La sua edificazione era stata originariamente pensata come parte di un più grande complesso governativo (da qui il nome “Campidoglio”) di cui doveva essere la cupola centrale. La sua forma originale è basata sulla struttura della Mole Antonelliana di Torino.",
+          "La struttura del Campidoglio è stata rinnovata di recente per renderla più moderna, in un restauro controverso che però ha ridato lustro all’edificio. Inoltre, di recente il Campidoglio è stato designato come sede del Memoriale dei Governatori Gloriosi di Cismarina e Grontolom."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-1-villa-teatro-di-cismarina",
+        "name": "Teatro di Cismarina",
+        "paragraphs": [
+          "Data non registrata",
+          "Il Teatro di Cismarina sorge nella parte sud ovest del Quartiere Villa. Con foyer, palchetti e scale laterali in quinta per scendere ai corridoi dei camerini ricavati dalle cave di pietra sotterranee utilizzate per la immensa costruzione della Cattedrale di Cismarina.",
+          "La struttura del Teatro è classica all’esterno, ma contiene al suo interno degli elementi innovativi come per esempio nel lucernario a scaglie sul tetto che permette all’intera sala di essere illuminata di luce naturale durante tutto l’arco della giornata."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-2-chirichia",
+    "city": "Cismarina",
+    "name": "Quartiere 2 - Chirichia",
+    "paragraphs": [
+      "Totalmente immaginata come la Città Metafisica di De Chirico, da cui prende il nome, Chirichia è stata fin dalla sua fondazione un’area in cui l’architettura l’ha fatta da padrone. Infatti, qui i Re e i Governatori di Cismarina hanno messo in atto un’idea, più che un insieme di costruzioni: Chirichia, nei progetti originali, doveva essere il quartiere delle forme perfette, con angoli a 90 gradi (ad eccezione della sfera posizionata al centro dell’area) e strutture moderne, ruvide, brutali ma idealmente perfette.",
+      "La creazione di Chirichia è stata un’affermazione artistica del Governo di Cismarina che ha voluto dichiarare che l’arte, in qualsiasi sua forma, è la benvenuta in Città.",
+      "La Residenza Governativa di Chirichia è stata la prima grande opera costruita sul territorio del Quartiere. Con le sue sei stanze è una casa modesta, e la predominante scelta del vetro (specie al piano superiore) permette l’utilizzo della luce naturale durante le ore diurne. Ancora oggi, infatti, per scelta stilistica, la casa non possiede un sistema di illuminazione artificiale al suo interno.\nPer la prima volta, in questa casa venne installata una sala della lava per la distruzione dei manufatti. Fu anche la prima abitazione ufficiale a possedere un ufficio al primo piano adornato di una biblioteca e una scrivania, ad oggi ancora intatto come da progetto originale.",
+      "La Residenza fu anche per i primi anni successivi alla fondazione di Chirichia un capolinea ferroviario per la tratta che partiva dal Centro Storico, allora apparentemente lontanissimo vista la foltissima vegetazione che persisteva sul territorio all’epoca. Il tunnel sottomarino ferroviario (il primo costruito nella storia della Città) era largo un solo cubito ed era fin dall’inizio totalmente in vetro, per permettere la visione del letto del fiume stando comodamente seduti sul vagone. Ad oggi, dopo svariati anni di inutilizzo, quello che era il capolinea della tratta è stato trasformato in un Interscambio Rotante Ferroviario che interseca la Linea Oro - Banca con la Linea Beige - Goccia. Anche il tunnel ferroviario sottomarino è stato allargato ed adattato per il nuovo utilizzo.",
+      "Le abitazioni di Chirichia sono spartane, cubiche e pensate per una riproduzione veloce e un utilizzo scarso di materiali di costruzione: la luce naturale che filtra dalle vetrate sui tetti permette un pratico utilizzo nelle ore diurne e impedisce ai mostri di apparire.",
+      "Le case non erano state pensate nel progetto originale del Quartiere, ma vennero aggiunte dopo la decisione del Governo di Cismarina di applicare un moltiplicatore all’assegnazione dei seggi per il Parlamento ai Quartieri con più abitanti. La scelta architettonica delle case costruite a Chirichia fu comunque in linea con l’idea artistica originale dei fondatori, e le abitazioni piacquero agli abitanti tanto da farne una destinazione privilegiata sul suolo cittadino.",
+      "Ognuna delle case ha quattro letti, una fornace, un forziere e un tavolo da lavoro, per praticità ed uguaglianza stilistica."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-2-chirichia-il-campanile-di-chirichia",
+        "name": "Il Campanile di Chirichia",
+        "paragraphs": [
+          "Lucio Vinnisoci, Trentatreesima Legislatura, 4914",
+          "Il Campanile di Chirichia venne costruito per dare un punto centrale al nuovo Villaggio: la base è quadrata come il resto delle abitazioni, ma la proiezione in altezza e lo stile architettonico, leggermente meno moderno del resto delle strutture circostanti, si staglia sopra ogni casa della zona e fa da punto di riferimento per gli abitanti di Chirichia."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-2-chirichia-torre-rotta",
+        "name": "Torre Rotta",
+        "paragraphs": [
+          "Epoca Reale",
+          "La Torre Rotta è uno degli edifici più antichi della Città e uno dei primi quattro più antichi del Quartiere. Costruita nell’Anno Domini 2012 o nel 2013 per ricordare il terremoto emiliano del 2012, è composta da due materiali diversi in modo da sembrare effettivamente rotta: nonostante questo, è solida e rimane una delle torri più alte della Città."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-2-chirichia-la-sfera-di-chirichia",
+        "name": "La Sfera di Chirichia",
+        "paragraphs": [
+          "Epoca Reale",
+          "La Sfera fu per molto tempo l’edificio centrale di Chirichia: imponente, possiede quattro scale di accesso e fu utilizzato fin dalla sua inaugurazione come cisterna d’acqua per l’intera zona. Dopo lo sbancamento della Collina dei Conigli al Centro Storico, la Sfera fu assegnata ad un compito ben più importante: oggi, infatti, custodisce il Libro Magico e la relativa collezione di libri."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-3a-centro-storico",
+    "city": "Cismarina",
+    "name": "Quartiere 3a - Centro Storico",
+    "paragraphs": [
+      "Il Quartiere Centro Storico si è sviluppato successivamente al Quartiere Villa, ma costituisce l'attuale nucleo centrale della Città di Cismarina e dentro i suoi confini sono stati costruiti i palazzi che ospitano i principali enti governativi della Città.",
+      "Nato originariamente in una delle zone meno ospitali ma più libere da vegetazione e perciò più accoglienti per la costruzione di nuove vie e strutture, il Quartiere Centro Storico è iniziato con pochi edifici (in parte sostituiti o rinnovati nel corso dei decenni) per poi diventare una delle zone più densamente popolate, oltre che uno dei quartieri più architettonicamente interessanti dell'intera Città.",
+      "Originariamente, la sua estensione verso est era limitata dall’Arco murario che ancora oggi si staglia più o meno a metà della via principale della Città, ma i progetti di espansione hanno portato il Quartiere - e poi l'intera città - ad estendersi in tutte le direzioni e occupare tutto il territorio circostante.",
+      "L’Arco Murario è il secondo manufatto in stile medievale più antico della Città (dopo il Castello) e conserva tutt'oggi la sua forma originale, nonostante piccole modifiche strutturali nel corso degli anni.",
+      "In origine, il punto focale del Quartiere era la Casa, riproduzione della casa dei miei nonni demolita dopo il terremoto emiliano del 2012; la casa è stata oggetto di scrutinio per le difficoltà di adattamento architettonico e stilistico con le strutture circostanti costruite successivamente (come il Palazzo della Vittoria e il Palazzo dei Portici), ma ha sempre resistito alle richieste di demolizione.",
+      "Il Centro Storico è la sede della più profonda cava di pietra della Città, ora riadattata ad altare e monumento.",
+      "Il Centro Commerciale è coevo delle più antiche strutture del Quartiere, ed è una delle opere con la storia più tormentata da un punto di vista operativo: ora è sede delle Corporazioni della Città.",
+      "Il tessuto urbano del Quartiere Centro Storico è intrecciato e contiguo a quello del Quartiere Monumentale-Monte, tanto che i legislatori hanno da sempre optato, nelle numerazione dei Quartieri della Città, per 3a e 3b, con la lettera finale che sta a simboleggiare la gerarchia storica di costruzione."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-palazzo-portici",
+        "name": "Palazzo Portici",
+        "paragraphs": [
+          "Epoca Reale, espanso e ristrutturato varie in Epoca Repubblicana",
+          "Il Palazzo dei Portici è un complesso di strutture che prende buona parte del lato nord del Viale Centrale del Centro Storico. Era in origine due palazzi separati (il primo Palazzo Portici e la Torre coeva dell’Arco Murario; le due strutture vennero prima unite utilizzando stili differenti, con la Torre adattata ad uffici e sale conferenze, per poi essere tutto ristrutturato e unito in un unico stile architettonico quando venne deciso che Palazzo Portici dovesse contenere tutti gli uffici del Governo di Cismarina. Nel corso degli anni venne adattato più e più volte, ed ora è uno dei palazzi più interessanti di tutta la Repubblica."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-torre-del-trono",
+        "name": "Torre del Trono",
+        "paragraphs": [
+          "Epoca Reale",
+          "La Torre del Trono, a nord di Palazzo Portici, inizialmente costruita come Torre Geografica nel periodo in cui si stava cercando una area dove posizionare la mappa della Città; è stata la Sede del Trono di Cismarina fino alla fine del Regno. Contiene ancora la scalinata originale e il trono, con una Elytra rotta e le bandiere vetuste della Città."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-palazzo-della-vittoria",
+        "name": "Palazzo della Vittoria",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Palazzo della Vittoria è stato ricostruito almeno due volte. Al suo posto erano situate tre strutture differenti, coeve della prima versione del Centro Storico. L’attuale Palazzo della Vittoria prese il suo nome dal Museo che lo occupò, il Museo della Vittoria, in cui sono conservati tutti i vessilli delle vittorie contro i Pillagers insieme ad alcuni manufatti acquisiti in altre spedizioni."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-cismarina-1",
+        "name": "Cismarina 1",
+        "paragraphs": [
+          "Epoca Reale, ristrutturato e spostato nel 5743-5746 dal Governatore Alessandro Croce",
+          "Il Cismarina 1 è la torre più antica di Cismarina ancora in piedi. Venne modificata e addirittura spostata dopo la ristrutturazione del Centro Commerciale del Centro Storico, ora sede delle Corporazioni di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-palazzo-madama-o-del-governo",
+        "name": "Palazzo Madama, o Del Governo",
+        "paragraphs": [
+          "Epoca Reale, espanso e ristrutturato varie volte in Epoca Repubblicana",
+          "Il Palazzo del Governo venne costruito in una parte di deserto occupata originariamente dal Saloon, prima struttura mai costruita nel Deserto di Cismarina. Un tempo zona remota e raggiunta solo da una prima versione della ferrovia che passava dalla sopraelevazione di Città Alta, ora è pienamente inserita nel Centro Storico ed è una zona centralissima della Città di Cismarina.",
+          "Il Palazzo del Governo venne costruito su imitazione di Palazzo Madama a Torino, sia negli interni che negli esterni. Di poco successiva è l’aula del Parlamento di Cismarina, fino al 7000 sede del Parlamento di tutta la Repubblica ed ora rappresentante solo del Governo della Città di Cismarina, con Grontolom e Vestia servite da due Parlamenti differenti. Notevole è la Piazza del Governo, costruita nello stesso periodo."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-magazzino-centrale",
+        "name": "Magazzino Centrale",
+        "paragraphs": [
+          "Costruito nel 4770 da Alessandro Arrisoni",
+          "Il Magazzino Centrale è il più grande magazzino della Repubblica. Automatizzato e ingrandito di recente, venne ideato come centro di raccolta di tutte le risorse utili alla Città abolendo gli altri centri di raccolta. Punto di riordino per lo sviluppo della Città, venne ingrandito del doppio per migliorare la raccolta."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-palazzo-della-civilt",
+        "name": "Palazzo della Civiltà",
+        "paragraphs": [
+          "Epoca Reale",
+          "Palazzo della Civiltà è una struttura monumentale ispirata al Palazzo della Civiltà di Roma. Venne costruita come punto finale del Viale Centrale di Cismarina per il nuovo Centro Storico lontano dalla Villa, e venne utilizzata nei primi anni come stazione ferroviaria sopraelevata. Diventò poi col passare del tempo meno utilizzato e più apprezzato a livello monumentale ed architettonico, mantenendo una struttura semplice ma razionale e imponente nel contesto del Centro Storico."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3a-centro-storico-lo-ziggurat-sede-del-tribunale-di-cismarina",
+        "name": "Lo Ziggurat (Sede del Tribunale di Cismarina)",
+        "paragraphs": [
+          "Epoca Reale, ristrutturato ed espanso più volte in Epoca Repubblicana",
+          "Costruito in epoca reale come imponente struttura monumentale, venne utilizzato inizialmente come esperimento di costruzione. In cima all’enorme mole venne posizionato un parallelepipedo di diamanti, ottenuto con i trucchi, che poi venne sostituito con un parallelepipedo di pietra appena passò la legge che imponeva la distruzione di ogni materiale prezioso ottenuto con i trucchi.",
+          "Piuttosto velocemente, specie dopo l’avvento della Costituzione Luciana scritta da Re Lucio II, si ebbe bisogno di trovare una sede al Tribunale della Città, e l’imponenza dello Ziggurat richiamava l’austerità che un palazzo con quello scopo deve avere. Perciò venne designato come sede del Tribunale, quale è ancora oggi."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-3b-monumentale-monte",
+    "city": "Cismarina",
+    "name": "Quartiere 3b - Monumentale - Monte",
+    "paragraphs": [
+      "Lì dove venne scoperto per la prima volta il Monte Rodolfo, nel bel mezzo di quello che sarebbe diventato l’intero territorio della Città di Cismarina, si venne a costituire il primo Quartiere totalmente dedicato alla monumentalità degli edifici là allocati.",
+      "Il quartiere nacque inizialmente come estensione del Centro Storico, e si sviluppa a partire dalla Porta della Città, che è l’arco murario inizialmente pensato come unico accesso al Centro Storico, parte di una cinta muraria mai effettivamente costruita vista la velocità con cui lo sviluppo urbano si estese fin da subito.",
+      "La necessità di guadagnare il territorio fino al mare e fino al Monte Rodolfo fu chiara fin da subito, e per questo si decise di operare in questo quadrante che risultava particolarmente pianeggiante per i primi metri, e poi diventava sempre più collinare, con declivi che impedivano di costruire in modo lineare e che portavano, tra alture e avvallamenti, verso i piedi del Monte. Di conseguenza venne sbancato tutto il territorio a ovest, permettendo di costruire edifici funzionalmente importanti e visivamente impattanti, affinati e migliorati nel corso degli anni in modo che diventassero un primo fiore all’occhiello della Città.",
+      "Il Quartiere Monumentale-Monte venne pensato come prima zona della nuova Città in cui la funzionalità non dovesse cedere il passo alla bellezza, e viceversa. I vari miglioramenti concorsi negli ultimi anni con la costruzione dell’Università, l’abbattimento del Foro Boario e il rinnovamento della zona dedicata alla coltivazione della lana hanno fatto di questo Quartiere uno dei punti più visitati dell’intera città."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-universit-di-cismarina",
+        "name": "Università di Cismarina",
+        "paragraphs": [
+          "Epoca Reale, abbattuta nel 5168 e ricostruita come Nuova Università di Cismarina nel 5186 da Giulio Croce",
+          "L’Università di Cismarina, specie dalla ricostruzione avvenuta nel 2023, è uno dei palazzi più magnificenti della Città intera. Continuazione strutturale ed ideale di Palazzo Portici in direzione di Piazza Monumentale, l’edificio dell’Università è uno dei pochi della Città ad avere un tetto completamente in vetro. La cupola è stata pensata come soluzione ideale per una perfetta illuminazione dell’Aula Magna, posizionata all’ultimo piano dell’edificio, e come scelta concettuale: il sapere allarga gli orizzonti e illumina tutti coloro che scelgono di intraprendere la strada della conoscenza.",
+          "L’Università possiede due aule per l’insegnamento, un’Aula Magna e una delle più importanti librerie della Città.",
+          "Al piano terreno, nella stessa posizione in cui è dal 3202, si trova il luogo in cui i Governatori devono tornare, per prassi consolidata, alla fine di ogni Legislatura: questo è un vero e proprio rito di passaggio verso le Elezioni: la Sede Elettorale."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-la-sede-elettorale",
+        "name": "La Sede Elettorale",
+        "paragraphs": [
+          "Epoca Repubblicana, data sconosciuta, usanza istituita presumibilmente dal Primo Governatore Democratico Paolo Simone",
+          "Originariamente, la Sede Elettorale era un luogo in cui, alla fine di ogni Legislatura, i Governatori della Città dovevano posare tutti gli strumenti dell’inventario, a simboleggiare la disponibilità a rimettere la propria carica nelle mani dell’elettorato della Città. Nel corso degli anni, di questo rito rimase solo la prassi del ritorno del Governatore sul posto designato, ma si è persa l’usanza del deposito degli strumenti nel grande forziere adibito allo scopo."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-foro-boario",
+        "name": "Foro Boario",
+        "paragraphs": [
+          "Costruito nel 3617-3622 da Todd Tergi",
+          "Il Foro Boario fu una vasta apertura recintata dedicata alla coltivazione di mucche per carne, cuoio e punti esperienza. Era dotata di un’entrata monumentale ispirata vagamente al foro boario di Modena, anche se più architettonicamente semplificato. La sua posizione, appena dietro la storica Villa Cottage, ha permesso una centralità funzionale che ha mantenuto fino allo spostamento delle funzioni della Città in altri Quartieri: ormai caduto in disuso, venne prima abbattuta la stalla, e poi l'intera struttura ad arcate insieme alle recinzioni. Venne sostituito dal nuovo Giardino sul retro di Villa Cottage."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-piazza-monumentale",
+        "name": "Piazza Monumentale",
+        "paragraphs": [
+          "Epoca Reale",
+          "Piazza Monumentale è una delle piazze più vaste dell’intera Repubblica. Su di essa si affacciano il Monumento, un lato dell’Università, la Torre Granda (costruita nel 2015), Villa Cottage e incidentalmente le macchine automatizzate di produzione vegetale di cibo.",
+          "La pavimentazione, un tempo costituita di pietre semplici, è da ormai anni stata raffinata con motivi complicati e pietre recuperate dai palazzi sottomarini nella Città di Grontolom."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-torre-granda",
+        "name": "Torre Granda",
+        "paragraphs": [
+          "Epoca Reale",
+          "La Torre Granda è ispirata alla Torre degli Asinelli di Bologna: con i suoi 135 cubiti di altezza, la Torre è stata la struttura più alta della Città e della Repubblica per anni. Più di recente, la punta è stata innalzata per costruire una piattaforma per il volo, e all'interno della Torre è stato montato un fantastico ascensore a bolle la cui installazione ha richiesto giorni e giorni di tempo."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-monumento",
+        "name": "Monumento",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Monumento è il simbolo per eccellenza del Quartiere. Alto, imponente, ispirato al Razionalismo Architettonico degli anni 20 e 30 del ‘900, la sua funzione originale era di altare civile per riti cittadini, tradizione mai portata avanti dai Governatori successivi alla sua costruzione. La sua magnificenza costituisce ancora oggi un fiore all'occhiello della Città e vanta turisti da oltre confine ancora oggi."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-piazza-dello-showroom",
+        "name": "Piazza dello Showroom",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Dall'altro lato del Monumento è presente la Piazza dello Showroom. Sede dello Showroom per quasi un decennio vero, struttura mai veramente utilizzata costruita a forma di carena di nave sulla Darsena del Quartiere, lo Showroom era stato pensato come centro congressi illuminatissimo a tre piani, con torre di vedetta sul lato est. Ad oggi, rimane in piedi solo la torre di vedetta."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-mercato-della-darsena",
+        "name": "Mercato della Darsena",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Mercato, costruito sulla Darsena e pensato originariamente per la raccolta di merci in arrivo da fuori città, è una magnifica struttura quadrata porticata all'esterno e con vasti spazi aperti all'interno, per permettere l'ostensione delle merci in vendita. Mai davvero entrato in funzione perché costruito prima della creazione dei lavori dei Villagers in Minecraft, è ora la Sede del Museo di Storia Naturale di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-istituto-geografico",
+        "name": "Istituto Geografico",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "L’Istituto Geografico, sul fianco sud del Mercato, è presente in loco fin dai tempi del Regno. È in quella posizione perché vicino alla gigantesca mappa della Città sul lato est del Monumento, e non viceversa."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-le-cinque-tombe",
+        "name": "Le Cinque Tombe",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Le Cinque Tombe, sul lato Nord del Mercato, sono le tombe originali di cinque importantissimi Governatori e Re della Città di Cismarina e Grontolom. Anticipano di anni la costruzione della Cripta della Cattedrale di Cismarina, dove i corpi sono ora tumulati. Le lapidi sono ancora presenti per valore storico e importanza culturale."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-la-scritta-di-cismarina",
+        "name": "La Scritta di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "La Scritta (“Cismarina”) è stata costruita originariamente in lana, sul lato ovest del Monte Rodolfo, in uno slancio di orgoglio del Quartiere Monumentale. È stata nel corso degli anni ricostruita varie volte, l'ultima delle quali ha permesso l'illuminazione dell'intera scritta con lanterne originate nel Nether e un complicatissimo intrigo di redstone e interruttori per permettere lo spegnimento e l'accensione su richiesta."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-il-granaio",
+        "name": "Il Granaio",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Granaio della Città è ancora adesso il punto di riferimento del cibo dell’intera Repubblica Federale. Unico posto in cui si trovano quattro macchine automatiche per il cibo (patate, barbabietole, carote e grano), il suo magazzino ha la più grande collezione di balle di grano della Città."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-hotel-morgendorffer",
+        "name": "Hotel Morgendorffer",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "L’Hotel Morgendorffer è l’edificio di Cismarina (e di tutta la Repubblica) che ha richiesto più tempo per il completamento. Ufficialmente la costruzione è terminata, ma ufficiosamente i lavori dovrebbero continuare per terminare la sostituzione dei soffitti. L’Hotel Morgendorffer, costruito nel luogo in cui sorgeva il primo e antichissimo Porto di Cismarina di epoca regale, è stato iniziato a costruire prima del regno di Re Frank X (secondo alcuni registri, si può risalire a Re Altero I, regnante prima di Re Frank X dal 2830 al 2877). Originariamente pensato come condominio e hotel, poi proposto come nuova sede del Governo della Città, è in questo momento inutilizzato. Ha un ascensore a bolle che porta all’ultimo piano, e ha un giardino in cima. Nel giorno del centenario di incoronazione di Re Frank X venne installata una scritta illuminata per commemorarlo (“FRANK X 100”)."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-3b-monumentale-monte-villa-cottage",
+        "name": "Villa Cottage",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Villa Cottage è la residenza esteticamente ragionata più antica della Città. In stile inglese, costruita intorno al 2014 o 2015, è stata il magazzino del Governatore e residenza effettiva per anni, e ancora oggi contiene forzieri pieni di risorse che non sono ancora stati spostati al Magazzino Centrale del Centro Storico."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-4-deserto-tempio",
+    "city": "Cismarina",
+    "name": "Quartiere 4 - Deserto - Tempio",
+    "paragraphs": [
+      "Questo Quartiere è adiacente al Centro Storico e al Monumentale - Tempio a nord, ed è cinto dal fiume a sud. È stato inutilizzato per anni, ma fin dai primi tempi della Città di Cismarina venne costruito il primo Tempio del Deserto, con giardini pensili e fontane. Negli ultimi anni, nella zona del Quartiere Deserto - Tempio in cui sorge ancora oggi il pozzo generato naturalmente, è stato sviluppato un centro abitato con Villagers lavoratori, una residenza governatoriale e una chiesetta. Il Quartiere è attraversato da due vie: una che porta al ponte per il Quartiere Giungla (ed oggi al Parlamento Superiore), e una che porta al Quartiere Fiumana.",
+      "Ad un certo punto nel passato è stato aggregato anche tutto il deserto ad ovest, che ha raddoppiato l’area del Quartiere: lì si è espansa la Città, con la costruzione della Sala del Governo, la fermata della MetroCismarina “Governo” e, soprattutto, l’estensione del Viale Centrale e il Tempio Nuovo, in stile classico."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-4-deserto-tempio-il-tempio-del-deserto",
+        "name": "Il Tempio del Deserto",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Tempio del Deserto è uno dei primi manufatti costruiti con intenti esoterici nella storia della Città. Venne costruito in un punto del Quartiere all’epoca considerato lontano e difficile da raggiungere, ma che adesso è vicinissimo ai palazzi del Centro Storico.",
+          "È costituito da tre piani, vari alberi, varie fontane e un molo sul fiume. È una delle costruzioni che hanno subito meno modifiche dalla sua costruzione (nessuna). I Re che hanno costruito questa struttura non hanno lasciato tracce di riti o culti legati al luogo, ma si pensa che il Tempio sia stato costruito principalmente in mezzo al deserto per bellezza."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-4-deserto-tempio-il-tempio-nuovo",
+        "name": "Il Tempio Nuovo",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Tempio Nuovo è stato costruito relativamente di recente. È il tempio esoterico più grande che sia mai stato costruito. In stile greco classico, costruito sull’impronta del Partenone, ha altissime colonne in quarzo, un’aula principale per i riti e una seconda aula sul retro i cui scopi non sono mai stati raccontati. É una delle meraviglie della Città e della Repubblica, e la sua costruzione ha richiesto ingentissime risorse e grandissimi sforzi ai Governatori e alla Città di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-4-deserto-tempio-sala-del-governo",
+        "name": "Sala del Governo",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "La Sala del Governo è l’ultima ala collegata al Palazzo del Governo costruita. Il suo scopo è quello di ospitare il Consiglio dei Ministri, di solito prima di una seduta parlamentare dedicata alle dichiarazioni del Governatore. Ha uno scranno in pietra, un tavolo enorme al centro ed è ricoperto di librerie."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-5-fiumana",
+    "city": "Cismarina",
+    "name": "Quartiere 5 - Fiumana",
+    "paragraphs": [
+      "Questo è uno dei Quartieri che si possono definire “cerimoniali”, in quanto non hanno strutture di rilievo e sono importanti di fatto solo perché aggregati al territorio cittadino in tempi antichi (insieme a questo, va sicuramente ricordato il Quartiere Goccia, che ha una sua storia separata ma altrettanto, in un certo senso, deludente).",
+      "Di fatto, al Quartiere Fiumana è stata data dignità di Quartiere della Città di Cismarina in quanto sul suo territorio è stata costruita una delle ville più atipiche e pittoresche dell’intera Repubblica: Villa Fiumana, che andremo a descrivere tra poco.",
+      "Fiumana si chiama così perché il suo territorio è reso frastagliato da laghetti e il passaggio del fiume a nord e a sud. Proprio per questo motivo, i Governi della Città di Cismarina non hanno mai considerato il suo territorio come valevole di sviluppo urbanistico, se non stradale.",
+      "Ha comunque una sua importanza storica, in quanto ospita il monte più alto dopo il Monte Rodolfo, e la seconda cima ad essere illuminata dai Re di Cismarina."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-5-fiumana-villa-fiumana",
+        "name": "Villa Fiumana",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "La Villa Fiumana è stata costruita nel periodo dei Re, in epoca immemore, con scopi perlopiù artistici: si voleva costruire una villa aperta, arroccata e difendibile ma allo stesso tempo aperta e luminosa, con vaste terrazze e giardinetti alberati. Gli accessi a Villa Fiumana sono due: uno dalla scala storica su apertura dalla banchina del fiume, a nord, e una porticina dalla cava di pietra ricavata dal monticciolo sopra il quale la Villa si sviluppa, a sud.",
+          "Da notare la camera da letto, una delle più visualmente impattanti della Città, e il trampolino di lancio sul fiume, a nord."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-5-fiumana-la-diga-di-fiumana",
+        "name": "La Diga di Fiumana",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "La Diga, di nuova fondazione, è stata ricavata allagando una piccola vallata riscoperta durante la costruzione della via che circonda il monte di Fiumana: l’allagamento ha creato un grande incavo di acqua in altura che è stato rinchiuso da una muraglia alta svariate decine di cubiti. La sua funzione è puramente estetica e di piacere ingegneristico."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-6-giungla",
+    "city": "Cismarina",
+    "name": "Quartiere 6 - Giungla",
+    "paragraphs": [
+      "Il Quartiere Giungla, a differenza degli altri a sud del Fiume, è sempre stato frequentato da Re e Governatori fin da tempi antichi.",
+      "La difficoltà dei vari Governi nel trovare ordine tra le mangrovie ha fatto desistere anche i più grandi costruttori, ma un passo alla volta lo sviluppo del Quartiere è arrivato e ha modificato il volto del territorio in modo definitivo e caratteristico.",
+      "Il primo approccio urbanistico venne provato nell’area che viene definita di Borghetto della Giungla, raggiunta anche da una fermata della MetroCismarina. Le sue strutture sono state pensate per non invadere più del necessario la natura circostante, almeno in origine.",
+      "Da Borghetto della Giungla, i Re di Cismarina hanno cercato un modo per raggiungere il mare, cercando di orientarsi sopra gli immensi alberi tipici della flora locale: il Percorso Sopraelevato, che parte da Borghetto e arriva alla Pianta Maestra di Giungla, servì a mappare al meglio quello che sarebbe diventato il Quartiere nelle sue prime fasi di esplorazione.",
+      "In varie fasi nel corso di centinaia di cicli i Governatori tornano a sviluppare urbanisticamente il territorio, con nuove strade, nuove costruzioni e importanti sviluppi decisionali che, tra le altre cose, hanno portato il Parlamento Superiore della Repubblica Federale al Quartiere Giungla, dopo un approfondito studio durato diversi cicli."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-6-giungla-borghetto-della-giungla",
+        "name": "Borghetto della Giungla",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Primo approdo dei Re di Cismarina, è composto da due semplici costruzioni in pietra: una casetta a due piani, il cui secondo piano è raggiungibile solo attraverso liane, e la Villa Inconclusa. Sotto la giurisdizione di Borghetto della Giungla ricade anche il territorio sul quale nasce il Parlamento Superiore."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-6-giungla-la-villa-inconclusa",
+        "name": "La Villa Inconclusa",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il suo nome non è mai stato definito. La Villa Inconclusa è un’opera a vari piani che si inerpica sul lato del colle utilizzato dai Re di Cismarina per avere una visuale iniziale migliore su tutto il territorio. Nonostante non sia mai stata conclusa, la Villa ha un letto e un forziere, memoria di quando per arrivare a Borghetto servivano risorse ingenti e non pochi secondi."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-6-giungla-viale-tangenziale-cismarina-e-tunnel-verso-il-quartiere-q70",
+        "name": "Viale Tangenziale Cismarina e Tunnel verso il Quartiere Q70",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Questo è uno dei fiori all’occhiello della Città per quanto riguarda l’aspetto viario: per lunghezza, larghezza e importanza il Viale ha paragoni solo con il Ponte stradale tra Palude di Grontolom e il Porto di Cismarina. Il pezzo forte, però, è il tunnel che porta in un minuto al Quartiere Q70: questa opera ha tagliato di più della metà i tempi di percorrenza, con una delle strade più spettacolari che la Repubblica abbia mai visto, e il cui vero impatto visivo si nota dall’altra uscita."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-6-giungla-sede-del-quartiere-e-porto-della-giungla",
+        "name": "Sede del Quartiere e Porto della Giungla",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Questa area è la prima urbanizzata del Quartiere, con la fermata della MetroCismarina e i collegamenti stradali tra tunnel nella roccia e darsene. La Sede del Quartiere Giungla è stata costruita originariamente in epoca reale ed espansa molto più recentemente, in modo disordinato appositamente per ricordare il disordine della flora locale.",
+          "Il Porto è uno dei punti di partenza verso Grontolom, mai utilizzato appieno ma sempre tenuto in considerazione per la sua storia e per la sua struttura, invariata da anni."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-6-giungla-parlamento-superiore",
+        "name": "Parlamento Superiore",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Parlamento Superiore doveva essere costruito non lontano dal Centro Storico di Cismarina, in un punto centrale della Repubblica Federale, e in un punto preferibilmente non utilizzato. Dopo vari concorsi e studi si è deciso per adattare parte di Borghetto della Giungla al nuovo scopo: la deforestazione e l’adattamento del terreno hanno richiesto forse più tempo della costruzione dell’immensa struttura.",
+          "Insieme al Parlamento Superiore, costruito in magnifica pietra bianca e con una sala centrale adibita ad emiciclo e una sala inferiore per le riunioni, sono state costruite le strade di collegamento e la nuova entrata della fermata di Borghetto della Giungla, che dà direttamente sulle scale del Parlamento Superiore."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-7-q70",
+    "city": "Cismarina",
+    "name": "Quartiere 7 - Q70",
+    "paragraphs": [
+      "Ad est del Monte Rodolfo si estendeva un enorme territorio inesplorato e collinare, che i Re di Cismarina hanno deciso in modo lungimirante di urbanizzare ed aggregare alla Città.",
+      "Era ancora l’epoca in cui i territori urbanizzati venivano totalmente spianati, come si può notare in tutta Cismarina (con il Quartiere San Fabrizio come unico caso in cui si è deciso per mantenere un’urbanizzazione che seguisse la forma del terreno, invece di optare per una totale spianata); sarebbe stato impossibile abbassare il terreno di tutto il nuovo Quartiere al livello 64, visto che l’altitudine media era più alta rispetto agli altri Quartieri, perciò si optò di livellare il terreno a 70. Questo, insieme alla decisione che il nuovo territorio sarebbe dovuto essere moderno e avveniristico, hanno portato i Re di Cismarina a scegliere un nome inusuale, ispirato da altri esempi in giro per il mondo.",
+      "Q70 è caratterizzato da un grande viale centrale, strutture moderne e ben distanziate, e alcuni punti d’interesse di grande importanza, come lo Stadio di Cismarina e il Museo di Arte Moderna di Cismarina."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-7-q70-stadio-di-cismarina",
+        "name": "Stadio di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Venne deciso che il nuovo Quartiere dovesse ospitare lo Stadio, visto lo slancio di modernità a cui si voleva arrivare con le nuove costruzioni.",
+          "Lo Stadio è la struttura sportiva più grande e importante dell’intera Repubblica Federale. La struttura di copertura è interamente in vetro, per permettere che la luce filtri sugli spalti; l’intero stadio venne costruito per permettere che l’accesso agli spalti fosse coperto da luce e pioggia. È ancora oggi una delle strutture più apprezzate della Città."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-7-q70-museo-di-arte-moderna-di-cismarina",
+        "name": "Museo di Arte Moderna di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il Museo venne costruito in lana, essendo la materia in quel periodo più abbondante. Si entra dal Viale Centrale e si accede alla sala d’ingresso, dalla quale si può accedere a destra alla sala conferenze e a sinistra all’esposizione permanente di opere.",
+          "La struttura in sé venne pensata con forme moderne, semplici ma allo stesso tempo funzionali e utili in ogni suo dettaglio. L’estensione stessa dell’edificio non va oltre il necessario: sala d’ingresso, sala conferenze e sala d’esposizione, nient’altro. Funzionalità e bellezza al primo posto."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-8-citt-alta",
+    "city": "Cismarina",
+    "name": "Quartiere 8 - Città Alta",
+    "paragraphs": [
+      "Quartiere adiacente a Chirichia, Villa e Centro Storico, Città Alta è stato inizialmente luogo di passaggio (tra le sue foreste, infatti, passava la prima ferrovia tra Villa e il Centro Storico) e poi, gradualmente, uno dei punti focali della vita cittadina.",
+      "Appena dopo la fondazione della Città di Cismarina, Città Alta divenne un obiettivo di conquista per i Re della Città: la prossimità con tre luoghi di importanza strategica attraeva molti degli urbanisti alla corte dei Re.",
+      "Iniziamo però con una curiosità: Città Alta, il nome del Quartiere, deriva da un errore di considerazione. Infatti, sebbene la parte del territorio ora occupata dalla Biblioteca era da sempre sopraelevata rispetto al Centro Storico e Chirichia, il resto del Quartiere era ad altitudine normale, a livello 64. Iniziato lo sviluppo del suo territorio, ormai il nome del Quartiere era rimasto appiccicato all’area e non si cambiò più la nominazione.",
+      "Città Alta fu per molto tempo solo l’area di passaggio tra Chirichia e Centro Storico, con il complesso bibliotecario con prigione annessa a fare da bastione per conquiste più a nord. Più avanti con il tempo, però, la Biblioteca diventò solo uno dei punti focali di un Quartiere che si espanse in modo graduale e ordinaato, con architettura e sviluppo non uniformi.",
+      "Il Viale che parte dalla Biblioteca e porta alla Cattedrale è il simbolo della conquista del territorio selvaggio da parte dell’essere umano. Tutta questa area era dominata completamente dalla vegetazione, e un passo alla volta è stata ripulita, urbanizzata e i materiali raccolti hanno aiutato grandemente alla costruzione di questo Quartiere."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-8-citt-alta-il-complesso-biblioteca-prigione",
+        "name": "Il Complesso Biblioteca - Prigione",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Inizialmente pensato come avamposto verso la foresta di Città Alta, una torre quasi cubica e semplice, l’area iniziale della struttura è stata aumentata di più di dieci volte. Ispirato ad un convento con un fantastico chiostro al centro, il Complesso Biblioteca-Prigione è una delle strutture storiche della Città. Per il costo dell’edificio e dell’allestimento, il Complesso ha subito lentissimi lavori per integrare quella che è stata l’idea originaria dei tempi dei Re, con la Biblioteca che è stata integrata successivamente alla costruzione, il piano della Prigione che è stato prima costruito totalmente, poi ha visto una ristrutturazione del soffitto con un innalzamento di un livello, e infine i lavori di pavimentazione del piano terreno avvenuti solo di recente, dopo più di dieci anni dai lavori di costruzione originali.",
+          "Venne usato lo stesso edificio per la costruzione della Biblioteca e della Prigione per la capienza della struttura, per la mancanza di altre alternative costruite all’epoca e per come la struttura venne storicamente ragionata."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-villaggio-del-sole",
+        "name": "Villaggio del Sole",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Villaggio del Sole è un territorio incluso nel Quartiere Città Alta che venne appianato tutto insieme mentre su Spotify ascoltavo molte volte “Village of the Sun” di Frank Zappa. Da lì deriva il nome dell’area urbanizzata."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-l-araldo-di-cismarina",
+        "name": "L’Araldo di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "L’Araldo di Cismarina, il giornale e società di pubblicazione editoriale della Città, venne fondato in epoca regale. Il primo palazzo ospitante la società fu basata su piani derivanti da palazzi degli anni ‘50 e ‘60, ideati sui principi cardine del Nuovo Razionalismo. Una doppia torre con un vano delle scale al centro aperto alla luce del sole. Nel Palazzo venne fondata la Società Editoriale Araldo di Cismarina, che pubblicò subito alcune importanti opere: la Costituzione Luciana, cioè la prima Costituzione della Città, e le Opere di Frank X.",
+          "L’edificio, caduto in disuso e mai davvero utilizzato, venne demolito. Sorgeva in prossimità di Villaggio del Sole."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-sede-delle-guardie-cittadine-ora-sede-del-museo-delle-bandiere-di-cismarina",
+        "name": "Sede delle Guardie Cittadine (ora sede del Museo delle Bandiere di Cismarina)",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Ad un certo punto, durante l’appianamento del terreno nell’area di Villaggio del Sole e messo a disposizione delle costruzioni molto più terreno di quanto inizialmente preventivato, si iniziò a pensare quali istituzioni mancassero alla Città, e un organo di polizia non era ancora stato istituito.",
+          "Si decise, perciò, di fondare l’organo delle Guardie Cittadine, sottoposto al Governatore seppur indipendente, e venne decisa la costruzione di un moderno edificio che le ospitasse.",
+          "Le Guardie Cittadine, di fatto, sono i golem di ferro che proteggono i Villagers. Il Palazzo, nonostante venne terminato in tempi record, non venne mai davvero allestito e divenne molto più recentemente la sede del Museo delle Bandiere di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-fontana-delle-cinque-torri",
+        "name": "Fontana delle Cinque Torri",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Sul lato est del palazzo delle Guardie Cittadine sorge una fontana composta da cinque torri, molto apprezzata dalla popolazione. Le Cinque Torri rappresentano, nel numero e nella rappresentazione, i cinque Governatori e Re tumulati al fianco nord del Mercato del Quartiere Monumentale - Monte."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-palazzo-della-banca-di-cismarina",
+        "name": "Palazzo della Banca di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Il sempre crescente commercio intercittadino richiese la costruzione di un edificio per la raccolta degli smeraldi e delle altre pietre preziose utili a stabilizzare l’economia della Città, affinché le risorse potessero essere raccolte in un unico posto invece che sparse in tanti forzieri in giro per il centro.",
+          "Si decise che il nuovo Palazzo dovesse avere una cassaforte capiente sotterranea e tutti gli uffici per i dirigenti, oltre che un vasto terrazzo all’ultimo piano.",
+          "La costruzione richiese molto tempo: venne deciso di utilizzare una pietra di colore giallo, cioè la sandstone, che era difficile da ottenere senza attingere alle risorse del Quartiere Deserto - Tempio (l’utilizzo della sabbia di quell’area venne impedito da una legge per evitare il deturpamento del territorio).",
+          "Più di recente, la cassaforte al piano sotterraneo è stata rinnovata per migliorare l’organizzazione delle risorse e per aumentarne la capienza.",
+          "La cassaforte è raggiunta dalla Linea Oro - Banca."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-villa-turchi",
+        "name": "Villa Turchi",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Magnifica e bellissima villa vittoriana in legno verde-azzurro del Nether, venne costruita su un’area di difficile utilizzo in Città Alta dal Governatore Filippo Turchi, uno dei più longevi e importanti della Storia della Città e dell’intera Repubblica Federale. Seppur contenuta rispetto a Villa Cismarina, è vasta e capiente e sempre volentieri utilizzata dai Governatori in carica per brevi soggiorni in zona.",
+          "Nel suo giardino vennero trovati tre cavalli scheletro in uno spazio di tempo brevissimo, tutti e tre salvati e per i quali venne costruita la stalla della Villa.",
+          "È anche uno dei pochissimi posti della Città in cui le api vivono indisturbate sulla piccola isola artificiale nel parco della Villa."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-la-cattedrale-di-cismarina",
+        "name": "La Cattedrale di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Magnifica Cattedrale ispirata a Notre-Dame di Parigi, è il luogo di culto più grande della Repubblica Federale.",
+          "Posteriore di qualche anno alla prima e importantissima Cattedrale di Grontolom, la sua costruzione fu una sfida per le sue dimensioni e perché i Re della Città non avevano ancora acquisito la conoscenza per non cadere dalle altezze pericolose.",
+          "La sua costruzione, avvenuta in tantissimo tempo per la mole di materiale e lavoro richiesto, costò alla Città quasi tutte le risorse a disposizione.",
+          "È dotata di due torri, come Notre-Dame; un’area di distribuzione del pane per i bisognosi; un balcone sopraelevato raggiungibile dalle due scale a chiocciola alla base delle torri, sia a nord che a sud della facciata; una cripta con le spoglie di tutti i Re della Città e con alcune delle spoglie dei Governatori; alcuni artefatti e oggetti importantissimi della storia di Cismarina e Grontolom, come l’Uovo di Drago conquistato dopo l’uccisione del Drago."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-circolo-dei-canottieri",
+        "name": "Circolo dei Canottieri",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Facente parte del Villaggio del Sole, costruito sul fiume, venne costruito il Circolo dei Canottieri per il divertimento dei Re e dei Governatori che volevano allenarsi nella navigazione veloce sul fiume che scorre in mezzo all’abitato di Cismarina.",
+          "Struttura moderna che porta al seminterrato illuminato con ampie vetrate, presenta una porta che permette l’accesso all’enorme cava creata in occasione della costruzione della Cattedrale di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-piazza-dei-quattro-pilastri",
+        "name": "Piazza dei Quattro Pilastri",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Piazza dei Quattro Pilastri, nel Villaggio del Sole, venne costruita con lo scopo di rappresentare i quattro pilastri della Città di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-palazzo-dell-araldo-di-cismarina-e-della-sede-del-quartiere",
+        "name": "Palazzo dell’Araldo di Cismarina e della Sede del Quartiere",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Uno dei palazzi più vasti della Città per copertura, imponenza e altezza, fu uno dei primi esperimenti di palazzo moderno e monumentale. Ristrutturato più volte per adattare il design ai tempi moderni e uniformarlo alla bellezza degli edifici vicini, ospita la sede del Quartiere Città Alta e l’Araldo di Cismarina, società editoriale originariamente ospitata a Palazzo dell’Araldo, abbattuto per obsolescenza."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-accademia-di-cismarina",
+        "name": "Accademia di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "L’Accademia di Cismarina è una struttura avveniristica e ultramoderna che ospita la Scuola di Architettura di Cismarina. Lì sono stati disegnati tutti i progetti più importanti della Città e della Repubblica Federale, ed alcuni disegni sono negli archivi della Città a disposizione di studiosi e curiosi."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-piazza-del-tappeto",
+        "name": "Piazza del Tappeto",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Piazza del Tappeto è stata costruita appena dietro Palazzo degli Scacchi (Quartiere 1 -  Villa), in un territorio per quasi un decennio abbandonato e molto mosso, impossibile da utilizzare. Venne per la prima volta adocchiato e appianato per permettere la costruzione di un’area urbanizzata attrattiva che permettesse un’alternativa di viaggio tra Città Alta e il Quartiere Pescatore senza passare da Villa.",
+          "Piazza del Tappeto prende il nome dalla forma della pavimentazione centrale e della strada, a forma di tappeto ovale, e gli stessi motivi decorativi richiamano quelli di un tappeto."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-8-citt-alta-piazza-dei-governatori-di-cismarina",
+        "name": "Piazza dei Governatori di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Una struttura coeva dell’Accademia di Cismarina, è un enorme spazio all’aperto e al chiuso seminterrato che avrebbe dovuto ospitare le lapidi commemorative di tutti i Governatori di Cismarina e, successivamente, della Repubblica Federale.\nQuesto aspetto non venne mai portato a termine per la lunghezza del lavoro e perché l’aggiornamento avrebbe richiesto uno sforzo più grande di quello che i Governatori sarebbero stati disposti a fare. Rimane, ancora oggi e nonostante tutto, uno spazio d’impatto visivo importante."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-9-san-fabrizio",
+    "city": "Cismarina",
+    "name": "Quartiere 9 - San Fabrizio",
+    "paragraphs": [
+      "Il Quartiere San Fabrizio è stato costruito in quella che era una penisola collinare che si estendeva dalla zona della Darsena di Quartiere Monumentale - Monte. Da semplice e disabitata penisola collinare, con l’espansione delle urbanizzazioni in ogni direzione decisa dal Governo della Città, venne deciso di costruire un borgo quasi in stile ligure. Le costruzioni vennero tenute di dimensioni moderate, tutte simili, le strade inerpicate verso la collina e poi a scendere verso il mare; venne costruito un borgo un po’ claustrofobico, ma piuttosto suggestivo e, nel suo complesso, unico in ogni suo dettaglio.",
+      "Il nome del Quartiere, in più, nasce dal fatto che nel periodo in cui l’ho costruito ascoltavo molto la musica di Fabrizio De Andrè."
+    ],
+    "landmarks": [],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-10-aggiunta",
+    "city": "Cismarina",
+    "name": "Quartiere 10 - Aggiunta",
+    "paragraphs": [
+      "Il Quartiere Aggiunta è stato ispirato da un viaggio a Barcellona nel 2017: nasce, infatti, dall’osservazione del quartiere dell’Eixample per la sua struttura, per la sua ripetitività e per la sua storia. La stessa parola, Eixample, significa letteralmente “espansione”; perché suonasse meglio, ho scelto che il nuovo Quartiere di Cismarina si chiamasse Aggiunta.\nIl principio di costruzione era lo stesso dell’Eixample, dopotutto: venne decisa l’urbanizzazione di un grosso pezzo di territorio precedentemente non adatto per le costruzioni, e venne suddiviso in parti eque e in isolati quadrati, intersecati da strade della stessa misura. Ma, a differenza dell’Eixample di Barcellona, le costruzioni all’Aggiunta dovevano essere alte, imponenti e tutte moderne. Era, dopotutto, il Quartiere nuovo che portava direttamente alla Cattedrale maestosa di Cismarina, perciò tutto il contorno doveva essere altrettanto maestoso e impressionante per bellezza e grandezza.",
+      "Venne deciso, per questo motivo, che l’Aggiunta dovesse essere il Quartiere dei grattacieli. La sistematicità con cui vennero costruiti altissimi palazzi per ogni scopo non ebbe precedenti e non ha ancora avuto eguali. L’Aggiunta divenne teatro di sperimentazione architettonica, e tutt’oggi il colpo d’occhio sia da lontano che da vicino è tra le migliori cartoline che la Città possa avere."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-10-aggiunta-il-tempio-civile",
+        "name": "Il Tempio Civile",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Venne costruito come contraltare cittadino alla Cattedrale di Cismarina, nello stesso modo in cui San Petronio a Bologna venne finanziato e costruito dalle autorità cittadine e dalla popolazione in risposta alla Basilica di San Pietro, sempre a Bologna.",
+          "A differenza di questo caso, però, il Tempio Civile venne eretto e consacrato ad un culto non ufficiale, cioè onorare il Governatore nelle sue opere e funzioni.",
+          "Costruito totalmente in cemento bianco, possiede una delle arcate più alte e imponenti della Repubblica."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-istituto-per-gli-studi-dello-sviluppo-cittadino",
+        "name": "Istituto per gli Studi dello Sviluppo Cittadino",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "All’Aggiunta era disponibile uno spazio impossibile da urbanizzare: venne spianato con una sopraelevazione innaturale (si definisce sopraelevazione innaturale quando i vuoti del terreno non vengono ricoperti di terreno ma si decide, per velocità e praticità, di creare una struttura alta un solo livello all’altezza desiderata: è la stessa tecnica usata per le basi alle Cattedrali di Cismarina e Vestia) tutta l'area sulla quale vennero costruiti sia l’Istituto per gli Studi dello Sviluppo Cittadino, sia la Statua all’Ingegno Umano.",
+          "L’Istituto venne costruito in pietra e vetro, ed è di un'altezza che non impedisce la vista della Cattedrale da Largo Frank X.",
+          "Nonostante la bellezza della struttura, la centralità urbana e i progetti, non venne mai davvero utilizzata in quanto i Governatori vollero tenere la progettazione urbana per sé."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-la-statua-all-ingegno-umano",
+        "name": "La Statua all’Ingegno Umano",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Dopo l’introduzione del rame nel mondo vennero accumulate riserve ingenti senza che potessero essere usate per alcuno scopo se non per costruire blocchi. Venne deciso, quindi, di erigere una statua sullo stile della Statua della Libertà imitando il materiale originale e interpretando la posa. La statua, una volta costruita, venne adornata di una bellissima base e di un giardino; l’opera venne dedicata all’Ingegno Umano che ha permesso la creazione di tutto quello che è presente nella Repubblica, e oltre."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-palazzo-del-commercio",
+        "name": "Palazzo del Commercio",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "In uno dei “riquadri” rimasti ancora sguarniti da costruzioni imponenti, all’Aggiunta venne deciso di innalzare un palazzo sullo stile del World Trade Center One, la torre che ha sostituito le Torri Gemelle a New York. Su quello stile, venne eretto un bellissimo palazzo ad inclinazioni variabili tra i più alti della Città di Cismarina. Il palazzo ospita l’Autorità per il commercio di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-palazzo-mornintoni",
+        "name": "Palazzo Mornintoni",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "Palazzo Mornintoni venne costruito dal Governatore Oleg Mornintoni, dal quale cadde e morì. Divenne il palazzo più alto della Città, e al suo interno è presente uno degli ascensori a bolle costruiti nella Repubblica.",
+          "Luminosissimo, sul lato sud è stata affissa una scritta luminosa imponente che riporta il nome del Quartiere Aggiunta; sul lato est, invece, è stata realizzata una parete tempestata di lanterne visibile da centinaia di cubi di distanza.",
+          "Il palazzo è luminoso grazie all’ingresso di luce naturale permesso dalla presenza di vetrate ampissime, e la punta della struttura è in vetro e pietra ed è in stile contemporaneo."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-istituto-di-lingua-cismarina",
+        "name": "Istituto di Lingua Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "È una delle prime strutture costruite sull’allora nuovo reticolato dell’Aggiunta.\nL’Istituto di Lingua Cismarina venne costruito per la volontà del Parlamento di creare una neolingua ufficiale della Città, il Cismarino, che doveva sostituire l’italiano e l’inglese nelle comunicazioni ufficiali, e doveva affiancare l’italiano nelle comunicazioni orali.",
+          "Venne iniziata la scrittura del dizionario e della Grammatica Cismarina, ma la mole di lavoro si rivelò imponente e impossibile da portare a termine se non nel corso di anni, e venne inizialmente accantonato; venne poi portato a termine nel giorno 9999 su nuova spinta del Governatore xxx. L’Istituto è attualmente in funzione e finanziato dal Governo della Città. Il Governatore è de iure anche il Presidente dell’Istituto."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-museo-di-cismarina",
+        "name": "Museo di Cismarina",
+        "paragraphs": [
+          "Costruito nel 4444 dal 999° Governatore ecc.",
+          "I Governatori di Cismarina decidettero di costruire una struttura all’Aggiunta che ricalcasse quelle presenti sui piers di Brighton: venne scelto per lo scopo un terreno non reticolato che permettesse di espandere la struttura in larghezza più che in altezza, a differenza del resto del Quartiere. Una volta costruita l’imponente struttura, venne deciso che dovesse ospitare il Museo di Cismarina.\nIl Museo di Cismarina ha lo scopo di contenere ogni blocco presente nel mondo, con descrizione e spiegazione."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-gli-alloggi-di-basalto-e-la-colonna-di-basalto",
+        "name": "Gli Alloggi di Basalto e la Colonna di Basalto",
+        "paragraphs": [
+          "Di fronte all’entrata del Museo di Cismarina venne provato un esperimento scientifico, il primo del suo tipo, per la creazione di basalto. L’esperimento riuscì perfettamente, e da tutto il basalto ricavato dal nulla (grazie al contatto tra ghiaccio e lava) venne ricavata abbastanza materia da costruire una serie di alloggi e una torre che venne costruita dove avrebbe dovuto continuare il Largo Frank X verso il territorio inesplorato che sarebbe poi diventato, dopo anni, il primo nucleo della Città di Vestia.",
+          "Gli Alloggi sarebbero dovuti servire per ospitare dei Villagers, ma non sono ancora stati allocati."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-palazzo-dei-partiti",
+        "name": "Palazzo dei Partiti",
+        "paragraphs": [
+          "Il Palazzo dei Partiti venne costruito in fretta. Serviva una costruzione nuova e all’Aggiunta lo spazio non mancava: venne deciso dunque di dare uno spazio ufficiale ai Partiti operanti sul territorio.",
+          "I piani sono tre: uno occupato dal Partito dello Sviluppo, e uno occupato dal Partito Federalista. Il terzo è stato occupato a turno dal Partito più rappresentativo del momento storico di riferimento, ma ora è uno spazio aperto alle discussioni democratiche e alle conferenze dei partiti non rappresentati nei Parlamenti."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-le-case-a-schiera",
+        "name": "Le Case a Schiera",
+        "paragraphs": [
+          "Costruite su Largo Lucio II Costituente, le Case a Schiera vennero costruite su modello inglese, sebbene grandi del doppio. Le sette case richiesero una ingente somma di risorse, vista la quantità di cemento e vetro e legno che venne impiegata. Sono forse uno dei punti più dissonanti dell’intero Quartiere, ma sono parte del progetto di popolamento dell’area."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-zona-cercati",
+        "name": "Zona Cercati",
+        "paragraphs": [
+          "Il Governatore Cercati decise di continuare la costruzione dell’Aggiunta dopo una serie di operazioni nel resto della Città. Per questo scopo, mise in campo le forze dell’Accademia di Cismarina che, con i suoi architetti e ingegneri, trovarono idee e forze per varie costruzioni di chiaro impatto e bellezza che diedero finalmente all’Aggiunta la sensazione di modernità che era stata pensata fin dalla sua fondazione. Questa area si trova nella zona sud del Quartiere; i suoi confini sono Largo Lucio II Costituente ad ovest e il fiume ad est; e il ponte per il Quartiere Isola a nord e la Stazione MetroCismarina Tamborina, sulla Linea Rossa."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-torre-michelini",
+        "name": "Torre Michelini",
+        "paragraphs": [
+          "Costruzione all’Aggiunta, Zona Cercati.",
+          "Il nome del palazzo deriva dalla forma simile al fisico dell’Omino Michelin, incluse le gambe (cioè, in questo caso, i quattro pilastri fondanti della struttura).",
+          "Torre di uffici."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-torre-galli-angiolo",
+        "name": "Torre Galli-Angiolo",
+        "paragraphs": [
+          "Una delle torri più suggestive del Quartiere Aggiunta, venne costruita dal Governatore Galli che continuò il lavoro impressionante e faticoso del Governatore Cercati. Ha una enorme quercia al centro della base."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-torre-cercati",
+        "name": "Torre Cercati",
+        "paragraphs": [
+          "Torre costruita dal Governatore Cercati, costituita da appartamenti indipendenti collegati da una scalinata, con foyer e ascensore idraulico. L'appartamento più in alto è stato sempre utilizzato dai Governatori in visita in Città, specie nel periodo della costruzione di Villa Vesti, per mancanza di letti più vicini e per la possibilità di vedere i lavori imponenti dall'alto e dalla giusta distanza.",
+          "Ogni appartamento è arredato e pronto per essere abitato."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-palazzo-degli-abeti",
+        "name": "Palazzo degli Abeti",
+        "paragraphs": [
+          "Costruito nel 9999, è stato costruito con il legno ricavato dal disboscamento del Quartiere Aggiunta durante la sua prima urbanizzazione. È stato per molto tempo il palazzo più alto del Quartiere, ed è interamente costruito in legno di abete. Ospita attualmente la sede del Quartiere Aggiunta e ha un ascensore idraulico installato."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-palazzo-galli-handel-detto-il-pianoforte",
+        "name": "Palazzo Galli-Handel (detto “Il Pianoforte”)",
+        "paragraphs": [
+          "Uno dei palazzi più inusuali della Città, ha una forma che richiama vagamente un pianoforte verticale. È stato designato a palazzo di uffici."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-fontana-del-cascone",
+        "name": "Fontana del Cascone",
+        "paragraphs": [
+          "Per dare più aria al Quartiere e intervallare leggermente la foresta di palazzi, venne deciso di costruire una fontana larga quanto un palazzo. Il suo orientamento è ovest-est, ed è formata da una cascata unica che cade gentilmente in una vasca ovale."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-torre-avviluppata",
+        "name": "Torre Avviluppata",
+        "paragraphs": [
+          "Iniziata come palazzo e poi interpretata come struttura artistica, la Torre Avviluppata è ad oggi uno dei simboli dell’Aggiunta nonostante sia una costruzione tra le più recenti. Riscontrata la mancata necessità di nuovi spazi utilizzabili, la costruzione del palazzo venne rapidamente convertita a spazio artistico e piazza per eventi pubblici."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10-aggiunta-palazzo-metrocismarina",
+        "name": "Palazzo MetroCismarina",
+        "paragraphs": [
+          "Imponente palazzo tra i primi costruiti all’Aggiunta, è la sede dell’Autorità della MetroCismarina, che si occupa di tutti i trasporti su rotaia della Repubblica."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-10b-isola",
+    "city": "Cismarina",
+    "name": "Quartiere 10b - Isola",
+    "paragraphs": [
+      "In mezzo al fiume che divide il Palazzo del Governo dal Quartiere Aggiunta, conosciuta fin dalla scoperta del territorio di quella che sarebbe diventata la Repubblica, sorge un’isola. Sebbene centrale nel panorama della Città, l’isola non venne urbanizzata né usata per alcuno scopo per un decennio.",
+      "Si susseguirono progetti che non diedero inizio ad alcun lavoro: prima si pensò di farne una locanda, poi un carcere, poi un istituto religioso. Nulla in questo crogiuolo di idee portò ad una sola azione concreta.",
+      "Improvvisamente, grazie alla spinta decisiva del Governatore Galli, qualcosa si mosse. Era ormai inaccettabile avere un’isola nel bel mezzo del fiume che non avesse nessuno scopo, ad un passo dal rigoglioso Quartiere dell’Aggiunta e a due passi dal Palazzo del Governo, entrambi punti focali della vita della Città di Cismarina. Lo studio di urbanizzazione iniziò il giorno 6418, e i lavori iniziarono subito dopo.",
+      "Si iniziò a spianare il terreno, ad adattarlo in modo che fosse pronto per qualsivoglia scopo. C’è da dire che almeno inizialmente lo scopo non era ancora stato pensato, ma venne ragionato che iniziare a lavorare fosse meglio che procrastinare ulteriormente.",
+      "L’isola, urbanizzata e pronta per essere usata, venne inaugurata gradualmente alla presenza del Governatore Galli (con il primo ponte denominato Gentile, verso l’Aggiunta, inaugurato il giorno 6423, e il secondo ponte verso Villa Turchi, in Città Alta, inaugurato due giorni dopo, il 6425).",
+      "Immediatamente, i principali fautori dell’urbanizzazione presenti in Parlamento che erano legati per vari motivi al territorio dell’isola (chi per scopi commerciali, chi per appartenenza territoriale, chi per speranze di lungo corso, chi semplicemente per la grandezza della Città di Cismarina) iniziarono a spingere il Governatore e gli altri membri del Parlamento perché, una volta terminata l’urbanizzazione, l’isola diventasse Quartiere a sé stante. Il Governatore, non vedendoci nulla di contrario al bene della Città né vedendo criticità nei desideri dei propugnatori dell’idea, approvò la proposta e fece costruire la Sede del Quartiere Isola nel giorno 6428, a patto che però l’isola si dotasse di più edifici di vario uso.",
+      "Dopo varie costruzioni, inclusa una bellissima torre costruita nello stile gotico-latino di Cismarina utilizzato già per la Torre del Solido, il giorno 6434 venne sottoposta all’attenzione del Parlamento e del Governatore la richiesta di riconoscimento dello Status di Quartiere Indipendente all’Isola, che venne approvata quattro giorni dopo, il 6438, dal Parlamento di Cismarina."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-10b-isola-ponte-gentile",
+        "name": "Ponte Gentile",
+        "paragraphs": [
+          "Ponte in sasso che permette l’attraversamento del fiume in direzione Quartiere Aggiunta, è un’opera unica perché è costruito per metà sul fiume e per metà sulla spiaggia. Le arcate del ponte sono ampie, e permettono alle imbarcazioni una navigazione senza intoppi. Lo stile del ponte richiama involontariamente gli archi ampi di London Bridge, nonostante la ben più corta lunghezza."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10b-isola-taverna-dell-isola",
+        "name": "Taverna dell’Isola",
+        "paragraphs": [
+          "Una delle poche edificazioni a scopo ricreativo in tutta la Repubblica, la Taverna è pensata come luogo di ritrovo per i pochi abitanti dell’Isola. Di dimensioni ed estensione modesta, è stata costruita ottimizzando lo spazio sul versante sud del territorio del piccolo Quartiere."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10b-isola-mura-di-cinta",
+        "name": "Mura di Cinta",
+        "paragraphs": [
+          "Il Quartiere Isola è l’unico nella Repubblica ad essersi totalmente dotato di mura di cinta. Non è chiaro perché gli abitanti e i difensori dello status indipendente del Quartiere siano così protettivi del proprio territorio, essendo accerchiati totalmente dalla Città di Cismarina e ad un passo dal Palazzo del Governo."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-10b-isola-torricciola-dell-isola",
+        "name": "Torricciola dell’Isola",
+        "paragraphs": [
+          "Non c’è Quartiere senza punto dell’attenzione, e in questo caso l’attenzione è rapita dalla piccola torre in stile gotico-latino di Cismarina, una parziale copia in scala ridotta della Torre del Solido costruita precedentemente nel Centro Storico. La torre è dotata di scala e punto panoramico."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-11-pescatore",
+    "city": "Cismarina",
+    "name": "Quartiere 11 - Pescatore",
+    "paragraphs": [
+      "La zona dove oggi sorge il Quartiere Pescatore, durante l’età reale, semplicemente l’insieme delle terre a nord del Quartiere Villa; non è mai stato, nel corso del Regno di Grontolom e Cismarina, oggetto di mire espansionistiche,  nonostante varie incursioni nella fitta foresta e sui terreni che, all’epoca, non fecero pensare ad una colonizzazione né tantomeno ad una urbanizzazione sistematica.",
+      "Le cose cambiarono con l’avvento della Repubblica. Per la sopracitata vicinanza del territorio con il Quartiere Villa, uno dei più importanti della Repubblica e all’epoca uno dei più centrali, diventò chiaro nel corso del tempo che l’attenzione dei Governatori democratici venisse attratta da così tanto territorio quasi inesplorato e in assoluto non urbanizzato, vista la graduale e stabile crescita della Città di Cismarina e la carenza di territori facilmente integrabili.",
+      "Il Governatore Gaetano Poppi, nel giorno 3490 durante la Sesta Legislatura, progettò per la prima volta l’espansione territoriale verso nord, esplorando il territorio impervio in modo da capire quale fosse il limite naturale al quale fermarsi. Venne anche capito, grazie a queste esplorazioni, che il territorio di Cismarina è costituito su una enorme penisola circondata dal mare a nord, a est e a sud. Venne, per questo motivo, considerato sensato che l’immenso territorio a nord della Città dovesse far parte della Città, in un modo o nell’altro.",
+      "Il Governatore Todd Tergi, uno dei grandi della storia della Repubblica, nel corso della Settima Legislatura, corrispondente con la sua prima esperienza al Governo della Città di Cismarina, nel giorno 3514 approvò l’annessione dei terreni a nord della Villa fino al mare. Nell’enorme area inizialmente definita come Territorio Nord venne costruita, dopo soli tre giorni dall’annessione, la grande direttrice stradale verso nord che parte da Piazza della Villa fino alla costa che delimitava il nuovo confine della Città.",
+      "La grande strada venne chiamata Via del Pescatore, e il motivo si è perso nel tempo: molto probabilmente venne pensato che, essendo quello un territorio legato al mare che lo circonda ed essendo presenti molte insenature, in un’epoca precedente dovesse essere una zona di pesca per popolazioni di cui non si sa assolutamente nulla; altre leggende parlano di un unico pescatore che è stato trovato, esattamente nel punto in cui finisce la strada, che pescava solitario e che è scomparso appena i lavori per il collegamento stradale lo hanno raggiunto.",
+      "Il Governatore Todd Tergi decise di costruire una chiesetta dedita al culto di Frank X alla fine della nuova strada, e la chiamò Chiesetta del Pescatore. Visto l’isolamento in cui visse per centinaia di giorni, diventò in breve tempo meta di pellegrinaggio e luogo di culto per la cittadinanza.",
+      "Si decise anche che la sezione del nuovo territorio annesso che si trovava ad ovest del fiume non potesse venire urbanizzata: fu istituita, di conseguenza, la prima ed unica Riserva Naturale della Città di Cismarina (Settima Legislatura, 3538), che è ancora oggi esistente. La Riserva Naturale ha costituito per decine e decine di Legislature un Quartiere indipendente con regole ferree contro l’urbanizzazione e l’utilizzo delle sue risorse, ma di recente è stata riunita al Quartiere Pescatore; mantiene il suo status protetto nonostante la perdita dell’indipendenza di Quartiere.",
+      "Sempre sotto la spinta di Todd Tergi, al Quartiere Pescatore venne sperimentato un nuovo tipo di architettura pubblica che si rifaceva all'Art Déco. Questo nuovo stile venne adattato per la prima volta alla costruzione del primo Palazzo dello Sviluppo (Ottava Legislatura, 3560-3575), primo di una serie mai portata a termine il cui scopo era l’utilizzo e lo sviluppo urbano di zone isolate all’interno del territorio della Città; l’esempio del Palazzo dello Sviluppo del Quartiere Pescatore fu un successo, per la bellezza dell’edificio, per la sua funzionalità e per le strutture ausiliarie che gli vennero affiancate, come il Palazzo della Borsa (Ottava Legislatura, 3589) e la Piazza del Palazzo dello Sviluppo; questo esempio riuscito, però, non ebbe seguito in altre parti della Città di Cismarina.",
+      "Dopo questo grande successo, il Governatore Todd Tergi concentrò i suoi sforzi in tante altre zone della Città ma scelse il Quartiere Pescatore per la costruzione dell’Ara Tergis, il suo personale Edificio celebrativo del Centenario di Governo della Città.",
+      "Fu anche il primo Governatore a pensare all’utilizzo delle vastissime aree non ancora utilizzate nel Quartiere per la costruzione di edifici produttivi ed industriali. Infatti, è grazie a Todd Tergi che iniziarono i lavori per la Fabbrica Cismarina Uova Autoctone (iniziata nell’Undicesima Legislatura, 3707, e portata a termine da Brianno Adami nella Dodicesima, 3780) e che per la prima volta si intuì il potenziale industriale della zona est del Quartiere Pescatore.",
+      "Il Governatore Fiorenzo Giganti, durante la Dodicesima Legislatura nel giorno 3752, teorizzò la possibilità di un collegamento ferroviario di superficie tra il Quartiere Pescatore e la Palude di Grontolom, vista la relativa vicinanza tra i due lembi di terreno entrambi all’epoca appartenenti alla Città di Cismarina; la sua costruzione venne poi posticipata fino alla Venticinquesima Legislatura, con il Ponte dedicato a Todd Tergi costruito dal Governatore Todd Andres Tergi, suo nipote: la progettazione avvenne nel giorno 4418, mentre i lavori finirono nel 4430.",
+      "Seguirono poi i lavori per rendere del Quartiere Pescatore il primo della Città a dotarsi di una zona industriale: infatti, dopo l’iniziale costruzione della Fabbrica delle Uova, nella stessa zona vennero costruiti altri stabilimenti produttivi: fu infatti lì che venne costruita una Fabbrica di Ferro da Lucio Vinnisoci nel 5027 durante la Trentacinquesima Legislatura, una Fabbrica di carne bovina e cuoio soli tre giorni dopo, una Fabbrica di Canna da Zucchero con raccolta su rotaie costruita da Giuseppe Carsoni nel 5075 durante la Trentaseiesima Legislatura e una seconda Fabbrica di Ferro venti giorni dopo, a sostituire la prima non più funzionante, poi rinnovata ancora una volta dal Governatore Nuccio Altanti nel 6172 durante la Cinquantottesima Legislatura.",
+      "Nel Quartiere avvenne anche il primo passaggio di sovranità territoriale tra la Città e la Chiesa di Frank X: infatti, durante la costruzione dell’importante Monastero della Chiesetta del Pescatore (iniziato a costruire da Silvio Parri nel 5041 durante la Trentacinquesima Legislatura), il Governatore decise di donare i terreni su cui stavano venendo costruiti gli edifici monastici all’istituto religioso, di fatto estromettendo l’autorità Cittadina per la prima volta. Questo fu il primo ma non ultimo caso in cui la Città si restrinse di dimensioni dalla sua fondazione: infatti, più di recente la Città di Cismarina e la Città di Vestia, in epoca Federale, si accordarono con l’intercessione del Parlamento riguardo la cessione di un terreno utilizzato dalla Zona Industriale di Vestia per evitare future controversie (Legge 19, firmata da Luciano Vesti durante la Settantacinquesima Legislatura nel giorno 7014).",
+      "Il Quartiere Pescatore è anche sede del più grande porto della Repubblica, costruito dentro l’insenatura naturale a nordest: le sue operazioni sono regolamentate dall’Autorità Portuale di Cismarina, con sede nell’edificio costruito appositamente dal Governatore Nico Vinnisoci durante la Trentaduesima Legislatura tra il giorno 4876 e il 4881. I vari fondaci per lo stoccaggio di materie provenienti da oltremare sono stati costruiti posteriormente."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-11-pescatore-chiesetta-e-monastero-del-pescatore",
+        "name": "Chiesetta e Monastero del Pescatore",
+        "paragraphs": [
+          "Primo territorio della Repubblica donato alla Chiesa di Frank X. La costruzione della Chiesetta risale alla prima urbanizzazione del Quartiere Pescatore, mentre il Monastero e i relativi giardini sono posteriori.",
+          "Il Monastero consta di un grande corridoio dotato di ampie vetrate verso sud, affacciate sul giardino, e verso nord, affacciate sul mare. Alla fine del grande corridoio è stato costruito un refettorio con tavolata capace di nutrire dieci persone contemporaneamente.",
+          "La Chiesetta era una delle più umili e isolate della Città, e forse per questo è stata per anni oggetto di venerazione da parte dei Cittadini credenti, che si incamminavano verso Via del Pescatore per visitare il luogo di culto e trovare un po’ di silenzio e pace nel profondo nord della Città."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-11-pescatore-villino-san-francesco",
+        "name": "Villino San Francesco",
+        "paragraphs": [
+          "Villa di dimensioni ridotte costruita sul fiume da Todd Tergi nel periodo di prima urbanizzazione della Città, principalmente come residenza del Governatore e magazzino delle risorse raccolte durante l’opera di adattamento dei terreni per la costruzione degli edifici del nuovo Quartiere. Dotato di varie camere per lo storaggio delle risorse, una camera da letto, un molo sul fiume, una camera per le fucine e un ampio sottotetto con finestra panoramica. È ancora oggi una delle Residenze Ufficiali preferite dai Governatori della Repubblica, sebbene non sia più utilizzata come un tempo."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-11-pescatore-zona-industriale",
+        "name": "Zona Industriale",
+        "paragraphs": [
+          "Questa è stata la prima Zona Industriale della Città di Cismarina. Nel corso degli anni e delle Legislature è stata dotata di più e più macchine produttive e Fabbriche, ma tutto partì dalla Fabbrica Cismarina Uova Autoctone, un complesso edificio dedicato esclusivamente alla produzione di uova, ad oggi ancora in attività e di fatto l’edificio costruito appositamente a scopo produttivo da più tempo in attività nell’intera Repubblica.",
+          "Seguirono fabbriche del ferro, della carne bovina e del cuoio, e della canna da zucchero.",
+          "Ad oggi, la Zona Industriale del Quartiere Pescatore è, seppur ancora in attività, non frequentemente utilizzata in quanto la sua posizione non è centrale per la vita produttiva della Repubblica, ma rimane di vitale importanza per un prossimo ulteriore sviluppo del Quartiere."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-11-pescatore-porto-di-cismarina",
+        "name": "Porto di Cismarina",
+        "paragraphs": [
+          "Il porto più importante della Repubblica è sicuramente quello situato nella Baia del Pescatore. È il porto più a nord della Città di Cismarina, ed è costituito da vari edifici a scopo gestionale e di stoccaggio delle risorse recuperate nelle spedizioni d’oltremare.",
+          "La Baia del Porto è assillata dal problema dei Guardiani, che cercano di colpire costantemente le imbarcazioni durante la fase di attracco e scarico, e che hanno indirettamente causato la morte del glorioso Governatore Vesti."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-11-pescatore-palazzo-dello-sviluppo-e-piazza",
+        "name": "Palazzo dello Sviluppo e Piazza",
+        "paragraphs": [
+          "Primo di una serie mai portata a termine di palazzi il cui scopo era originariamente lo sviluppo urbano di aree meno servite e meno centrali sul territorio della Città di Cismarina, il Palazzo dello Sviluppo costruito al Quartiere Pescatore è stato pensato e costruito in un adattamento dello stile Art Déco e ha dimensioni superiori a qualsiasi altra struttura presente nel Quartiere. L’opera di urbanizzazione comprende anche la Piazza del Palazzo dello Sviluppo, sulla quale affacciano la Torre di avvistamento, costruita in zona sopraelevata rispetto al resto delle strutture, e il Palazzo della Borsa.",
+          "La serie di Palazzi dello Sviluppo venne interrotta sul nascere per l’evidente carenza di risorse da poter impiegare nella costruzione di opere così imponenti in modo sistematico."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-11-pescatore-palazzo-della-borsa",
+        "name": "Palazzo della Borsa",
+        "paragraphs": [
+          "Costruito su parte del costone della collina che porta al Campidoglio del Quartiere Villa, il Palazzo della Borsa venne costruito per dare uno scopo innovativo ad una parte della Città sottoutilizzato e sottosviluppato, ossia costituire un mercato azionario.",
+          "La mancanza, ancora oggi, di un sistema economico sul territorio della Repubblica in cui è possibile costituire società per azioni ha impedito l’utilizzo del Palazzo della Borsa per il suo scopo originario.",
+          "Rimane, nonostante tutto, uno dei Palazzi più imponenti e meglio realizzati nel quadrante nord della Città di Cismarina."
+        ],
+        "image": ""
+      },
+      {
+        "id": "cismarina-quartiere-11-pescatore-ara-tergis",
+        "name": "Ara Tergis",
+        "paragraphs": [
+          "Realizzato in occasione del Centesimo giorno di Governo di Todd Tergi, l’Ara Tergis sorge sulla parte est della collina su cui sorge il Campidoglio del Quartiere Villa. Realizzato principalmente in legno ricavato dall’abbattimento degli alberi di abete necessario per lo sviluppo urbano del Quartiere Pescatore, è un’opera di impatto visivo notevole nonostante la sua altezza misurata.",
+          "Presenta una ampia sala da raduno su pianta quadrata e una scalinata per l’accesso dei visitatori."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-12-goccia",
+    "city": "Cismarina",
+    "name": "Quartiere 12 - Goccia",
+    "paragraphs": [
+      "Il Quartiere Goccia è stato annesso in epoca reale. Poco altro è successo da quel giorno, peraltro perso nel tempo.",
+      "Una fermata della MetroCismarina lo ha raggiunto; la Circonvallazione di Cismarina lo ha lambito; una strada importante ma che porta verso il nulla è stata costruita. Il terreno è stato adattato, ma nulla è ancora successo. E il Quartiere Goccia aspetta."
+    ],
+    "landmarks": [],
+    "image": ""
+  },
+  {
+    "id": "cismarina-quartiere-13-ad-mia",
+    "city": "Cismarina",
+    "name": "Quartiere 13 - Adémia",
+    "paragraphs": [
+      "Adémia è il Quartiere il cui territorio è più distante dal centro di Cismarina, a più di 2000 cubiti dal Centro Storico. È costituito da un villaggio, gradualmente migliorato ed allargato nel corso degli anni. Vista la distanza enorme a cui il Quartiere si trova, i Re e i Governatori della Repubblica raramente vi si recarono.",
+      "La storia del Quartiere Adémia affonda le sue radici in epoca reale, ma i registri della Città non riportano con esattezza né chi tra Re Adémo I e Re Adémo II Magno fu responsabile per la prima colonizzazione del villaggio, né il giorno in cui il villaggio è stato raggiunto per la prima volta.",
+      "Adémo, come nome proprio di persona, deriva dal greco: la a privativa anticipa la particella demo, da demos, cioè popolo; venne inventato per sottolineare la mancanza, in quel periodo storico, di abitanti sul territorio del Regno.",
+      "Nulla o quasi accadde tra la prima colonizzazione, la fine del Regno e l’inizio della democrazia Cittadina, sebbene si può ricordare lo storico arrivo della ferrovia a collegare direttamente la Città di Cismarina al villaggio remoto.",
+      "Ci fu da aspettare fino alla Cinquantaduesima Legislatura, con il Buon Governo di Omobono Campionesi, perché lo status di Adémia passasse da semplice colonia a Quartiere della Città.",
+      "Omobono Campionesi scelse di elevare il villaggio a Quartiere perché, a differenza di decine e decine di altri villaggi scoperti nel corso degli anni, Adémia rimase legata alla Città di Cismarina da motivi storici, per il suo passato in epoca reale e per gli sviluppi che furono portati a compimento nel corso del tempo."
+    ],
+    "landmarks": [
+      {
+        "id": "cismarina-quartiere-13-ad-mia-villa-ad-mia-campionesi",
+        "name": "Villa Adémia - Campionesi",
+        "paragraphs": [
+          "Il Governatore Omobono Campionesi visitò Adémia durante il suo mandato e, non per ego ma per lustro del Quartiere, decise di costruire una Villa Governatoriale di tutto rispetto che sostituisse l’alloggio storico utilizzato fin dall’epoca reale.",
+          "Il risultato fu una residenza sul lato nord del Quartiere, affacciata sul mare, con un ampio magazzino interno e il collegamento agli alloggi utilizzati in epoca reale, così da integrare la storia con l’innovazione."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "grontolom-quartiere-1-spawn",
+    "city": "Grontolom",
+    "name": "Quartiere 1 - Spawn",
+    "paragraphs": [
+      "Tutto nacque qui. Questo è il punto in cui, secondo la leggenda, Re Grontolom venne alla luce. Non per nascita, ma per materializzazione, un fatto soprannaturale. Lo stesso giorno della sua apparizione, per ambientarsi e per trovare un rifugio, costruì una piccola residenza a due piani con lo stretto necessario. Una volta recuperata la lana per il primo giaciglio e la pietra per la prima fornace, raccolse risorse e si avviò lentamente verso l’area in cui, da lì a breve, sorse Grontolom Storica, il primo nucleo urbano della storia della Repubblica Federale.",
+      "Non ci sono registri sulle date della morte di Re Grontolom, Re di nulla e iniziatore di tutto, ma la sua storia fece cominciare l’intera epopea di Grontolom, Cismarina e Vestia.",
+      "Allo stato attuale, Spawn è un Quartiere a statuto speciale che non ha bisogno di una sede, e sul suo territorio non è possibile costruire alcun edificio, essendo protetto da un comune accordo per la sua conservazione."
+    ],
+    "landmarks": [
+      {
+        "id": "grontolom-quartiere-1-spawn-casa-spawn",
+        "name": "Casa Spawn",
+        "paragraphs": [
+          "Questa è l’unica costruzione in questo settore della Città di Grontolom. Il primo edificio mai costruito nella storia della Repubblica è in realtà una casa ricavata nella collina appena dietro il punto in cui Re Grontolom apparse. La data di inizio lavori è convenzionalmente il giorno 1."
+        ],
+        "image": ""
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": "grontolom-quartiere-2-grontolom-storica",
+    "city": "Grontolom",
+    "name": "Quartiere 2 - Grontolom Storica",
+    "paragraphs": [],
+    "landmarks": [],
+    "image": ""
+  },
+  {
+    "id": "grontolom-quartiere-3-nuova-grontolom",
+    "city": "Grontolom",
+    "name": "Quartiere 3 - Nuova Grontolom",
+    "paragraphs": [],
+    "landmarks": [],
+    "image": ""
+  },
+  {
+    "id": "grontolom-quartiere-4-palude-di-grontolom",
+    "city": "Grontolom",
+    "name": "Quartiere 4 - Palude di Grontolom",
+    "paragraphs": [],
+    "landmarks": [],
+    "image": ""
+  },
+  {
+    "id": "vestia-quartiere-1-villa-vestia",
+    "city": "Vestia",
+    "name": "Quartiere 1 - Villa Vestia",
+    "paragraphs": [],
+    "landmarks": [],
+    "image": ""
+  },
+  {
+    "id": "vestia-quartiere-2-vestia-storica",
+    "city": "Vestia",
+    "name": "Quartiere 2 - Vestia Storica",
+    "paragraphs": [],
+    "landmarks": [],
+    "image": ""
+  }
+]

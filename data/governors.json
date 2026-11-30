@@ -1,0 +1,776 @@
+[
+  {
+    "id": "re-boz",
+    "name": "Re Boz",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "paolo-simone",
+    "name": "Paolo Simone",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "elio-tesini",
+    "name": "Elio Tesini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gioele-vinnali",
+    "name": "Gioele Vinnali",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "ademo-ademi",
+    "name": "Ademo Ademi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giustino-ademi",
+    "name": "Giustino Ademi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "patrizio-morrissi",
+    "name": "Patrizio Morrissi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "pal-vilagin",
+    "name": "Pal Vilagin",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "pal-kalcutin",
+    "name": "Pal Kalcutin",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gaetano-poppi",
+    "name": "Gaetano Poppi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "todd-tergi",
+    "name": "Todd Tergi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "nero-necchis",
+    "name": "Nero Necchis",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "fiorenzo-giganti",
+    "name": "Fiorenzo Giganti",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "brianno-adami",
+    "name": "Brianno Adami",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gianni-eltoni",
+    "name": "Gianni Eltoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "bjorno-ulvausi",
+    "name": "Bjorno Ulvausi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "ozzo-sborni",
+    "name": "Ozzo Sborni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gaudenzio-lori",
+    "name": "Gaudenzio Lori",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "stefano-breburi",
+    "name": "Stefano Breburi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "fulgenzio-baresi",
+    "name": "Fulgenzio Baresi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "battista-sfilacci",
+    "name": "Battista Sfilacci",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "filippo-belli",
+    "name": "Filippo Belli",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "franco-draffetti",
+    "name": "Franco Draffetti",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giorgio-risoni",
+    "name": "Giorgio Risoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "abelardo-bianchi",
+    "name": "Abelardo Bianchi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "vittorio-esterni",
+    "name": "Vittorio Esterni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "emilio-festoni",
+    "name": "Emilio Festoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gianni-strummeri",
+    "name": "Gianni Strummeri",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "vittorio-del-progresso",
+    "name": "Vittorio Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "vittorino-del-progresso",
+    "name": "Vittorino Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "lucio-del-progresso",
+    "name": "Lucio Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "luciano-del-progresso",
+    "name": "Luciano Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "reginaldo-del-progresso",
+    "name": "Reginaldo Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "reginaldo-ii-del-progresso",
+    "name": "Reginaldo II Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "reginaldo-iii-del-progresso",
+    "name": "Reginaldo III Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "vittorio-ii-del-progresso",
+    "name": "Vittorio II Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "vittorino-ii-del-progresso",
+    "name": "Vittorino II Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "cristiano-del-progresso",
+    "name": "Cristiano Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "cristiano-ii-del-progresso",
+    "name": "Cristiano II Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "cristiano-iii-del-progresso",
+    "name": "Cristiano III Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "cristiano-iv-del-progresso",
+    "name": "Cristiano IV Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "elone-del-progresso",
+    "name": "Elone Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "aurelio-del-progresso-i",
+    "name": "Aurelio Del Progresso (I)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "lorenzo-brianni",
+    "name": "Lorenzo Brianni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "tempesto-brianni",
+    "name": "Tempesto Brianni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gioele-brianni",
+    "name": "Gioele Brianni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "felice-brianni-i",
+    "name": "Felice Brianni (I)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "raspo-dello-sviluppo",
+    "name": "Raspo Dello Sviluppo",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "bildo-dello-sviluppo",
+    "name": "Bildo Dello Sviluppo",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gentile-dello-sviluppo",
+    "name": "Gentile Dello Sviluppo",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "filippo-dello-sviluppo",
+    "name": "Filippo Dello Sviluppo",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "filippo-di-filippo-d-s",
+    "name": "Filippo Di Filippo D.S.",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "filippetto-dello-sviluppo",
+    "name": "Filippetto Dello Sviluppo",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "tommaso-di-filippo-d-s",
+    "name": "Tommaso Di Filippo D.S.",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "tomaso-di-tommaso-d-f-d-s-i",
+    "name": "Tomaso di Tommaso D.F.D.S. (I)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "dimitri-cardini",
+    "name": "Dimitri Cardini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "pietro-farini",
+    "name": "Pietro Farini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gilberto-tre",
+    "name": "Gilberto Tre",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giacomo-lennoni",
+    "name": "Giacomo Lennoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "tomaso-di-tommaso-d-f-d-s-ii",
+    "name": "Tomaso di Tommaso D.F.D.S. (II)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "carlo-tre",
+    "name": "Carlo Tre",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "filippo-tre",
+    "name": "Filippo Tre",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "aurelio-del-progresso-ii",
+    "name": "Aurelio Del Progresso (II)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "felice-brianni-ii",
+    "name": "Felice Brianni (II)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "ludovico-sitroni",
+    "name": "Ludovico Sitroni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "alessandro-armi",
+    "name": "Alessandro Armi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "noran-telmi",
+    "name": "Noran Telmi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "fante-del-progresso-sitroni",
+    "name": "Fante Del Progresso-Sitroni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "roberto-dominici",
+    "name": "Roberto Dominici",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "manfredi-del-progresso",
+    "name": "Manfredi Del Progresso",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "roberto-carlo-dominici",
+    "name": "Roberto Carlo Dominici",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "todd-andres-tergi",
+    "name": "Todd Andres Tergi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "ludvigo-tergi",
+    "name": "Ludvigo Tergi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "carles-tergi-dominici",
+    "name": "Carles Tergi Dominici",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "andres-svensoni",
+    "name": "Andres Svensoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "prudenzio-mattana",
+    "name": "Prudenzio Mattana",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "arnoldo-occhineri",
+    "name": "Arnoldo Occhineri",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "ciriaco-marchesi",
+    "name": "Ciriaco Marchesi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "tiberio-casadio",
+    "name": "Tiberio Casadio",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "carlo-navarra",
+    "name": "Carlo Navarra",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "davide-postini",
+    "name": "Davide Postini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "carlo-vinnali",
+    "name": "Carlo Vinnali",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "oleg-mornintoni",
+    "name": "Oleg Mornintoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "paolo-cartini",
+    "name": "Paolo Cartini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "alessandro-arrisoni",
+    "name": "Alessandro Arrisoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "nico-vinnisoci",
+    "name": "Nico Vinnisoci",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "felice-cob-ra",
+    "name": "Felice Cobàra",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "elezario-cob-ra",
+    "name": "Elezario Cobàra",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "lucio-vinnisoci",
+    "name": "Lucio Vinnisoci",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giacomo-parri",
+    "name": "Giacomo Parri",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "silvio-parri",
+    "name": "Silvio Parri",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giuseppe-carsoni",
+    "name": "Giuseppe Carsoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giacomo-croce",
+    "name": "Giacomo Croce",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "alessandro-croce",
+    "name": "Alessandro Croce",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giulio-croce",
+    "name": "Giulio Croce",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gianni-vescovi",
+    "name": "Gianni Vescovi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "alessandro-masoni",
+    "name": "Alessandro Masoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giuseppe-bentivogli",
+    "name": "Giuseppe Bentivogli",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "andrea-consoli",
+    "name": "Andrea Consoli",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "filippo-turchi",
+    "name": "Filippo Turchi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "omobono-campionesi",
+    "name": "Omobono Campionesi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "caio-vinti",
+    "name": "Caio Vinti",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "riccardo-anvisi",
+    "name": "Riccardo Anvisi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gaudenzio-donati",
+    "name": "Gaudenzio Donati",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giovanni-portinari",
+    "name": "Giovanni Portinari",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giovanni-cercati",
+    "name": "Giovanni Cercati",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "orazio-balli",
+    "name": "Orazio Balli",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "michele-palini",
+    "name": "Michele Palini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "dario-labanti",
+    "name": "Dario Labanti",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "carlo-federici",
+    "name": "Carlo Federici",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "nuccio-altanti",
+    "name": "Nuccio Altanti",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "pietro-agnesi",
+    "name": "Pietro Agnesi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giobbe-arisini-il-demolitore",
+    "name": "Giobbe Arisini (il Demolitore)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "luigi-galli",
+    "name": "Luigi Galli",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giuseppe-crescenti-l-artista",
+    "name": "Giuseppe Crescenti (l'Artista)",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "andrea-galeri",
+    "name": "Andrea Galeri",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "giacomo-stadeli",
+    "name": "Giacomo Stadeli",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gianni-pitini",
+    "name": "Gianni Pitini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "cristiano-derasi",
+    "name": "Cristiano Derasi",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "luciano-vesti",
+    "name": "Luciano Vesti",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "alessandro-pasini",
+    "name": "Alessandro Pasini",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "rocco-loggia",
+    "name": "Rocco Loggia",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "andrea-delle-camelie",
+    "name": "Andrea Delle Camelie",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "teodoro-amada",
+    "name": "Teodoro Amada",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "attilio-amada",
+    "name": "Attilio Amada",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "alessandro-castri",
+    "name": "Alessandro Castri",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "gervasio-boni",
+    "name": "Gervasio Boni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "galeazzo-pirani",
+    "name": "Galeazzo Pirani",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "pietro-levanti",
+    "name": "Pietro Levanti",
+    "portrait": "",
+    "bio": ""
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sviluppo",
+    "name": "Sviluppo",
+    "color": "#1b4583"
+  },
+  {
+    "id": "coloniali",
+    "name": "Coloniali",
+    "color": "#691f95"
+  },
+  {
+    "id": "monarchici",
+    "name": "Monarchici",
+    "color": "#7ab625"
+  },
+  {
+    "id": "difficile",
+    "name": "Difficile",
+    "color": "#b625a4"
+  },
+  {
+    "id": "animalisti",
+    "name": "Animalisti",
+    "color": "#25b69e"
+  },
+  {
+    "id": "no-parlam",
+    "name": "No Parlam.",
+    "color": "#b67425"
+  },
+  {
+    "id": "sviluppo-sost",
+    "name": "Sviluppo Sost.",
+    "color": "#487dda"
+  },
+  {
+    "id": "verdi",
+    "name": "Verdi",
+    "color": "#2bb625"
+  },
+  {
+    "id": "condottiero",
+    "name": "Condottiero",
+    "color": "#b62556"
+  },
+  {
+    "id": "svil-autoct",
+    "name": "Svil. Autoct.",
+    "color": "#2250a8"
+  },
+  {
+    "id": "svil-x-smp",
+    "name": "Svil. x smp",
+    "color": "#2658ba"
+  },
+  {
+    "id": "colonial-svil",
+    "name": "Colonial. SVIL",
+    "color": "#992acc"
+  },
+  {
+    "id": "svil-rif-elet",
+    "name": "Svil. Rif. Elet.",
+    "color": "#366ad6"
+  },
+  {
+    "id": "partito-frank-x",
+    "name": "Partito Frank X",
+    "color": "#b64325"
+  },
+  {
+    "id": "democ-ora",
+    "name": "Democ. Ora",
+    "color": "#2532b6"
+  },
+  {
+    "id": "indip-gront",
+    "name": "Indip. Gront.",
+    "color": "#5cb625"
+  },
+  {
+    "id": "grontolom",
+    "name": "Grontolom!",
+    "color": "#b62586"
+  },
+  {
+    "id": "feder-cism",
+    "name": "Feder. Cism.",
+    "color": "#9126ba"
+  },
+  {
+    "id": "riforme",
+    "name": "Riforme",
+    "color": "#b69125"
+  },
+  {
+    "id": "facile",
+    "name": "Facile",
+    "color": "#6725b6"
+  },
+  {
+    "id": "stato-ricalcolato-per-qualche-motivo-il-risultato-del-partito-delle-riforme-passarono-da-29-a-53-seggi",
+    "name": "è stato ricalcolato, per qualche motivo, il risultato del Partito delle Riforme: passarono da 29 a 53 seggi",
+    "color": "#25b63d"
+  },
+  {
+    "id": "min-monarch",
+    "name": "Min. Monarch.",
+    "color": "#b62538"
+  },
+  {
+    "id": "part-dem",
+    "name": "Part. Dem.",
+    "color": "#2562b6"
+  },
+  {
+    "id": "dem-econ",
+    "name": "Dem. Econ.",
+    "color": "#8cb625"
+  },
+  {
+    "id": "dem-monarc",
+    "name": "Dem. Monarc.",
+    "color": "#b625b6"
+  },
+  {
+    "id": "unione-svil",
+    "name": "Unione Svil.",
+    "color": "#2a52cc"
+  },
+  {
+    "id": "federal-unit",
+    "name": "Federal. Unit.",
+    "color": "#b236d6"
+  },
+  {
+    "id": "mon-costit",
+    "name": "Mon. Costit.",
+    "color": "#3725b6"
+  },
+  {
+    "id": "p-un-unit-naz",
+    "name": "P. Un. Unità Naz.",
+    "color": "#3eb625"
+  },
+  {
+    "id": "p-naz-cism",
+    "name": "P. Naz. Cism.",
+    "color": "#b62568"
+  },
+  {
+    "id": "dem-cism",
+    "name": "Dem. Cism.",
+    "color": "#2592b6"
+  },
+  {
+    "id": "fed-dem-c",
+    "name": "Fed. Dem. C.",
+    "color": "#b6af25"
+  },
+  {
+    "id": "p-n-c-gront",
+    "name": "P.N.C. Gront.",
+    "color": "#8525b6"
+  },
+  {
+    "id": "n-rif-cism",
+    "name": "N. Rif. Cism.",
+    "color": "#25b65b"
+  },
+  {
+    "id": "nuovi-riform",
+    "name": "Nuovi Riform.",
+    "color": "#b63125"
+  },
+  {
+    "id": "p-dir-cism",
+    "name": "P. Dir. Cism.",
+    "color": "#2544b6"
+  },
+  {
+    "id": "p-d-gront",
+    "name": "P.D.Gront.",
+    "color": "#6eb625"
+  },
+  {
+    "id": "ordine-e-svil",
+    "name": "Ordine e Svil.",
+    "color": "#223aa8"
+  },
+  {
+    "id": "federalisti",
+    "name": "Federalisti",
+    "color": "#a326ba"
+  },
+  {
+    "id": "ecologisti",
+    "name": "Ecologisti",
+    "color": "#b67f25"
+  },
+  {
+    "id": "verdi-cism",
+    "name": "Verdi Cism.",
+    "color": "#5525b6"
+  },
+  {
+    "id": "federalisti-unit",
+    "name": "Federalisti Unit.",
+    "color": "#c648da"
+  },
+  {
+    "id": "n-frontiera",
+    "name": "N. Frontiera",
+    "color": "#b6254a"
+  },
+  {
+    "id": "partito-sviluppo",
+    "name": "Partito Sviluppo",
+    "color": "#1f2f95"
+  },
+  {
+    "id": "p-federalista",
+    "name": "P. Federalista",
+    "color": "#9822a8"
+  }
+]
