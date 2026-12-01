@@ -2,226 +2,271 @@
   {
     "id": "sviluppo",
     "name": "Sviluppo",
-    "color": "#1b4583"
+    "color": "#1b4583",
+    "description": ""
   },
   {
     "id": "coloniali",
     "name": "Coloniali",
-    "color": "#691f95"
+    "color": "#691f95",
+    "description": ""
   },
   {
     "id": "monarchici",
     "name": "Monarchici",
-    "color": "#7ab625"
+    "color": "#e6cc00",
+    "description": ""
   },
   {
     "id": "difficile",
     "name": "Difficile",
-    "color": "#b625a4"
+    "color": "#b625a4",
+    "description": ""
   },
   {
     "id": "animalisti",
     "name": "Animalisti",
-    "color": "#25b69e"
+    "color": "#25b69e",
+    "description": ""
   },
   {
     "id": "no-parlam",
-    "name": "No Parlam.",
-    "color": "#b67425"
+    "name": "No Parlamento",
+    "color": "#b67425",
+    "description": ""
   },
   {
     "id": "sviluppo-sost",
-    "name": "Sviluppo Sost.",
-    "color": "#487dda"
+    "name": "Sviluppo Sostenibile",
+    "color": "#487dda",
+    "description": ""
   },
   {
     "id": "verdi",
     "name": "Verdi",
-    "color": "#2bb625"
+    "color": "#2bb625",
+    "description": ""
   },
   {
     "id": "condottiero",
-    "name": "Condottiero",
-    "color": "#b62556"
+    "name": "Partito del Condottiero",
+    "color": "#b62556",
+    "description": ""
   },
   {
     "id": "svil-autoct",
-    "name": "Svil. Autoct.",
-    "color": "#2250a8"
+    "name": "Sviluppo Autoctono",
+    "color": "#2250a8",
+    "description": ""
   },
   {
     "id": "svil-x-smp",
-    "name": "Svil. x smp",
-    "color": "#2658ba"
+    "name": "Sviluppo x sempre",
+    "color": "#2658ba",
+    "description": ""
   },
   {
     "id": "colonial-svil",
-    "name": "Colonial. SVIL",
-    "color": "#992acc"
+    "name": "Coloniali Sviluppo",
+    "color": "#992acc",
+    "description": ""
   },
   {
     "id": "svil-rif-elet",
-    "name": "Svil. Rif. Elet.",
-    "color": "#366ad6"
+    "name": "Sviluppo per la Riforma Elettorale",
+    "color": "#366ad6",
+    "description": ""
   },
   {
     "id": "partito-frank-x",
     "name": "Partito Frank X",
-    "color": "#b64325"
+    "color": "#b64325",
+    "description": ""
   },
   {
     "id": "democ-ora",
-    "name": "Democ. Ora",
-    "color": "#2532b6"
+    "name": "Democrazia Ora",
+    "color": "#2532b6",
+    "description": ""
   },
   {
     "id": "indip-gront",
-    "name": "Indip. Gront.",
-    "color": "#5cb625"
+    "name": "Indipendentisti per Grontolom",
+    "color": "#5cb625",
+    "description": ""
   },
   {
     "id": "grontolom",
     "name": "Grontolom!",
-    "color": "#b62586"
+    "color": "#b62586",
+    "description": ""
   },
   {
     "id": "feder-cism",
-    "name": "Feder. Cism.",
-    "color": "#9126ba"
+    "name": "Federalisti Cismarina",
+    "color": "#9126ba",
+    "description": ""
   },
   {
     "id": "riforme",
     "name": "Riforme",
-    "color": "#b69125"
+    "color": "#b69125",
+    "description": ""
   },
   {
     "id": "facile",
     "name": "Facile",
-    "color": "#6725b6"
+    "color": "#6725b6",
+    "description": ""
   },
   {
     "id": "stato-ricalcolato-per-qualche-motivo-il-risultato-del-partito-delle-riforme-passarono-da-29-a-53-seggi",
     "name": "è stato ricalcolato, per qualche motivo, il risultato del Partito delle Riforme: passarono da 29 a 53 seggi",
-    "color": "#25b63d"
+    "color": "#25b63d",
+    "description": ""
   },
   {
     "id": "min-monarch",
-    "name": "Min. Monarch.",
-    "color": "#b62538"
+    "name": "Minoranza Monarchica",
+    "color": "#b62538",
+    "description": ""
   },
   {
     "id": "part-dem",
     "name": "Part. Dem.",
-    "color": "#2562b6"
+    "color": "#2562b6",
+    "description": ""
   },
   {
     "id": "dem-econ",
     "name": "Dem. Econ.",
-    "color": "#8cb625"
+    "color": "#8cb625",
+    "description": ""
   },
   {
     "id": "dem-monarc",
-    "name": "Dem. Monarc.",
-    "color": "#b625b6"
+    "name": "Democratici Monarchici",
+    "color": "#b625b6",
+    "description": ""
   },
   {
     "id": "unione-svil",
-    "name": "Unione Svil.",
-    "color": "#2a52cc"
+    "name": "Unione Sviluppo",
+    "color": "#2a52cc",
+    "description": ""
   },
   {
     "id": "federal-unit",
-    "name": "Federal. Unit.",
-    "color": "#b236d6"
+    "name": "Federalisti Unitari",
+    "color": "#b236d6",
+    "description": ""
   },
   {
     "id": "mon-costit",
-    "name": "Mon. Costit.",
-    "color": "#3725b6"
+    "name": "Monarchici Costituzionali",
+    "color": "#e6b400",
+    "description": ""
   },
   {
     "id": "p-un-unit-naz",
-    "name": "P. Un. Unità Naz.",
-    "color": "#3eb625"
+    "name": "Partito di Unità Nazionale",
+    "color": "#949494",
+    "description": ""
   },
   {
     "id": "p-naz-cism",
-    "name": "P. Naz. Cism.",
-    "color": "#b62568"
+    "name": "Partito Nazionale Cismarina",
+    "color": "#242424",
+    "description": ""
   },
   {
     "id": "dem-cism",
-    "name": "Dem. Cism.",
-    "color": "#2592b6"
+    "name": "Democratici Cismarina",
+    "color": "#2592b6",
+    "description": ""
   },
   {
     "id": "fed-dem-c",
-    "name": "Fed. Dem. C.",
-    "color": "#b6af25"
+    "name": "Federazione Democratica Cismarina",
+    "color": "#b6af25",
+    "description": ""
   },
   {
     "id": "p-n-c-gront",
-    "name": "P.N.C. Gront.",
-    "color": "#8525b6"
+    "name": "Partito Nazionale Cismarina a Grontolom",
+    "color": "#8525b6",
+    "description": ""
   },
   {
     "id": "n-rif-cism",
-    "name": "N. Rif. Cism.",
-    "color": "#25b65b"
+    "name": "Nuovi Riformisti Cismarina",
+    "color": "#25b65b",
+    "description": ""
   },
   {
     "id": "nuovi-riform",
-    "name": "Nuovi Riform.",
-    "color": "#b63125"
+    "name": "Nuovi Riformisti",
+    "color": "#b63125",
+    "description": ""
   },
   {
     "id": "p-dir-cism",
-    "name": "P. Dir. Cism.",
-    "color": "#2544b6"
+    "name": "Partito Direttoriale Cismarina",
+    "color": "#2544b6",
+    "description": ""
   },
   {
     "id": "p-d-gront",
-    "name": "P.D.Gront.",
-    "color": "#6eb625"
+    "name": "Partito Direttoriale Grontolom",
+    "color": "#6eb625",
+    "description": ""
   },
   {
     "id": "ordine-e-svil",
-    "name": "Ordine e Svil.",
-    "color": "#223aa8"
+    "name": "Ordine e Sviluppo",
+    "color": "#223aa8",
+    "description": ""
   },
   {
     "id": "federalisti",
     "name": "Federalisti",
-    "color": "#a326ba"
+    "color": "#a326ba",
+    "description": ""
   },
   {
     "id": "ecologisti",
     "name": "Ecologisti",
-    "color": "#b67f25"
+    "color": "#b67f25",
+    "description": ""
   },
   {
     "id": "verdi-cism",
-    "name": "Verdi Cism.",
-    "color": "#5525b6"
+    "name": "Verdi Cismarina",
+    "color": "#5525b6",
+    "description": ""
   },
   {
     "id": "federalisti-unit",
-    "name": "Federalisti Unit.",
-    "color": "#c648da"
+    "name": "Federalisti Unitari",
+    "color": "#c648da",
+    "description": ""
   },
   {
     "id": "n-frontiera",
-    "name": "N. Frontiera",
-    "color": "#b6254a"
+    "name": "Nuova Frontiera",
+    "color": "#b6254a",
+    "description": ""
   },
   {
     "id": "partito-sviluppo",
     "name": "Partito Sviluppo",
-    "color": "#1f2f95"
+    "color": "#1f2f95",
+    "description": ""
   },
   {
     "id": "p-federalista",
-    "name": "P. Federalista",
-    "color": "#9822a8"
+    "name": "Partito Federalista",
+    "color": "#9822a8",
+    "description": ""
   }
 ]

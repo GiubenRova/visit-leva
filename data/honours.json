@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "father-of-the-state",
+    "name": "Father of the State",
+    "description": "[Description to be added]",
+    "recipients": [
+      "[Recipient to be added]"
+    ]
+  },
+  {
+    "id": "magno",
+    "name": "Magno",
+    "description": "[Description to be added]",
+    "recipients": [
+      "[Recipient to be added]"
+    ]
+  },
+  {
+    "id": "magnifico",
+    "name": "Magnifico",
+    "description": "[Description to be added]",
+    "recipients": [
+      "[Recipient to be added]"
+    ]
+  },
+  {
+    "id": "gran-premio-accademia",
+    "name": "Gran Premio dell’Accademia",
+    "description": "[Description to be added]",
+    "recipients": [
+      "[Recipient to be added]"
+    ]
+  }
+]

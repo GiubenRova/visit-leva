@@ -1,5 +1,5 @@
 {
-  "name": "Cismarina",
+  "name": "Visit Levantia",
   "publisher": "Tourism Authority of Cismarina",
   "legacyUrl": "",
   "heroImage": "",
@@ -9,17 +9,21 @@
     {
       "name": "Cismarina",
       "image": "",
-      "logo": ""
+      "logo": "",
+      "officialName": "Città di Cismarina"
     },
     {
       "name": "Grontolom",
       "image": "",
-      "logo": ""
+      "logo": "",
+      "officialName": "Città di Grontolom"
     },
     {
       "name": "Vestia",
       "image": "",
-      "logo": ""
+      "logo": "",
+      "officialName": "Città di Vestia"
     }
-  ]
+  ],
+  "domain": "visit-levantia.uk"
 }

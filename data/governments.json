@@ -1,1 +1,752 @@
-[]
+[
+  {
+    "id": "government-1-1",
+    "legislatureNumber": 1,
+    "startDay": 3202,
+    "endDay": 3250,
+    "partyIds": ["sviluppo"],
+    "recordedSeats": 137.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-2-1",
+    "legislatureNumber": 2,
+    "startDay": 3250,
+    "endDay": 3300,
+    "partyIds": ["sviluppo", "animalisti"],
+    "recordedSeats": 158.0,
+    "description": "",
+    "provisionalDates": false
+  },
+  {
+    "id": "government-3-1",
+    "legislatureNumber": 3,
+    "startDay": 3300,
+    "endDay": 3350,
+    "partyIds": ["verdi", "sviluppo-sost"],
+    "recordedSeats": 249.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-4-1",
+    "legislatureNumber": 4,
+    "startDay": 3350,
+    "endDay": 3400,
+    "partyIds": ["sviluppo"],
+    "recordedSeats": 100.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-5-1",
+    "legislatureNumber": 5,
+    "startDay": 3400,
+    "endDay": 3450,
+    "partyIds": ["sviluppo", "svil-autoct", "svil-x-smp", "svil-rif-elet"],
+    "recordedSeats": 222.0,
+    "description": "This is a description",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-6-1",
+    "legislatureNumber": 6,
+    "startDay": 3450,
+    "endDay": 3500,
+    "partyIds": [],
+    "recordedSeats": 124.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-7-1",
+    "legislatureNumber": 7,
+    "startDay": 3500,
+    "endDay": 3550,
+    "partyIds": [],
+    "recordedSeats": 195.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-8-1",
+    "legislatureNumber": 8,
+    "startDay": 3550,
+    "endDay": 3600,
+    "partyIds": [],
+    "recordedSeats": 179.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-9-1",
+    "legislatureNumber": 9,
+    "startDay": 3600,
+    "endDay": 3650,
+    "partyIds": [],
+    "recordedSeats": 205.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-10-1",
+    "legislatureNumber": 10,
+    "startDay": 3650,
+    "endDay": 3700,
+    "partyIds": [],
+    "recordedSeats": 194.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-11-1",
+    "legislatureNumber": 11,
+    "startDay": 3700,
+    "endDay": 3750,
+    "partyIds": [],
+    "recordedSeats": 138.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-12-1",
+    "legislatureNumber": 12,
+    "startDay": 3750,
+    "endDay": 3800,
+    "partyIds": [],
+    "recordedSeats": 187.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-13-1",
+    "legislatureNumber": 13,
+    "startDay": 3800,
+    "endDay": 3850,
+    "partyIds": [],
+    "recordedSeats": 172.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-14-1",
+    "legislatureNumber": 14,
+    "startDay": 3850,
+    "endDay": 3900,
+    "partyIds": [],
+    "recordedSeats": 114.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-15-1",
+    "legislatureNumber": 15,
+    "startDay": 3900,
+    "endDay": 3950,
+    "partyIds": [],
+    "recordedSeats": 241.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-16-1",
+    "legislatureNumber": 16,
+    "startDay": 3950,
+    "endDay": 4000,
+    "partyIds": [],
+    "recordedSeats": "186\n(200*)",
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-17-1",
+    "legislatureNumber": 17,
+    "startDay": 4000,
+    "endDay": 4050,
+    "partyIds": [],
+    "recordedSeats": 164.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-18-1",
+    "legislatureNumber": 18,
+    "startDay": 4050,
+    "endDay": 4100,
+    "partyIds": [],
+    "recordedSeats": 203.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-19-1",
+    "legislatureNumber": 19,
+    "startDay": 4100,
+    "endDay": 4150,
+    "partyIds": [],
+    "recordedSeats": 165.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-20-1",
+    "legislatureNumber": 20,
+    "startDay": 4150,
+    "endDay": 4200,
+    "partyIds": [],
+    "recordedSeats": 300.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-21-1",
+    "legislatureNumber": 21,
+    "startDay": 4200,
+    "endDay": 4250,
+    "partyIds": [],
+    "recordedSeats": 227.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-22-1",
+    "legislatureNumber": 22,
+    "startDay": 4250,
+    "endDay": 4300,
+    "partyIds": [],
+    "recordedSeats": 231.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-23-1",
+    "legislatureNumber": 23,
+    "startDay": 4300,
+    "endDay": 4350,
+    "partyIds": [],
+    "recordedSeats": 256.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-24-1",
+    "legislatureNumber": 24,
+    "startDay": 4350,
+    "endDay": 4400,
+    "partyIds": [],
+    "recordedSeats": 300.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-25-1",
+    "legislatureNumber": 25,
+    "startDay": 4400,
+    "endDay": 4450,
+    "partyIds": [],
+    "recordedSeats": 200.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-26-1",
+    "legislatureNumber": 26,
+    "startDay": 4450,
+    "endDay": 4500,
+    "partyIds": [],
+    "recordedSeats": 230.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-27-1",
+    "legislatureNumber": 27,
+    "startDay": 4500,
+    "endDay": 4650,
+    "partyIds": [],
+    "recordedSeats": 300.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-28-1",
+    "legislatureNumber": 28,
+    "startDay": 4650,
+    "endDay": 4700,
+    "partyIds": [],
+    "recordedSeats": 175.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-29-1",
+    "legislatureNumber": 29,
+    "startDay": 4700,
+    "endDay": 4750,
+    "partyIds": [],
+    "recordedSeats": 230.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-30-1",
+    "legislatureNumber": 30,
+    "startDay": 4750,
+    "endDay": 4800,
+    "partyIds": [],
+    "recordedSeats": 250.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-31-1",
+    "legislatureNumber": 31,
+    "startDay": 4800,
+    "endDay": 4850,
+    "partyIds": [],
+    "recordedSeats": 248.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-32-1",
+    "legislatureNumber": 32,
+    "startDay": 4850,
+    "endDay": 4900,
+    "partyIds": [],
+    "recordedSeats": 187.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-33-1",
+    "legislatureNumber": 33,
+    "startDay": 4900,
+    "endDay": 4950,
+    "partyIds": [],
+    "recordedSeats": 208.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-34-1",
+    "legislatureNumber": 34,
+    "startDay": 4950,
+    "endDay": 5000,
+    "partyIds": [],
+    "recordedSeats": 203.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-35-1",
+    "legislatureNumber": 35,
+    "startDay": 5000,
+    "endDay": 5050,
+    "partyIds": [],
+    "recordedSeats": 169.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-36-1",
+    "legislatureNumber": 36,
+    "startDay": 5050,
+    "endDay": 5100,
+    "partyIds": [],
+    "recordedSeats": 189.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-37-1",
+    "legislatureNumber": 37,
+    "startDay": 5100,
+    "endDay": 5150,
+    "partyIds": [],
+    "recordedSeats": 185.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-38-1",
+    "legislatureNumber": 38,
+    "startDay": 5150,
+    "endDay": 5200,
+    "partyIds": [],
+    "recordedSeats": 257.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-39-1",
+    "legislatureNumber": 39,
+    "startDay": 5200,
+    "endDay": 5250,
+    "partyIds": [],
+    "recordedSeats": 174.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-40-1",
+    "legislatureNumber": 40,
+    "startDay": 5250,
+    "endDay": 5300,
+    "partyIds": [],
+    "recordedSeats": 222.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-41-1",
+    "legislatureNumber": 41,
+    "startDay": 5300,
+    "endDay": 5350,
+    "partyIds": [],
+    "recordedSeats": 212.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-42-1",
+    "legislatureNumber": 42,
+    "startDay": 5350,
+    "endDay": 5400,
+    "partyIds": [],
+    "recordedSeats": 237.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-43-1",
+    "legislatureNumber": 43,
+    "startDay": 5400,
+    "endDay": 5450,
+    "partyIds": [],
+    "recordedSeats": 224.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-44-1",
+    "legislatureNumber": 44,
+    "startDay": 5450,
+    "endDay": 5500,
+    "partyIds": [],
+    "recordedSeats": 241.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-45-1",
+    "legislatureNumber": 45,
+    "startDay": 5500,
+    "endDay": 5550,
+    "partyIds": [],
+    "recordedSeats": 225.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-46-1",
+    "legislatureNumber": 46,
+    "startDay": 5550,
+    "endDay": 5600,
+    "partyIds": [],
+    "recordedSeats": 237.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-47-1",
+    "legislatureNumber": 47,
+    "startDay": 5600,
+    "endDay": 5650,
+    "partyIds": [],
+    "recordedSeats": 236.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-48-1",
+    "legislatureNumber": 48,
+    "startDay": 5650,
+    "endDay": 5700,
+    "partyIds": [],
+    "recordedSeats": 170.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-49-1",
+    "legislatureNumber": 49,
+    "startDay": 5700,
+    "endDay": 5750,
+    "partyIds": [],
+    "recordedSeats": 239.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-50-1",
+    "legislatureNumber": 50,
+    "startDay": 5750,
+    "endDay": 5800,
+    "partyIds": [],
+    "recordedSeats": 216.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-51-1",
+    "legislatureNumber": 51,
+    "startDay": 5800,
+    "endDay": 5850,
+    "partyIds": [],
+    "recordedSeats": 226.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-52-1",
+    "legislatureNumber": 52,
+    "startDay": 5850,
+    "endDay": 5900,
+    "partyIds": [],
+    "recordedSeats": 153.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-53-1",
+    "legislatureNumber": 53,
+    "startDay": 5900,
+    "endDay": 5950,
+    "partyIds": [],
+    "recordedSeats": 212.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-54-1",
+    "legislatureNumber": 54,
+    "startDay": 5950,
+    "endDay": 6000,
+    "partyIds": [],
+    "recordedSeats": 214.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-55-1",
+    "legislatureNumber": 55,
+    "startDay": 6000,
+    "endDay": 6050,
+    "partyIds": [],
+    "recordedSeats": 161.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-56-1",
+    "legislatureNumber": 56,
+    "startDay": 6050,
+    "endDay": 6100,
+    "partyIds": [],
+    "recordedSeats": 215.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-57-1",
+    "legislatureNumber": 57,
+    "startDay": 6100,
+    "endDay": 6150,
+    "partyIds": [],
+    "recordedSeats": 215.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-58-1",
+    "legislatureNumber": 58,
+    "startDay": 6150,
+    "endDay": 6200,
+    "partyIds": [],
+    "recordedSeats": 153.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-59-1",
+    "legislatureNumber": 59,
+    "startDay": 6200,
+    "endDay": 6250,
+    "partyIds": [],
+    "recordedSeats": 231.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-60-1",
+    "legislatureNumber": 60,
+    "startDay": 6250,
+    "endDay": 6300,
+    "partyIds": [],
+    "recordedSeats": 155.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-61-1",
+    "legislatureNumber": 61,
+    "startDay": 6300,
+    "endDay": 6350,
+    "partyIds": [],
+    "recordedSeats": 228.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-62-1",
+    "legislatureNumber": 62,
+    "startDay": 6350,
+    "endDay": 6400,
+    "partyIds": [],
+    "recordedSeats": 232.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-63-1",
+    "legislatureNumber": 63,
+    "startDay": 6400,
+    "endDay": 6450,
+    "partyIds": [],
+    "recordedSeats": 209.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-64-1",
+    "legislatureNumber": 64,
+    "startDay": 6450,
+    "endDay": 6500,
+    "partyIds": [],
+    "recordedSeats": 218.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-65-1",
+    "legislatureNumber": 65,
+    "startDay": 6500,
+    "endDay": 6550,
+    "partyIds": [],
+    "recordedSeats": 198.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-66-1",
+    "legislatureNumber": 66,
+    "startDay": 6550,
+    "endDay": 6600,
+    "partyIds": [],
+    "recordedSeats": 196.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-67-1",
+    "legislatureNumber": 67,
+    "startDay": 6600,
+    "endDay": 6650,
+    "partyIds": [],
+    "recordedSeats": 213.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-68-1",
+    "legislatureNumber": 68,
+    "startDay": 6650,
+    "endDay": 6700,
+    "partyIds": [],
+    "recordedSeats": 161.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-69-1",
+    "legislatureNumber": 69,
+    "startDay": 6700,
+    "endDay": 6750,
+    "partyIds": [],
+    "recordedSeats": 165.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-70-1",
+    "legislatureNumber": 70,
+    "startDay": 6750,
+    "endDay": 6800,
+    "partyIds": [],
+    "recordedSeats": 162.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-71-1",
+    "legislatureNumber": 71,
+    "startDay": 6800,
+    "endDay": 6850,
+    "partyIds": [],
+    "recordedSeats": 156.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-72-1",
+    "legislatureNumber": 72,
+    "startDay": 6850,
+    "endDay": 6900,
+    "partyIds": [],
+    "recordedSeats": 157.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-73-1",
+    "legislatureNumber": 73,
+    "startDay": 6900,
+    "endDay": 6950,
+    "partyIds": [],
+    "recordedSeats": 152.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-74-1",
+    "legislatureNumber": 74,
+    "startDay": 6950,
+    "endDay": 7000,
+    "partyIds": [],
+    "recordedSeats": 167.0,
+    "description": "",
+    "provisionalDates": true
+  },
+  {
+    "id": "government-75-1",
+    "legislatureNumber": 75,
+    "startDay": 7000,
+    "endDay": 7050,
+    "partyIds": [],
+    "recordedSeats": 186.0,
+    "description": "",
+    "provisionalDates": true
+  }
+]

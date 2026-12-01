@@ -3,28 +3,28 @@
     "id": "federal republic",
     "name": "Federal Republic",
     "description": "",
-    "logo": "",
+    "logo": "assets/logos/federal-republic.png",
     "suggestedAsset": "assets/logos/federal-republic.png"
   },
   {
     "id": "cismarina",
-    "name": "Cismarina",
+    "name": "Città di Cismarina",
     "description": "",
-    "logo": "",
+    "logo": "assets/logos/cismarina.png",
     "suggestedAsset": "assets/logos/cismarina.png"
   },
   {
     "id": "grontolom",
-    "name": "Grontolom",
+    "name": "Città di Grontolom",
     "description": "",
-    "logo": "",
+    "logo": "assets/logos/grontolom.png",
     "suggestedAsset": "assets/logos/grontolom.png"
   },
   {
     "id": "vestia",
-    "name": "Vestia",
+    "name": "Città di Vestia",
     "description": "",
-    "logo": "",
+    "logo": "assets/logos/vestia.png",
     "suggestedAsset": "assets/logos/vestia.png"
   }
 ]

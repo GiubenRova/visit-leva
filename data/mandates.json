@@ -4,7 +4,7 @@
     "governorId": "re-boz",
     "number": 41,
     "startDay": 3202,
-    "endDay": 3202,
+    "endDay": 3202.5,
     "affiliation": "-",
     "sourceAffiliation": "-"
   },
@@ -12,7 +12,7 @@
     "id": "m-42",
     "governorId": "paolo-simone",
     "number": 42,
-    "startDay": 3202,
+    "startDay": 3202.5,
     "endDay": 3282,
     "affiliation": "Sviluppo",
     "sourceAffiliation": "Sviluppo"
@@ -130,9 +130,22 @@
     "governorId": "gianni-eltoni",
     "number": 55,
     "startDay": 3800,
-    "endDay": null,
+    "endDay": 3800,
     "affiliation": "Coloniali",
-    "sourceAffiliation": "Coloniali"
+    "sourceAffiliation": "Coloniali",
+    "sourceDurationDays": 5,
+    "sourceDateNote": "Asterisk ignored in date parsing."
+  },
+  {
+    "id": "m-56",
+    "governorId": "adelmo-raffi",
+    "number": 56,
+    "startDay": 3800,
+    "endDay": 3810,
+    "affiliation": null,
+    "sourceAffiliation": null,
+    "sourceDurationDays": 10,
+    "sourceDateNote": "Asterisk ignored in date parsing."
   },
   {
     "id": "m-57",

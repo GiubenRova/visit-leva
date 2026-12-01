@@ -3,13 +3,13 @@
     "id": "re-boz",
     "name": "Re Boz",
     "portrait": "",
-    "bio": ""
+    "bio": "Ultimo Re di Cismarina, facilitatore della transizione verso la Repubblica. Regnò per mezza giornata, prima di abdicare in favore del primo Sindaco di Cismarina."
   },
   {
     "id": "paolo-simone",
     "name": "Paolo Simone",
     "portrait": "",
-    "bio": ""
+    "bio": "Primo Sindaco di Cismarina, fondatore della Democrazia di Cismarina."
   },
   {
     "id": "elio-tesini",
@@ -21,7 +21,7 @@
     "id": "gioele-vinnali",
     "name": "Gioele Vinnali",
     "portrait": "",
-    "bio": ""
+    "bio": "Primo Sindaco eletto per il Partito dei Verdi"
   },
   {
     "id": "ademo-ademi",
@@ -45,13 +45,13 @@
     "id": "pal-vilagin",
     "name": "Pal Vilagin",
     "portrait": "",
-    "bio": ""
+    "bio": "Primo Sindaco eletto per i Colonialisti"
   },
   {
     "id": "pal-kalcutin",
     "name": "Pal Kalcutin",
     "portrait": "",
-    "bio": ""
+    "bio": "Secondo Sindaco eletto per i Colonialisti"
   },
   {
     "id": "gaetano-poppi",
@@ -86,6 +86,12 @@
   {
     "id": "gianni-eltoni",
     "name": "Gianni Eltoni",
+    "portrait": "",
+    "bio": ""
+  },
+  {
+    "id": "adelmo-raffi",
+    "name": "Adelmo Raffi",
     "portrait": "",
     "bio": ""
   },
@@ -253,7 +259,7 @@
   },
   {
     "id": "aurelio-del-progresso-i",
-    "name": "Aurelio Del Progresso (I)",
+    "name": "Aurelio Del Progresso (Primo mandato)",
     "portrait": "",
     "bio": ""
   },
@@ -277,7 +283,7 @@
   },
   {
     "id": "felice-brianni-i",
-    "name": "Felice Brianni (I)",
+    "name": "Felice Brianni (Primo mandato)",
     "portrait": "",
     "bio": ""
   },
@@ -307,7 +313,7 @@
   },
   {
     "id": "filippo-di-filippo-d-s",
-    "name": "Filippo Di Filippo D.S.",
+    "name": "Filippo Di Filippo Dello Sviluppo",
     "portrait": "",
     "bio": ""
   },
@@ -319,13 +325,13 @@
   },
   {
     "id": "tommaso-di-filippo-d-s",
-    "name": "Tommaso Di Filippo D.S.",
+    "name": "Tommaso Di Filippo Dello Sviluppo",
     "portrait": "",
     "bio": ""
   },
   {
     "id": "tomaso-di-tommaso-d-f-d-s-i",
-    "name": "Tomaso di Tommaso D.F.D.S. (I)",
+    "name": "Tomaso di Tommaso Di Filippo Dello Sviluppo (Primo mandato)",
     "portrait": "",
     "bio": ""
   },
@@ -355,7 +361,7 @@
   },
   {
     "id": "tomaso-di-tommaso-d-f-d-s-ii",
-    "name": "Tomaso di Tommaso D.F.D.S. (II)",
+    "name": "Tomaso di Tommaso Di Filippo Dello Sviluppo (Secondo mandato)",
     "portrait": "",
     "bio": ""
   },
@@ -373,13 +379,13 @@
   },
   {
     "id": "aurelio-del-progresso-ii",
-    "name": "Aurelio Del Progresso (II)",
+    "name": "Aurelio Del Progresso (Secondo mandato)",
     "portrait": "",
     "bio": ""
   },
   {
     "id": "felice-brianni-ii",
-    "name": "Felice Brianni (II)",
+    "name": "Felice Brianni (Secondo mandato)",
     "portrait": "",
     "bio": ""
   },

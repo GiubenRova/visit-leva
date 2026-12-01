@@ -784,7 +784,9 @@
       }
     ],
     "governmentSeats": 300.0,
-    "notes": [],
+    "notes": [
+      "Direttorio legislature: 150 days without elections."
+    ],
     "endDay": 4650
   },
   {
@@ -2021,92 +2023,75 @@
   },
   {
     "number": 91,
-    "day": null,
-    "endDay": null,
+    "day": 7800,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 7850
+
   },
   {
     "number": 92,
-    "day": null,
-    "endDay": null,
+    "day": 7850,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 7900
   },
   {
     "number": 93,
-    "day": null,
-    "endDay": null,
+    "day": 7900,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 7950
   },
   {
     "number": 94,
-    "day": null,
-    "endDay": null,
+    "day": 7950,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 8000
   },
   {
     "number": 95,
-    "day": null,
-    "endDay": null,
+    "day": 8000,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 8050
   },
   {
     "number": 96,
-    "day": null,
-    "endDay": null,
+    "day": 8050,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 8100
   },
   {
     "number": 97,
-    "day": null,
-    "endDay": null,
+    "day": 8100,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 8150
   },
   {
     "number": 98,
-    "day": null,
-    "endDay": null,
+    "day": 8150,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 8200
   },
   {
     "number": 99,
-    "day": null,
-    "endDay": null,
+    "day": 8200,
     "results": [],
     "governmentSeats": null,
-    "notes": [
-      "Date and results awaiting source verification"
-    ]
+    "notes": [],
+    "endDay": 8250
   }
 ]
