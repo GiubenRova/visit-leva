@@ -1,0 +1,782 @@
+[
+  {
+    "id": "king-1",
+    "number": 1,
+    "name": "Grontolom Rex",
+    "kingdom": "grontolom",
+    "startDay": 1,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Il Fondatore di Tutto, primo Re di Grontolom",
+    "sourceDates": {
+      "start": "1",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-2",
+    "number": 2,
+    "name": "Frank I",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-3",
+    "number": 3,
+    "name": "Frank II \"L'Allevatore\"",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Fondatore del Teatro di Grontolom e Auditorium, primo \"mastro vetraio\"",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-4",
+    "number": 4,
+    "name": "Frank III",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-5",
+    "number": 5,
+    "name": "Frank IV",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-6",
+    "number": 6,
+    "name": "Frank V",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-7",
+    "number": 7,
+    "name": "Frank VI \"Il Reverendo\"",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Inizia la costruzione della Cattedrale di Grontolom, muore durante la costruzione",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-8",
+    "number": 8,
+    "name": "Frank VII \"Il Santissimo\"",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Fine costruzione Cattedrale",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-9",
+    "number": 9,
+    "name": "Paolo I \"Il Ferroviere\"",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Prima stazione ferroviaria, costruita a Grontolom",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-10",
+    "number": 10,
+    "name": "Paolo II",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Morto nella lava",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-11",
+    "number": 11,
+    "name": "Paolo III \"Inquisitore\"",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Scopritore della riva al di la' del mare dove sorgera' Cismarina, ad oggi ancora vuota",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-12",
+    "number": 12,
+    "name": "Paolo IV",
+    "kingdom": "grontolom",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Morto annegato",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-13",
+    "number": 13,
+    "name": "Ademo I \"Cismarino\"",
+    "kingdom": "grontolom",
+    "startDay": 450,
+    "startApproximate": true,
+    "endDay": 500,
+    "endApproximate": true,
+    "durationDays": 50,
+    "durationApproximate": true,
+    "portrait": "",
+    "bio": "Ideatore e costruttore della Villa di Cismarina, morto durante la costruzione",
+    "sourceDates": {
+      "start": "450?",
+      "end": "500?",
+      "duration": "50?"
+    }
+  },
+  {
+    "id": "king-14",
+    "number": 14,
+    "name": "Ademo II di Cismarina",
+    "kingdom": "joint",
+    "startDay": 550,
+    "startApproximate": true,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costrui' Chirichia, fu il primo Re di Cismarina insieme a Grontolom, mori' dalla torre di Chirichia",
+    "sourceDates": {
+      "start": "550?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-15",
+    "number": 15,
+    "name": "Filippo I",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costruttore della Ferrovia Sottomarina, morto dalla Torre del Castello di Cismarina",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-16",
+    "number": 16,
+    "name": "Filippo II \"Magno Costruttore\"",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costrui' i nuovi Quartieri centrali e il Tribunale, mori' costruendo",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-17",
+    "number": 17,
+    "name": "Ozzo I \"Urbano\"",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costruttore al Quartiere Giungla e Monumentale, mori' costruendo",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-18",
+    "number": 18,
+    "name": "Ozzo II \"della Torre\" \"Ribelle\"",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costruttore della Torre Granda al Quartiere Monumentale-Monte di Cismarina",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-19",
+    "number": 19,
+    "name": "Gentile I \"Primo Mappatore\"",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Suddivisore e mappatore dei territori di Cismarina",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-20",
+    "number": 20,
+    "name": "Gentile II",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Primo costruttore del Complesso Librario in Citta' Alta",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-21",
+    "number": 21,
+    "name": "Stefano I \"Dei Villaggi\"",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Scopritore di Ademia, costrui' la Torre del Trono e ci mori' per sbaglio",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-22",
+    "number": 22,
+    "name": "Stefano II",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costruttore della prima linea di Ferrovia Metropolitana",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-23",
+    "number": 23,
+    "name": "Frank VIII",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costrui' il Quartiere Q70, lo Stadio di Cismarina e il Museo Q70",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-24",
+    "number": 24,
+    "name": "Frank IX",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costruttore della Banca di Cismarina",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-25",
+    "number": 25,
+    "name": "Lucio I \"Costituente Giustissimo\"",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Redattore della Prima Costituzione Cismarina",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-26",
+    "number": 26,
+    "name": "Grontolom II",
+    "kingdom": "joint",
+    "startDay": null,
+    "startApproximate": false,
+    "endDay": null,
+    "endApproximate": false,
+    "durationDays": null,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Ideatore della Cattedrale di Cismarina, mori' durante la sua costruzione",
+    "sourceDates": {
+      "start": "?",
+      "end": "?",
+      "duration": "?"
+    }
+  },
+  {
+    "id": "king-27",
+    "number": 27,
+    "name": "Re Grontolom III",
+    "kingdom": "joint",
+    "startDay": 2695,
+    "startApproximate": false,
+    "endDay": 2725,
+    "endApproximate": false,
+    "durationDays": 30,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Progetto' la Cattedrale meglio e la continuo'",
+    "sourceDates": {
+      "start": "2695",
+      "end": "2725",
+      "duration": "30"
+    }
+  },
+  {
+    "id": "king-28",
+    "number": 28,
+    "name": "Re Arduino I \"L'Esploratore\"",
+    "kingdom": "joint",
+    "startDay": 2725,
+    "startApproximate": false,
+    "endDay": 2761,
+    "endApproximate": false,
+    "durationDays": 36,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Esploro' per recuperare risorse per l'Hotel Morgendorffer",
+    "sourceDates": {
+      "start": "2725",
+      "end": "2761",
+      "duration": "36"
+    }
+  },
+  {
+    "id": "king-29",
+    "number": 29,
+    "name": "Re Gregorio I \"Il Breve\"",
+    "kingdom": "joint",
+    "startDay": 2761,
+    "startApproximate": false,
+    "endDay": 2762,
+    "endApproximate": false,
+    "durationDays": 1,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Mori' dalla Cattedrale",
+    "sourceDates": {
+      "start": "2761",
+      "end": "2762",
+      "duration": "1"
+    }
+  },
+  {
+    "id": "king-30",
+    "number": 30,
+    "name": "Re Gregorio II",
+    "kingdom": "joint",
+    "startDay": 2762,
+    "startApproximate": false,
+    "endDay": 2805,
+    "endApproximate": false,
+    "durationDays": 43,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costrui' l'abside della Cattedrale di Cismarina, primo suicidio accertato della storia",
+    "sourceDates": {
+      "start": "2762",
+      "end": "2805",
+      "duration": "43"
+    }
+  },
+  {
+    "id": "king-31",
+    "number": 31,
+    "name": "Re Ademo III",
+    "kingdom": "joint",
+    "startDay": 2805,
+    "startApproximate": false,
+    "endDay": 2807,
+    "endApproximate": false,
+    "durationDays": 2,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Inizio' le torri della Cattedrale",
+    "sourceDates": {
+      "start": "2805",
+      "end": "2807",
+      "duration": "2"
+    }
+  },
+  {
+    "id": "king-32",
+    "number": 32,
+    "name": "Re Paolo V",
+    "kingdom": "joint",
+    "startDay": 2807,
+    "startApproximate": false,
+    "endDay": 2830,
+    "endApproximate": false,
+    "durationDays": 23,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Mastro Cerimoniere ad Honorem della Cattedrale di Cismarina, mori' durante la costruzione degli ultimi dettagli",
+    "sourceDates": {
+      "start": "2807",
+      "end": "2830",
+      "duration": "23"
+    }
+  },
+  {
+    "id": "king-33",
+    "number": 33,
+    "name": "Re Altero I",
+    "kingdom": "joint",
+    "startDay": 2830,
+    "startApproximate": false,
+    "endDay": 2877,
+    "endApproximate": false,
+    "durationDays": 47,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Primo Cerimoniere della Cattedrale di Cismarina, Mastro Vetraio della Cattedrale, la fini' ufficialmente nel 2869",
+    "sourceDates": {
+      "start": "2830",
+      "end": "2877",
+      "duration": "47"
+    }
+  },
+  {
+    "id": "king-34",
+    "number": 34,
+    "name": "Re Frank X",
+    "kingdom": "joint",
+    "startDay": 2877,
+    "startApproximate": false,
+    "endDay": 2995,
+    "endApproximate": false,
+    "durationDays": 118,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Divinizzato, il primo Re a superare i 100 giorni di regno, fece tantissime cose e venne innalzato a divinita'",
+    "sourceDates": {
+      "start": "2877",
+      "end": "2995",
+      "duration": "118"
+    }
+  },
+  {
+    "id": "king-35",
+    "number": 35,
+    "name": "Re Frank XI",
+    "kingdom": "joint",
+    "startDay": 2995,
+    "startApproximate": false,
+    "endDay": 2996,
+    "endApproximate": false,
+    "durationDays": 1,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Mori' durante la costruzione del monumento a Frank X",
+    "sourceDates": {
+      "start": "2995",
+      "end": "2996",
+      "duration": "1"
+    }
+  },
+  {
+    "id": "king-36",
+    "number": 36,
+    "name": "Re Frank Felice I \"Clinomane\"",
+    "kingdom": "joint",
+    "startDay": 2996,
+    "startApproximate": false,
+    "endDay": 3124,
+    "endApproximate": false,
+    "durationDays": 128,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Dormi' molto e regno' per tanto, lista lunghissima di cose portate a termine",
+    "sourceDates": {
+      "start": "2996",
+      "end": "3124",
+      "duration": "128"
+    }
+  },
+  {
+    "id": "king-37",
+    "number": 37,
+    "name": "Re Giacomo I",
+    "kingdom": "joint",
+    "startDay": 3124,
+    "startApproximate": false,
+    "endDay": 3150,
+    "endApproximate": false,
+    "durationDays": 26,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Si perse nella foresta e si suicido' per questo",
+    "sourceDates": {
+      "start": "3124",
+      "end": "3150",
+      "duration": "26"
+    }
+  },
+  {
+    "id": "king-38",
+    "number": 38,
+    "name": "Re Elio Felice",
+    "kingdom": "joint",
+    "startDay": 3150,
+    "startApproximate": false,
+    "endDay": 3163,
+    "endApproximate": false,
+    "durationDays": 13,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Costrui' la Piazza del Giornale e la Piana della Cattedrale, cadde dalla cupola per errore",
+    "sourceDates": {
+      "start": "3150",
+      "end": "3163",
+      "duration": "13"
+    }
+  },
+  {
+    "id": "king-39",
+    "number": 39,
+    "name": "Re Elio Felice II",
+    "kingdom": "joint",
+    "startDay": 3163,
+    "startApproximate": false,
+    "endDay": 3180,
+    "endApproximate": false,
+    "durationDays": 17,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Mori' per malfunzionamento dell'elytra",
+    "sourceDates": {
+      "start": "3163",
+      "end": "3180",
+      "duration": "17"
+    }
+  },
+  {
+    "id": "king-40",
+    "number": 40,
+    "name": "Re Giacomo II",
+    "kingdom": "joint",
+    "startDay": 3180,
+    "startApproximate": false,
+    "endDay": 3202,
+    "endApproximate": false,
+    "durationDays": 22,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Tento' di instaurare una dittatura quando ebbe il sentore della caduta del Regno e l'inizio delle insorgenze democratiche",
+    "sourceDates": {
+      "start": "3180",
+      "end": "3202",
+      "duration": "22"
+    }
+  },
+  {
+    "id": "king-41",
+    "number": 41,
+    "name": "Re Boz",
+    "kingdom": "joint",
+    "startDay": 3202,
+    "startApproximate": false,
+    "endDay": 3202,
+    "endApproximate": false,
+    "durationDays": 0.5,
+    "durationApproximate": false,
+    "portrait": "",
+    "bio": "Comprese il sentimento della popolazione e facilito' la transizione verso la democrazia, unico a durare 0.5 giorni",
+    "sourceDates": {
+      "start": "3202",
+      "end": "3202",
+      "duration": "0,5"
+    },
+    "governorId": "re-boz"
+  }
+]

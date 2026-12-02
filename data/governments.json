@@ -4,999 +4,1449 @@
     "legislatureNumber": 1,
     "startDay": 3202,
     "endDay": 3250,
-    "partyIds": ["sviluppo"],
+    "partyIds": [
+      "sviluppo"
+    ],
     "recordedSeats": 137.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-2-1",
     "legislatureNumber": 2,
     "startDay": 3250,
     "endDay": 3300,
-    "partyIds": ["sviluppo", "animalisti"],
+    "partyIds": [
+      "sviluppo",
+      "animalisti"
+    ],
     "recordedSeats": 158.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-3-1",
     "legislatureNumber": 3,
     "startDay": 3300,
     "endDay": 3350,
-    "partyIds": ["verdi", "sviluppo-sost"],
+    "partyIds": [
+      "verdi",
+      "sviluppo-sost"
+    ],
     "recordedSeats": 249.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-4-1",
     "legislatureNumber": 4,
     "startDay": 3350,
     "endDay": 3400,
-    "partyIds": ["sviluppo"],
+    "partyIds": [
+      "sviluppo"
+    ],
     "recordedSeats": 100.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-5-1",
     "legislatureNumber": 5,
     "startDay": 3400,
     "endDay": 3450,
-    "partyIds": ["sviluppo", "svil-autoct", "svil-x-smp", "svil-rif-elet"],
+    "partyIds": [
+      "sviluppo",
+      "svil-autoct",
+      "svil-x-smp"
+    ],
     "recordedSeats": 222.0,
     "description": "This is a description",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-6-1",
     "legislatureNumber": 6,
     "startDay": 3450,
     "endDay": 3500,
-    "partyIds": ["colonial-svil", "svil-x-smp", "svil-autoct", "svil-rif-elet"],
+    "partyIds": [
+      "colonial-svil",
+      "svil-x-smp",
+      "svil-autoct",
+      "svil-rif-elet"
+    ],
     "recordedSeats": 124.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-7-1",
     "legislatureNumber": 7,
     "startDay": 3500,
     "endDay": 3550,
-    "partyIds": ["sviluppo", "svil-autoct", "svil-rif-elet"],
+    "partyIds": [
+      "sviluppo",
+      "svil-autoct",
+      "svil-rif-elet"
+    ],
     "recordedSeats": 195.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-8-1",
     "legislatureNumber": 8,
     "startDay": 3550,
     "endDay": 3600,
-    "partyIds": ["sviluppo"],
+    "partyIds": [
+      "sviluppo"
+    ],
     "recordedSeats": 179.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-9-1",
     "legislatureNumber": 9,
     "startDay": 3600,
     "endDay": 3650,
-    "partyIds": ["sviluppo", "partito-frank-x", "svil-autoct"],
+    "partyIds": [
+      "sviluppo",
+      "partito-frank-x",
+      "svil-autoct"
+    ],
     "recordedSeats": 205.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-10-1",
     "legislatureNumber": 10,
     "startDay": 3650,
     "endDay": 3700,
-    "partyIds": ["sviluppo"],
+    "partyIds": [
+      "sviluppo"
+    ],
     "recordedSeats": 194.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-11-1",
     "legislatureNumber": 11,
     "startDay": 3700,
     "endDay": 3750,
-    "partyIds": ["sviluppo", "svil-autoct"],
+    "partyIds": [
+      "sviluppo",
+      "svil-autoct"
+    ],
     "recordedSeats": 166.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-12-1",
     "legislatureNumber": 12,
     "startDay": 3750,
     "endDay": 3800,
-    "partyIds": ["sviluppo", "svil-autoct", "feder-cism", "partito-frank-x"],
+    "partyIds": [
+      "sviluppo",
+      "svil-autoct",
+      "feder-cism",
+      "partito-frank-x"
+    ],
     "recordedSeats": 187.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-13-1",
     "legislatureNumber": 13,
     "startDay": 3800,
     "endDay": 3850,
-    "partyIds": ["coloniali"],
+    "partyIds": [
+      "coloniali-2"
+    ],
     "recordedSeats": 172.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-14-1",
     "legislatureNumber": 14,
     "startDay": 3850,
     "endDay": 3900,
-    "partyIds": ["sviluppo", "riforme", "svil-autoct"],
+    "partyIds": [
+      "sviluppo",
+      "riforme",
+      "svil-autoct-2"
+    ],
     "recordedSeats": 167.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-15-1",
     "legislatureNumber": 15,
     "startDay": 3900,
     "endDay": 3950,
-    "partyIds": ["sviluppo", "svil-autoct", "riforme", "min-monarch"],
+    "partyIds": [
+      "sviluppo",
+      "svil-autoct-2",
+      "riforme",
+      "min-monarch"
+    ],
     "recordedSeats": 241.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-16-1",
     "legislatureNumber": 16,
     "startDay": 3950,
     "endDay": 4000,
-    "partyIds": ["sviluppo", "svil-autoct", "riforme", "min-monarch"],
-    "recordedSeats": "186\n(200*)",
+    "partyIds": [
+      "sviluppo",
+      "svil-autoct-2",
+      "riforme",
+      "min-monarch"
+    ],
+    "recordedSeats": 186,
     "description": "Secondo la Legge Elettorale, la coalizione elettorale vincitrice delle Elezioni ottiene automaticamente 200 seggi in Parlamento, anche se il numero di seggi effettivamente vinti è inferiore. In questo caso, la coalizione ha vinto 186 seggi, ma ne ha ottenuti 200 in base alla legge.",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": 200,
+    "status": ""
   },
   {
     "id": "government-17-1",
     "legislatureNumber": 17,
     "startDay": 4000,
     "endDay": 4050,
-    "partyIds": ["unione-svil"],
+    "partyIds": [
+      "unione-svil"
+    ],
     "recordedSeats": 164.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-18-1",
     "legislatureNumber": 18,
     "startDay": 4050,
     "endDay": 4100,
-    "partyIds": ["unione-svil", "federal-unit"],
+    "partyIds": [
+      "unione-svil",
+      "federalisti-unit"
+    ],
     "recordedSeats": 203.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-19-1",
     "legislatureNumber": 19,
     "startDay": 4100,
     "endDay": 4150,
-    "partyIds": ["unione-svil"],
+    "partyIds": [
+      "unione-svil"
+    ],
     "recordedSeats": 165.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-20-1",
     "legislatureNumber": 20,
     "startDay": 4150,
     "endDay": 4200,
-    "partyIds": ["p-un-unit-naz"],
+    "partyIds": [
+      "p-un-unit-naz"
+    ],
     "recordedSeats": 300.0,
     "description": "I partiti principali si unirono in un unico partito, il Partito Unico di Unità Nazionale, con lo scopo originale di unire il paese e superare le divisioni politiche. Il tentativo iniziò il processo della fine della democrazia, che durò fino alla morte dell'ultimo Console Carlo Navarra",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-21-1",
     "legislatureNumber": 21,
     "startDay": 4200,
     "endDay": 4250,
-    "partyIds": ["p-naz-cism"],
+    "partyIds": [
+      "p-naz-cism"
+    ],
     "recordedSeats": 227.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-22-1",
     "legislatureNumber": 22,
     "startDay": 4250,
     "endDay": 4300,
-    "partyIds": ["p-naz-cism"],
+    "partyIds": [
+      "p-naz-cism"
+    ],
     "recordedSeats": 231.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-23-1",
     "legislatureNumber": 23,
     "startDay": 4300,
     "endDay": 4350,
-    "partyIds": ["p-naz-cism"],
+    "partyIds": [
+      "p-naz-cism"
+    ],
     "recordedSeats": 256.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-24-1",
     "legislatureNumber": 24,
     "startDay": 4350,
     "endDay": 4400,
-    "partyIds": ["p-naz-cism"],
+    "partyIds": [
+      "p-naz-cism"
+    ],
     "recordedSeats": 300.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-25-1",
     "legislatureNumber": 25,
     "startDay": 4400,
     "endDay": 4450,
-    "partyIds": ["p-naz-cism", "p-n-c-gront"],
+    "partyIds": [
+      "p-naz-cism",
+      "p-n-c-gront"
+    ],
     "recordedSeats": 200.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-26-1",
     "legislatureNumber": 26,
     "startDay": 4450,
     "endDay": 4500,
-    "partyIds": ["p-naz-cism", "p-n-c-gront"],
+    "partyIds": [
+      "p-naz-cism",
+      "p-n-c-gront"
+    ],
     "recordedSeats": 230.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-27-1",
     "legislatureNumber": 27,
     "startDay": 4500,
     "endDay": 4650,
-    "partyIds": ["p-dir-cism", "p-d-gront"],
+    "partyIds": [
+      "p-dir-cism",
+      "p-d-gront"
+    ],
     "recordedSeats": 300.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-28-1",
     "legislatureNumber": 28,
     "startDay": 4650,
     "endDay": 4700,
-    "partyIds": ["p-federalista-c", "p-ecologista-c"],
+    "partyIds": [
+      "p-federalista-c",
+      "p-ecologista-c"
+    ],
     "recordedSeats": 175.0,
     "description": "Prima elezione della Restaurazione Democratica. Il Partito Sviluppo di Cismarina, considerato troppo vicino al Direttorio, viene bocciato alle Elezioni. Il Partito Federalista Cismarina e il Partito Ecologista Cismarina formano un governo di coalizione.",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-29-1",
     "legislatureNumber": 29,
     "startDay": 4700,
     "endDay": 4750,
-    "partyIds": ["ordine-e-svil", "p-ecologista-c"],
+    "partyIds": [
+      "ordine-e-svil",
+      "p-ecologista-c"
+    ],
     "recordedSeats": 230.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-30-1",
     "legislatureNumber": 30,
     "startDay": 4750,
     "endDay": 4800,
-    "partyIds": ["ordine-e-svil", "p-federalista-c"],
+    "partyIds": [
+      "ordine-e-svil",
+      "p-federalista-c"
+    ],
     "recordedSeats": 250.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-31-1",
     "legislatureNumber": 31,
     "startDay": 4800,
     "endDay": 4850,
-    "partyIds": ["ordine-e-svil", "p-federalista-c"],
+    "partyIds": [
+      "ordine-e-svil",
+      "p-federalista-c"
+    ],
     "recordedSeats": 248.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-32-1",
     "legislatureNumber": 32,
     "startDay": 4850,
     "endDay": 4900,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 187.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-33-1",
     "legislatureNumber": 33,
     "startDay": 4900,
     "endDay": 4950,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 208.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-34-1",
     "legislatureNumber": 34,
     "startDay": 4950,
     "endDay": 5000,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 203.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-35-1",
     "legislatureNumber": 35,
     "startDay": 5000,
     "endDay": 5050,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 169.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-36-1",
     "legislatureNumber": 36,
     "startDay": 5050,
     "endDay": 5100,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 189.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-37-1",
     "legislatureNumber": 37,
     "startDay": 5100,
     "endDay": 5150,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 185.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-38-1",
     "legislatureNumber": 38,
     "startDay": 5150,
     "endDay": 5200,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 257.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-39-1",
     "legislatureNumber": 39,
     "startDay": 5200,
     "endDay": 5250,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 174.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-40-1",
     "legislatureNumber": 40,
     "startDay": 5250,
     "endDay": 5300,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 222.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-41-1",
     "legislatureNumber": 41,
     "startDay": 5300,
     "endDay": 5350,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 212.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-42-1",
     "legislatureNumber": 42,
     "startDay": 5350,
     "endDay": 5400,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 237.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-43-1",
     "legislatureNumber": 43,
     "startDay": 5400,
     "endDay": 5450,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 224.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-44-1",
     "legislatureNumber": 44,
     "startDay": 5450,
     "endDay": 5500,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 241.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-45-1",
     "legislatureNumber": 45,
     "startDay": 5500,
     "endDay": 5550,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 225.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-46-1",
     "legislatureNumber": 46,
     "startDay": 5550,
     "endDay": 5600,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 237.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-47-1",
     "legislatureNumber": 47,
     "startDay": 5600,
     "endDay": 5650,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 236.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-48-1",
     "legislatureNumber": 48,
     "startDay": 5650,
     "endDay": 5700,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 170.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-49-1",
     "legislatureNumber": 49,
     "startDay": 5700,
     "endDay": 5750,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 239.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-50-1",
     "legislatureNumber": 50,
     "startDay": 5750,
     "endDay": 5800,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 216.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-51-1",
     "legislatureNumber": 51,
     "startDay": 5800,
     "endDay": 5850,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 226.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-52-1",
     "legislatureNumber": 52,
     "startDay": 5850,
     "endDay": 5900,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 153.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-53-1",
     "legislatureNumber": 53,
     "startDay": 5900,
     "endDay": 5950,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 212.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-54-1",
     "legislatureNumber": 54,
     "startDay": 5950,
     "endDay": 6000,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 214.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-55-1",
     "legislatureNumber": 55,
     "startDay": 6000,
     "endDay": 6050,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 161.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-56-1",
     "legislatureNumber": 56,
     "startDay": 6050,
     "endDay": 6100,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 215.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-57-1",
     "legislatureNumber": 57,
     "startDay": 6100,
     "endDay": 6150,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 215.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-58-1",
     "legislatureNumber": 58,
     "startDay": 6150,
     "endDay": 6200,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 153.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-59-1",
     "legislatureNumber": 59,
     "startDay": 6200,
     "endDay": 6250,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 231.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-60-1",
     "legislatureNumber": 60,
     "startDay": 6250,
     "endDay": 6300,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 155.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-61-1",
     "legislatureNumber": 61,
     "startDay": 6300,
     "endDay": 6350,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 228.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-62-1",
     "legislatureNumber": 62,
     "startDay": 6350,
     "endDay": 6400,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 232.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-63-1",
     "legislatureNumber": 63,
     "startDay": 6400,
     "endDay": 6450,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 209.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-64-1",
     "legislatureNumber": 64,
     "startDay": 6450,
     "endDay": 6500,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 218.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-65-1",
     "legislatureNumber": 65,
     "startDay": 6500,
     "endDay": 6550,
-    "partyIds": ["ordine-e-svil", "n-frontiera"],
+    "partyIds": [
+      "ordine-e-svil",
+      "n-frontiera"
+    ],
     "recordedSeats": 198.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-66-1",
     "legislatureNumber": 66,
     "startDay": 6550,
     "endDay": 6600,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 196.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-67-1",
     "legislatureNumber": 67,
     "startDay": 6600,
     "endDay": 6650,
-    "partyIds": ["ordine-e-svil", "federal-unit"],
+    "partyIds": [
+      "ordine-e-svil",
+      "federal-unit"
+    ],
     "recordedSeats": 213.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-68-1",
     "legislatureNumber": 68,
     "startDay": 6650,
     "endDay": 6700,
-    "partyIds": ["ordine-e-svil"],
+    "partyIds": [
+      "ordine-e-svil"
+    ],
     "recordedSeats": 161.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-69-1",
     "legislatureNumber": 69,
     "startDay": 6700,
     "endDay": 6750,
-    "partyIds": ["partito-sviluppo"],
+    "partyIds": [
+      "partito-sviluppo"
+    ],
     "recordedSeats": 165.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-70-1",
     "legislatureNumber": 70,
     "startDay": 6750,
     "endDay": 6800,
-    "partyIds": ["partito-sviluppo"],
+    "partyIds": [
+      "partito-sviluppo"
+    ],
     "recordedSeats": 162.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-71-1",
     "legislatureNumber": 71,
     "startDay": 6800,
     "endDay": 6850,
-    "partyIds": ["partito-sviluppo"],
+    "partyIds": [
+      "partito-sviluppo"
+    ],
     "recordedSeats": 156.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-72-1",
     "legislatureNumber": 72,
     "startDay": 6850,
     "endDay": 6900,
-    "partyIds": ["partito-sviluppo"],
+    "partyIds": [
+      "partito-sviluppo"
+    ],
     "recordedSeats": 157.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-73-1",
     "legislatureNumber": 73,
     "startDay": 6900,
     "endDay": 6950,
-    "partyIds": ["partito-sviluppo"],
+    "partyIds": [
+      "partito-sviluppo"
+    ],
     "recordedSeats": 152.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-74-1",
     "legislatureNumber": 74,
     "startDay": 6950,
     "endDay": 7000,
-    "partyIds": ["p-federalista-c"],
+    "partyIds": [
+      "p-federalista-c"
+    ],
     "recordedSeats": 167.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-75-1",
     "legislatureNumber": 75,
     "startDay": 7000,
     "endDay": 7050,
-    "partyIds": ["p-federalista-c"],
+    "partyIds": [
+      "p-federalista-c"
+    ],
     "recordedSeats": 186.0,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-76-1",
     "legislatureNumber": 76,
     "startDay": 7050,
     "endDay": 7100,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 183.0,
+    "partyIds": [
+      "p-federalista-c"
+    ],
+    "recordedSeats": 154,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-77-1",
     "legislatureNumber": 77,
     "startDay": 7100,
     "endDay": 7150,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 180.0,
+    "partyIds": [
+      "partito-sviluppo"
+    ],
+    "recordedSeats": 151,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-78-1",
     "legislatureNumber": 78,
     "startDay": 7150,
     "endDay": 7200,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 178.0,
+    "partyIds": [
+      "partito-sviluppo"
+    ],
+    "recordedSeats": 153,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-79-1",
     "legislatureNumber": 79,
     "startDay": 7200,
     "endDay": 7250,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 175.0,
+    "partyIds": [
+      "partito-sviluppo"
+    ],
+    "recordedSeats": 159,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-80-1",
     "legislatureNumber": 80,
     "startDay": 7250,
     "endDay": 7300,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 172.0,
+    "partyIds": [
+      "partito-sviluppo"
+    ],
+    "recordedSeats": 157,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-81-1",
     "legislatureNumber": 81,
     "startDay": 7300,
     "endDay": 7350,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 170.0,
+    "partyIds": [],
+    "recordedSeats": null,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "status": "Governo Programmatico a Maggioranza Variabile",
+    "variableMajority": true,
+    "assignedSeats": null
   },
   {
     "id": "government-82-1",
     "legislatureNumber": 82,
     "startDay": 7350,
     "endDay": 7400,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 168.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 170,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-83-1",
     "legislatureNumber": 83,
     "startDay": 7400,
     "endDay": 7450,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 165.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 151,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-84-1",
     "legislatureNumber": 84,
     "startDay": 7450,
     "endDay": 7500,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 163.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 161,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-85-1",
     "legislatureNumber": 85,
     "startDay": 7500,
     "endDay": 7550,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 160.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 159,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-86-1",
     "legislatureNumber": 86,
     "startDay": 7550,
     "endDay": 7600,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 158.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 165,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-87-1",
     "legislatureNumber": 87,
     "startDay": 7600,
     "endDay": 7650,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 155.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 168,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-88-1",
     "legislatureNumber": 88,
     "startDay": 7650,
     "endDay": 7700,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 153.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 152,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-89-1",
     "legislatureNumber": 89,
     "startDay": 7700,
     "endDay": 7750,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 150.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 153,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-90-1",
     "legislatureNumber": 90,
     "startDay": 7750,
     "endDay": 7800,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 148.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 168,
     "description": "",
-    "provisionalDates": false
-  }, 
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
+  },
   {
     "id": "government-91-1",
     "legislatureNumber": 91,
     "startDay": 7800,
     "endDay": 7850,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 145.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 157,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-92-1",
     "legislatureNumber": 92,
     "startDay": 7850,
     "endDay": 7900,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 143.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 156,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-93-1",
     "legislatureNumber": 93,
     "startDay": 7900,
     "endDay": 7950,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 140.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 160,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-94-1",
     "legislatureNumber": 94,
     "startDay": 7950,
     "endDay": 8000,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 138.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 162,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-95-1",
     "legislatureNumber": 95,
     "startDay": 8000,
     "endDay": 8050,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 135.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 158,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-96-1",
     "legislatureNumber": 96,
     "startDay": 8050,
     "endDay": 8100,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 133.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 151,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-97-1",
     "legislatureNumber": 97,
     "startDay": 8100,
     "endDay": 8150,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 130.0,
+    "partyIds": [
+      "p-federalista-r"
+    ],
+    "recordedSeats": 160,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-98-1",
     "legislatureNumber": 98,
     "startDay": 8150,
     "endDay": 8200,
-    "partyIds": ["p-federalista-c"],
-    "recordedSeats": 128.0,
+    "partyIds": [
+      "p-sviluppo-r"
+    ],
+    "recordedSeats": 167,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": false,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-99-1",
     "legislatureNumber": 99,
     "startDay": 8200,
     "endDay": 8250,
-    "partyIds": ["p-federalista-l"],
-    "recordedSeats": 125.0,
+    "partyIds": [],
+    "recordedSeats": null,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": true,
+    "assignedSeats": null,
+    "status": ""
   },
   {
     "id": "government-100-1",
     "legislatureNumber": 100,
     "startDay": 8250,
     "endDay": 8300,
-    "partyIds": ["p-federalista-l"],
-    "recordedSeats": 123.0,
+    "partyIds": [],
+    "recordedSeats": null,
     "description": "",
-    "provisionalDates": false
+    "provisionalDates": true,
+    "assignedSeats": null,
+    "status": ""
   }
 ]

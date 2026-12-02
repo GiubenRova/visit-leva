@@ -1044,3 +1044,186 @@ dialog::backdrop {
         font-size: 0.78rem;
     }
 }
+
+
+/* v0.4.7: officeholders within each legislature. */
+.legislature-governors {
+    border-top: 1px solid var(--line);
+    margin-top: 28px;
+    padding-top: 18px;
+}
+
+.officeholder-timeline {
+    position: relative;
+    height: 9px;
+    background: #e1e2eb;
+    margin: 14px 0 6px;
+    overflow: hidden;
+}
+
+.officeholder-timeline span {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-right: 1px solid var(--paper);
+}
+
+.officeholder-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.officeholder-portrait {
+    flex: 0 0 46px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    background: #e1e2eb;
+    border-bottom: 3px solid;
+    overflow: hidden;
+    font-size: 24px;
+}
+
+.officeholder-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.officeholder-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.officeholder-info a:hover {
+    color: #34365d;
+    text-decoration-thickness: 2px;
+}
+
+.officeholder-row small {
+    display: block;
+    color: #555;
+    margin-top: 3px;
+}
+
+.officeholder-duration {
+    text-align: right;
+    max-width: 38%;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 480px) {
+    .officeholder-row {
+        gap: 8px;
+        font-size: 0.88rem;
+    }
+    .officeholder-portrait {
+        flex-basis: 36px;
+        height: 44px;
+    }
+    .officeholder-duration {
+        max-width: 32%;
+    }
+}
+
+/* v0.4.8: political eras in the legislature dialog. */
+.legislature-era {
+    margin: 6px 0 14px;
+}
+
+.legislature-era-names {
+    margin: 0;
+    font-weight: 600;
+}
+
+.legislature-era-names a {
+    text-underline-offset: 3px;
+}
+
+.legislature-era-timeline {
+    position: relative;
+    height: 8px;
+    background: #e1e2eb;
+    margin: 12px 0 6px;
+    overflow: hidden;
+}
+
+.legislature-era-timeline span {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-right: 1px solid var(--paper);
+}
+
+.legislature-era-dates {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 14px;
+    color: #555;
+}
+
+[data-era] {
+    scroll-margin-top: 120px;
+}
+
+/* v0.4.9: the royal archive and optional mandate endings. */
+.royal-list { border-top: 1px solid var(--line, #d9d9d9); margin: 1rem 0 2rem; }
+.royal-row { display: grid; grid-template-columns: 3rem minmax(0, 1fr) auto; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--line, #d9d9d9); }
+.royal-row[hidden] { display: none; }
+.royal-number, .royal-duration { font-variant-numeric: tabular-nums; color: #555; }
+.royal-person h3 { margin: 0 0 .25rem; }
+.royal-person small, .mandate-ending { color: #555; display: block; }
+.royal-portrait img { max-width: 240px; max-height: 340px; object-fit: contain; }
+@media (max-width: 480px) {
+    .royal-row { grid-template-columns: 2rem minmax(0, 1fr); gap: .5rem; }
+    .royal-duration { grid-column: 2; }
+}
+
+
+/* v0.4.10: bilingual archive and royal portraits. */
+.detail-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-right: 34px;
+}
+.royal-profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(190px, 30%);
+    gap: 32px;
+    align-items: start;
+}
+.royal-portrait {
+    margin: 0;
+    min-width: 0;
+}
+.royal-portrait img, .royal-portrait-placeholder {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background: #e8e5df;
+}
+.royal-portrait-placeholder {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #68665f;
+    border: 1px solid #d2cec5;
+}
+.royal-portrait-placeholder span { font-size: 3.5rem; }
+.royal-portrait figcaption { margin-top: 8px; font-size: .8rem; color: #555; }
+.translation-pending { display: block; font-size: .75rem; color: #666; margin-bottom: 4px; }
+@media (max-width: 700px) {
+    .royal-profile-layout { grid-template-columns: 1fr; gap: 20px; }
+    .royal-portrait { grid-row: 1; width: min(100%, 260px); }
+}

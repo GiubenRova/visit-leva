@@ -46,6 +46,16 @@
         "partyId": "animalisti",
         "seats": 24,
         "sourceValue": "24.0"
+      },
+      {
+        "partyId": "monarchici",
+        "seats": 0,
+        "sourceValue": "0"
+      },
+      {
+        "partyId": "no-parlam",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
     "governmentSeats": 158.0,
@@ -75,6 +85,11 @@
         "partyId": "monarchici",
         "seats": 25,
         "sourceValue": "25.0"
+      },
+      {
+        "partyId": "difficile",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
     "governmentSeats": 249.0,
@@ -148,6 +163,16 @@
         "partyId": "svil-x-smp",
         "seats": 16,
         "sourceValue": "16.0"
+      },
+      {
+        "partyId": "difficile-2",
+        "seats": 0,
+        "sourceValue": "0"
+      },
+      {
+        "partyId": "verdi",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
     "governmentSeats": 222.0,
@@ -213,7 +238,7 @@
         "sourceValue": "136.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 76,
         "sourceValue": "76.0"
       },
@@ -231,6 +256,21 @@
         "partyId": "svil-rif-elet",
         "seats": 17,
         "sourceValue": "17.0"
+      },
+      {
+        "partyId": "verdi",
+        "seats": 0,
+        "sourceValue": "0"
+      },
+      {
+        "partyId": "condottiero",
+        "seats": 0,
+        "sourceValue": "0"
+      },
+      {
+        "partyId": "svil-x-smp",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
     "governmentSeats": 195.0,
@@ -247,7 +287,7 @@
         "sourceValue": "179.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 40,
         "sourceValue": "40.0"
       },
@@ -270,6 +310,11 @@
         "partyId": "svil-autoct",
         "seats": 20,
         "sourceValue": "20.0"
+      },
+      {
+        "partyId": "condottiero",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
     "governmentSeats": 179.0,
@@ -286,7 +331,7 @@
         "sourceValue": "140.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 44,
         "sourceValue": "44.0"
       },
@@ -325,7 +370,7 @@
         "sourceValue": "194.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 29,
         "sourceValue": "29.0"
       },
@@ -359,7 +404,7 @@
         "sourceValue": "138.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 63,
         "sourceValue": "63.0"
       },
@@ -379,7 +424,7 @@
         "sourceValue": "42.0"
       }
     ],
-    "governmentSeats": 138.0,
+    "governmentSeats": 166,
     "notes": [],
     "endDay": 3750
   },
@@ -393,7 +438,7 @@
         "sourceValue": "45.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 40,
         "sourceValue": "40.0"
       },
@@ -437,7 +482,7 @@
         "sourceValue": "128.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 172,
         "sourceValue": "172.0"
       }
@@ -456,7 +501,7 @@
         "sourceValue": "64.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 64,
         "sourceValue": "64.0"
       },
@@ -466,7 +511,7 @@
         "sourceValue": "53*"
       },
       {
-        "partyId": "monarchici",
+        "partyId": "monarchici-2",
         "seats": 57,
         "sourceValue": "57.0"
       },
@@ -476,13 +521,15 @@
         "sourceValue": "36.0"
       },
       {
-        "partyId": "svil-autoct",
+        "partyId": "svil-autoct-2",
         "seats": 50,
         "sourceValue": "50.0"
       }
     ],
     "governmentSeats": 114.0,
-    "notes": [],
+    "notes": [
+      "è stato ricalcolato, per qualche motivo, il risultato del Partito delle Riforme: passarono da 29 a 53 seggi"
+    ],
     "endDay": 3900
   },
   {
@@ -495,7 +542,7 @@
         "sourceValue": "72.0"
       },
       {
-        "partyId": "svil-autoct",
+        "partyId": "svil-autoct-2",
         "seats": 67,
         "sourceValue": "67.0"
       },
@@ -510,9 +557,14 @@
         "sourceValue": "57.0"
       },
       {
-        "partyId": "coloniali",
+        "partyId": "coloniali-2",
         "seats": 59,
         "sourceValue": "59.0"
+      },
+      {
+        "partyId": "monarchici-2",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
     "governmentSeats": 241.0,
@@ -529,7 +581,7 @@
         "sourceValue": "52.0"
       },
       {
-        "partyId": "svil-autoct",
+        "partyId": "svil-autoct-2",
         "seats": 35,
         "sourceValue": "35.0"
       },
@@ -557,9 +609,14 @@
         "partyId": "dem-monarc",
         "seats": 38,
         "sourceValue": "38.0"
+      },
+      {
+        "partyId": "coloniali-2",
+        "seats": 0,
+        "sourceValue": "0"
       }
     ],
-    "governmentSeats": "186\n(200*)",
+    "governmentSeats": 186,
     "notes": [],
     "endDay": 4000
   },
@@ -573,7 +630,7 @@
         "sourceValue": "164.0"
       },
       {
-        "partyId": "federal-unit",
+        "partyId": "federalisti-unit",
         "seats": 83,
         "sourceValue": "83.0"
       },
@@ -597,7 +654,7 @@
         "sourceValue": "137.0"
       },
       {
-        "partyId": "federal-unit",
+        "partyId": "federalisti-unit",
         "seats": 66,
         "sourceValue": "66.0"
       },
@@ -621,7 +678,7 @@
         "sourceValue": "165.0"
       },
       {
-        "partyId": "federal-unit",
+        "partyId": "federalisti-unit",
         "seats": 30,
         "sourceValue": "30.0"
       },
@@ -1754,7 +1811,7 @@
     "day": 6650,
     "results": [
       {
-        "partyId": "partito-sviluppo",
+        "partyId": "ordine-e-svil",
         "seats": 161,
         "sourceValue": "161.0"
       },
@@ -2011,8 +2068,10 @@
         "sourceValue": "150.0"
       }
     ],
-    "governmentSeats": 300.0,
-    "notes": ["Per stallo elettorale, viene nominato un Governo Programmatico a Maggioranza Variabile, il primo della storia della Democrazia"],
+    "governmentSeats": null,
+    "notes": [
+      "Per stallo elettorale, viene nominato un Governo Programmatico a Maggioranza Variabile, il primo della storia della Democrazia"
+    ],
     "endDay": 7350
   },
   {
@@ -2144,7 +2203,7 @@
         "sourceValue": "148.0"
       }
     ],
-    "governmentSeats": 148.0,
+    "governmentSeats": 152,
     "notes": [],
     "endDay": 7700
   },
@@ -2341,37 +2400,15 @@
   {
     "number": 99,
     "day": 8200,
-    "results": [
-      {
-        "partyId": "p-sviluppo-r",
-        "seats": 140,
-        "sourceValue": "140.0"
-      },
-      {
-        "partyId": "p-federalista-r",
-        "seats": 160,
-        "sourceValue": "160.0"
-      }
-    ],
-    "governmentSeats": 160.0,
+    "results": [],
+    "governmentSeats": null,
     "notes": [],
     "endDay": 8250
   },
   {
     "number": 100,
     "day": 8250,
-    "results": [
-      {
-        "partyId": "partito-sviluppo",
-        "seats": 114,
-        "sourceValue": "114.0"
-      },
-      {
-        "partyId": "p-federalista",
-        "seats": 186,
-        "sourceValue": "186.0"
-      }
-    ],
+    "results": [],
     "governmentSeats": null,
     "notes": [],
     "endDay": 8300
