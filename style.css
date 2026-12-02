@@ -991,3 +991,56 @@ dialog::backdrop {
 [data-party] {
     scroll-margin-top: 24px;
 }
+
+/* v0.4.4: ranked governing-party list. */
+.government-party-list {
+    margin: 16px 0;
+}
+
+.government-member span {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.government-rank {
+    font-weight: normal;
+    color: #595967;
+}
+
+/* Previous / next navigation inside the legislature dialog. */
+.legislature-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 18px 0 24px;
+}
+
+.legislature-step {
+    flex: 1;
+    padding: 12px 16px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.legislature-step:not(:disabled):hover {
+    background: #34365d;
+    color: white;
+}
+
+.legislature-step:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+    .legislature-step {
+        padding: 10px 8px;
+        font-size: 0.78rem;
+    }
+}

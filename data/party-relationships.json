@@ -98,6 +98,16 @@
         "predecessors": [
           "f1-9"
         ]
+      },
+      {
+        "id": "f1-11",
+        "partyId": "p-sviluppo-r",
+        "day": 7300,
+        "ceasedDay": null,
+        "description": "",
+        "predecessors": [
+          "f1-10"
+        ]
       }
     ]
   },
@@ -143,8 +153,8 @@
         ]
       },
       {
-        "id": "f2-5",
-        "partyId": "federal-unit",
+        "id": "f2-6",
+        "partyId": "federalisti-unit",
         "day": 4000,
         "ceasedDay": null,
         "description": "",
@@ -153,23 +163,53 @@
         ]
       },
       {
-        "id": "f2-6",
-        "partyId": "federalisti-unit",
+        "id": "f2-7-1",
+        "partyId": "p-federalista-c",
         "day": 4650,
         "ceasedDay": null,
         "description": "",
         "predecessors": [
-          "f2-5"
+          "f2-6"
         ]
       },
-      {
-        "id": "f2-7",
-        "partyId": "p-federalista",
-        "day": 6650,
+            {
+        "id": "f2-5",
+        "partyId": "federal-unit",
+        "day": 5000,
         "ceasedDay": null,
         "description": "",
         "predecessors": [
-          "f2-6"
+          "f2-7-1"
+        ]
+      },
+      {
+        "id": "f2-7-2",
+        "partyId": "p-federalista-c",
+        "day": 6700,
+        "ceasedDay": null,
+        "description": "",
+        "predecessors": [
+          "f2-7-1"
+        ]
+      },
+      {
+        "id": "f2-8",
+        "partyId": "p-federalista-r",
+        "day": 7300,
+        "ceasedDay": null,
+        "description": "",
+        "predecessors": [
+          "f2-7-2"
+        ]
+      },
+      {
+        "id": "f2-9",
+        "partyId": "p-federalista-l",
+        "day": 8250,
+        "ceasedDay": null,
+        "description": "",
+        "predecessors": [
+          "f2-8"
         ]
       }
     ]
@@ -239,7 +279,7 @@
       },
             {
         "id": "f5-1",
-        "partyId": "ecologisti",
+        "partyId": "p-ecologista-c",
         "day": 4650,
         "ceasedDay": null,
         "description": "",
@@ -289,7 +329,7 @@
         "day": 4150,
         "ceasedDay": null,
         "description": "",
-        "predecessors": []
+        "predecessors": ["f2-6", "f1-8", "f3-4"]
       },
       {
         "id": "f7-2",

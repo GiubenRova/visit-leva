@@ -159,6 +159,48 @@ function diagram(e) {
     return `<svg class="diagram" viewBox="0 0 360 195" aria-label="300 seats">${pts.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="3.2" fill="${esc(colours[i])}"/>`).join('')}<text x="180" y="155" text-anchor="middle" font-size="27" fill="currentColor">300</text>
     </svg>`;
 }
+// Navigate by recorded legislature number, including incomplete archive entries.
+function legislatureNeighbors(number) {
+    const numbers = [...new Set(D.elections.map(record => record.number))]
+        .sort((a, b) => a - b);
+    const index = numbers.indexOf(number);
+    return {
+        previous: index > 0 ? numbers[index - 1] : null,
+        next: index >= 0 && index < numbers.length - 1 ? numbers[index + 1] : null
+    };
+}
+
+function legislatureNavigation(number) {
+    const { previous, next } = legislatureNeighbors(number);
+    const button = (target, label, direction) => `
+        <button type="button" class="legislature-step" data-legislature-step="${target ?? ''}"
+            ${target == null ? 'disabled' : ''}>
+            ${direction === 'previous' ? '← ' : ''}${label}${target == null ? '' : ` · ${target}`}${direction === 'next' ? ' →' : ''}
+        </button>`;
+    return `<nav class="legislature-navigation" aria-label="${t('Legislature navigation', 'Navigazione legislature')}">
+        ${button(previous, t('Previous legislature', 'Legislatura precedente'), 'previous')}
+        ${button(next, t('Next legislature', 'Legislatura successiva'), 'next')}
+    </nav>`;
+}
+
+// Replace the current detail URL instead of adding a browser history entry.
+// Keep the archive underneath the dialog intact, including its search and scroll.
+$('#dialog').addEventListener('click', event => {
+    const button = event.target.closest('[data-legislature-step]');
+    if (!button || button.disabled || !button.dataset.legislatureStep) return;
+    const number = Number(button.dataset.legislatureStep);
+    if (!D.elections.some(record => record.number === number)) return;
+
+    window.history.replaceState(window.history.state, '', `#election/${number}`);
+    render();
+    $('#dialog').scrollTop = 0;
+    const heading = $('#detail h2');
+    if (heading) {
+        heading.setAttribute('tabindex', '-1');
+        heading.focus({ preventScroll: true });
+    }
+});
+
 function election(e) {
     if (!e)
         return empty();
@@ -176,11 +218,12 @@ function election(e) {
 
     return `<div class="eyebrow">${t('Parliamentary archive', 'Archivio parlamentare')}</div>
     <h2>${t('Legislature', 'Legislatura')} ${e.number}</h2>
+    ${legislatureNavigation(e.number)}
     <p>${e.day ?? t('Date pending', 'Data da verificare')}${e.endDay != null ? ` – ${e.endDay} · ${e.endDay - e.day} ${t('days', 'giorni')}` : ''}</p>${e.results.length ? diagram(e) + e.results.map(r => `<div class="legend">
     <span><i class="swatch" style="background:${esc(party(r.partyId).color)}"></i>${governingPartyIds.has(r.partyId)
         ? `<strong>${partyLink(r.partyId, e.day)}</strong>`
         : esc(party(r.partyId).name)}</span><strong>${r.seats}</strong>
-    </div>`).join('') + governingPartyNote + `<p>${t('Absolute majority', 'Maggioranza assoluta')}: 151 / 300</p>${Number.isFinite(e.governmentSeats) ? `<p>${t('Recorded government seats', 'Seggi di governo registrati')}: ${e.governmentSeats} · ${e.governmentSeats >= 151 ? t('Majority', 'Maggioranza') : t('Minority', 'Minoranza')}</p>` : ''}` : empty()}${para(e.notes)}${governmentDetails(e)}`;
+    </div>`).join('') + governingPartyNote + (e.governmentSeats != null ? `<p>${t('Recorded government seats', 'Seggi di governo registrati')}: ${esc(e.governmentSeats)}${manualGovernmentStatus(e.governmentStatus)}</p>` : (e.governmentStatus ? `<p>${esc(e.governmentStatus)}</p>` : '')) : empty()}${para(e.notes)}${governmentDetails(e)}`;
 }
 function elections() {
     return head('Parliamentary archive', 'Archivio parlamentare') + section(`<div class="tiles">${link('parties', 'Political parties', 'Partiti politici')}${link('governors', 'Governors', 'Governatori')}${link('referendums', 'Referendums', 'Referendum')}</div>
@@ -253,6 +296,35 @@ function honours() {
             <ul>${(h.recipients || []).map(r => `<li>${esc(typeof r === 'string' ? r : r.name)}</li>`).join('')}</ul>
         `)).join('') || empty());
 }
+// Optional editorial labels are never inferred from seat totals.
+function manualGovernmentStatus(status) {
+    return typeof status === 'string' && status.trim()
+        ? ` · ${esc(status.trim())}`
+        : '';
+}
+
+function governmentPartyList(ids, election) {
+    const ranked = [...election.results].sort((a, b) => b.seats - a.seats);
+    const members = [...new Set(ids)].map(id => {
+        const result = ranked.find(r => r.partyId === id);
+        return {
+            id,
+            seats: result?.seats ?? null,
+            rank: result ? 1 + ranked.filter(r => r.seats > result.seats).length : null
+        };
+    }).sort((a, b) => (b.seats ?? -1) - (a.seats ?? -1));
+    return `<div class="government-party-list">
+        ${members.map(member => `<div class="legend government-member">
+            <span>
+                <i class="swatch" style="background:${esc(party(member.id).color)}"></i>
+                <strong>${partyLink(member.id, election.day)}</strong>
+                ${member.rank != null ? `<small class="government-rank">${t('Electoral rank', 'Posizione elettorale')}: ${member.rank}</small>` : ''}
+            </span>
+            <strong>${member.seats ?? '—'}</strong>
+        </div>`).join('')}
+    </div>`;
+}
+
 // Government records refer to legislature numbers and permanent party IDs.
 function governmentDetails(e) {
     const records = D.governments.filter(g => g.legislatureNumber === e.number);
@@ -263,8 +335,9 @@ function governmentDetails(e) {
         return `<div class="government-record">
             <strong>${g.startDay ?? '—'} – ${g.endDay ?? '—'}</strong>
             ${g.provisionalDates ? `<p class="note">${t('Legislature boundaries only; government dates to confirm.', 'Date della legislatura; mandato di governo da verificare.')}</p>` : ''}
-            <p>${ids.length ? ids.map(id => partyLink(id, e.day)).join(' + ') : t('Governing parties not yet recorded.', 'Partiti di governo da registrare.')}</p>
-            ${seats !== null ? `<p>${seats} / 300 · ${seats >= 151 ? t('Majority', 'Maggioranza') : t('Minority', 'Minoranza')}</p>` : ''}
+            ${ids.length ? governmentPartyList(ids, e) : `<p>${t('Governing parties not yet recorded.', 'Partiti di governo da registrare.')}</p>`}
+            ${seats !== null ? `<p>${seats} / 300${manualGovernmentStatus(g.status)}</p>` : ''}
+            ${seats === null && g.status ? `<p>${esc(g.status)}</p>` : ''}
             ${g.recordedSeats != null ? `<p>${t('Source seat figure', 'Seggi dalla fonte')}: ${esc(g.recordedSeats)}</p>` : ''}
             ${seats !== null && Number.isFinite(g.recordedSeats) && seats !== g.recordedSeats ? `<p class="warning">${t('Calculated and recorded seats differ.', 'I seggi calcolati e registrati differiscono.')}</p>` : ''}
             ${ids.length && !valid ? `<p class="warning">${t('Check party IDs against this legislature.', 'Verificare i partiti della legislatura.')}</p>` : ''}

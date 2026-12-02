@@ -61,7 +61,7 @@
   },
   {
     "id": "svil-x-smp",
-    "name": "Sviluppo x sempre",
+    "name": "Sviluppo x Sempre",
     "color": "#2658ba",
     "description": ""
   },
@@ -133,20 +133,14 @@
   },
   {
     "id": "part-dem",
-    "name": "Part. Dem.",
+    "name": "Partito Democratico",
     "color": "#2562b6",
     "description": ""
   },
   {
     "id": "dem-econ",
-    "name": "Dem. Econ.",
+    "name": "Democratici Economici",
     "color": "#8cb625",
-    "description": ""
-  },
-  {
-    "id": "dem-monarc",
-    "name": "Democratici Monarchici",
-    "color": "#b625b6",
     "description": ""
   },
   {
@@ -157,7 +151,7 @@
   },
   {
     "id": "federal-unit",
-    "name": "Federalisti Unitari",
+    "name": "Partito Federalista Unitario Cismarina",
     "color": "#b236d6",
     "description": ""
   },
@@ -169,7 +163,7 @@
   },
   {
     "id": "p-un-unit-naz",
-    "name": "Partito di Unità Nazionale",
+    "name": "Partito Unico di Unità Nazionale",
     "color": "#949494",
     "description": ""
   },
@@ -223,19 +217,13 @@
   },
   {
     "id": "ordine-e-svil",
-    "name": "Ordine e Sviluppo",
+    "name": "Partito Ordine e Sviluppo Cismarina",
     "color": "#223aa8",
     "description": ""
   },
   {
-    "id": "federalisti",
-    "name": "Federalisti",
-    "color": "#a326ba",
-    "description": ""
-  },
-  {
-    "id": "ecologisti",
-    "name": "Ecologisti",
+    "id": "p-ecologista-c",
+    "name": "Partito Ecologista Cismarina",
     "color": "#b67f25",
     "description": ""
   },
@@ -259,14 +247,38 @@
   },
   {
     "id": "partito-sviluppo",
-    "name": "Partito Sviluppo",
+    "name": "Partito Sviluppo Cismarina",
     "color": "#1f2f95",
     "description": ""
   },
   {
-    "id": "p-federalista",
-    "name": "Partito Federalista",
+    "id": "p-federalista-c",
+    "name": "Partito Federalista Cismarina",
     "color": "#9822a8",
+    "description": ""
+  },
+  {
+    "id": "p-federalista-r",
+    "name": "Partito Federalista Repubblicano",
+    "color": "#9822a8",
+    "description": ""
+  },
+  {
+    "id": "p-federalista-l",
+    "name": "Partito Federalista Levantiano",
+    "color": "#9822a8",
+    "description": ""
+  },
+  {
+    "id": "p-sviluppo-r",
+    "name": "Partito Sviluppo Repubblicano",
+    "color": "#1f2f95",
+    "description": ""
+  },
+  {
+    "id": "p-sviluppo-l",
+    "name": "Partito Sviluppo Levantiano",
+    "color": "#1f2f95",
     "description": ""
   }
 ]

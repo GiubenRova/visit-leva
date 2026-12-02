@@ -799,12 +799,12 @@
         "sourceValue": "125.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 54,
         "sourceValue": "54.0"
       },
       {
-        "partyId": "ecologisti",
+        "partyId": "p-ecologista-c",
         "seats": 121,
         "sourceValue": "121.0"
       }
@@ -823,12 +823,12 @@
         "sourceValue": "153.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 70,
         "sourceValue": "70.0"
       },
       {
-        "partyId": "ecologisti",
+        "partyId": "p-ecologista-c",
         "seats": 77,
         "sourceValue": "77.0"
       }
@@ -847,7 +847,7 @@
         "sourceValue": "179.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 71,
         "sourceValue": "71.0"
       },
@@ -871,7 +871,7 @@
         "sourceValue": "189.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 59,
         "sourceValue": "59.0"
       },
@@ -895,7 +895,7 @@
         "sourceValue": "187.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 68,
         "sourceValue": "68.0"
       },
@@ -919,7 +919,7 @@
         "sourceValue": "208.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 32,
         "sourceValue": "32.0"
       },
@@ -943,7 +943,7 @@
         "sourceValue": "203.0"
       },
       {
-        "partyId": "federalisti",
+        "partyId": "p-federalista-c",
         "seats": 44,
         "sourceValue": "44.0"
       },
@@ -967,7 +967,7 @@
         "sourceValue": "169.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 76,
         "sourceValue": "76.0"
       },
@@ -991,7 +991,7 @@
         "sourceValue": "189.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 66,
         "sourceValue": "66.0"
       },
@@ -1015,7 +1015,7 @@
         "sourceValue": "185.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 65,
         "sourceValue": "65.0"
       },
@@ -1039,7 +1039,7 @@
         "sourceValue": "145.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 112,
         "sourceValue": "112.0"
       },
@@ -1063,7 +1063,7 @@
         "sourceValue": "174.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 70,
         "sourceValue": "70.0"
       },
@@ -1087,7 +1087,7 @@
         "sourceValue": "145.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 78,
         "sourceValue": "78.0"
       },
@@ -1111,7 +1111,7 @@
         "sourceValue": "130.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 88,
         "sourceValue": "88.0"
       },
@@ -1135,7 +1135,7 @@
         "sourceValue": "147.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 63,
         "sourceValue": "63.0"
       },
@@ -1159,7 +1159,7 @@
         "sourceValue": "142.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 76,
         "sourceValue": "76.0"
       },
@@ -1183,7 +1183,7 @@
         "sourceValue": "138.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 59,
         "sourceValue": "59.0"
       },
@@ -1207,7 +1207,7 @@
         "sourceValue": "146.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 75,
         "sourceValue": "75.0"
       },
@@ -1231,7 +1231,7 @@
         "sourceValue": "155.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 63,
         "sourceValue": "63.0"
       },
@@ -1255,7 +1255,7 @@
         "sourceValue": "145.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 64,
         "sourceValue": "64.0"
       },
@@ -1279,7 +1279,7 @@
         "sourceValue": "170.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 68,
         "sourceValue": "68.0"
       },
@@ -1303,7 +1303,7 @@
         "sourceValue": "150.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 61,
         "sourceValue": "61.0"
       },
@@ -1327,7 +1327,7 @@
         "sourceValue": "143.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 84,
         "sourceValue": "84.0"
       },
@@ -1351,7 +1351,7 @@
         "sourceValue": "145.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 74,
         "sourceValue": "74.0"
       },
@@ -1375,7 +1375,7 @@
         "sourceValue": "153.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 75,
         "sourceValue": "75.0"
       },
@@ -1399,7 +1399,7 @@
         "sourceValue": "137.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 88,
         "sourceValue": "88.0"
       },
@@ -1423,7 +1423,7 @@
         "sourceValue": "149.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 86,
         "sourceValue": "86.0"
       },
@@ -1447,7 +1447,7 @@
         "sourceValue": "161.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 60,
         "sourceValue": "60.0"
       },
@@ -1471,7 +1471,7 @@
         "sourceValue": "146.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 85,
         "sourceValue": "85.0"
       },
@@ -1495,7 +1495,7 @@
         "sourceValue": "141.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 85,
         "sourceValue": "85.0"
       },
@@ -1519,7 +1519,7 @@
         "sourceValue": "153.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 83,
         "sourceValue": "83.0"
       },
@@ -1543,7 +1543,7 @@
         "sourceValue": "149.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 69,
         "sourceValue": "69.0"
       },
@@ -1567,7 +1567,7 @@
         "sourceValue": "155.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 77,
         "sourceValue": "77.0"
       },
@@ -1591,7 +1591,7 @@
         "sourceValue": "144.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 84,
         "sourceValue": "84.0"
       },
@@ -1615,7 +1615,7 @@
         "sourceValue": "143.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 89,
         "sourceValue": "89.0"
       },
@@ -1639,7 +1639,7 @@
         "sourceValue": "138.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 71,
         "sourceValue": "71.0"
       },
@@ -1663,7 +1663,7 @@
         "sourceValue": "138.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 80,
         "sourceValue": "80.0"
       },
@@ -1687,7 +1687,7 @@
         "sourceValue": "95.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 102,
         "sourceValue": "102.0"
       },
@@ -1711,7 +1711,7 @@
         "sourceValue": "79.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 117,
         "sourceValue": "117.0"
       },
@@ -1735,7 +1735,7 @@
         "sourceValue": "105.0"
       },
       {
-        "partyId": "federalisti-unit",
+        "partyId": "federal-unit",
         "seats": 108,
         "sourceValue": "108.0"
       },
@@ -1759,7 +1759,7 @@
         "sourceValue": "161.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "federal-unit",
         "seats": 139,
         "sourceValue": "139.0"
       }
@@ -1778,7 +1778,7 @@
         "sourceValue": "165.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 135,
         "sourceValue": "135.0"
       }
@@ -1797,7 +1797,7 @@
         "sourceValue": "162.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 138,
         "sourceValue": "138.0"
       }
@@ -1816,7 +1816,7 @@
         "sourceValue": "156.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 144,
         "sourceValue": "144.0"
       }
@@ -1835,7 +1835,7 @@
         "sourceValue": "157.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 143,
         "sourceValue": "143.0"
       }
@@ -1854,7 +1854,7 @@
         "sourceValue": "152.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 148,
         "sourceValue": "148.0"
       }
@@ -1873,7 +1873,7 @@
         "sourceValue": "133.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 167,
         "sourceValue": "167.0"
       }
@@ -1892,7 +1892,7 @@
         "sourceValue": "114.0"
       },
       {
-        "partyId": "p-federalista",
+        "partyId": "p-federalista-c",
         "seats": 186,
         "sourceValue": "186.0"
       }
@@ -1904,194 +1904,476 @@
   {
     "number": 76,
     "day": 7050,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "partito-sviluppo",
+        "seats": 146,
+        "sourceValue": "146.0"
+      },
+      {
+        "partyId": "p-federalista-c",
+        "seats": 154,
+        "sourceValue": "154.0"
+      }
+    ],
+    "governmentSeats": 154.0,
     "notes": [],
     "endDay": 7100
   },
   {
     "number": 77,
     "day": 7100,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "partito-sviluppo",
+        "seats": 151,
+        "sourceValue": "151.0"
+      },
+      {
+        "partyId": "p-federalista-c",
+        "seats": 149,
+        "sourceValue": "149.0"
+      }
+    ],
+    "governmentSeats": 151.0,
     "notes": [],
     "endDay": 7150
   },
   {
     "number": 78,
     "day": 7150,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "partito-sviluppo",
+        "seats": 153,
+        "sourceValue": "153.0"
+      },
+      {
+        "partyId": "p-federalista-c",
+        "seats": 147,
+        "sourceValue": "147.0"
+      }
+    ],
+    "governmentSeats": 153.0,
     "notes": [],
     "endDay": 7200
   },
   {
     "number": 79,
     "day": 7200,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "partito-sviluppo",
+        "seats": 159,
+        "sourceValue": "159.0"
+      },
+      {
+        "partyId": "p-federalista-c",
+        "seats": 141,
+        "sourceValue": "141.0"
+      }
+    ],
+    "governmentSeats": 159.0,
     "notes": [],
     "endDay": 7250
   },
   {
     "number": 80,
     "day": 7250,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "partito-sviluppo",
+        "seats": 157,
+        "sourceValue": "157.0"
+      },
+      {
+        "partyId": "p-federalista-c",
+        "seats": 143,
+        "sourceValue": "143.0"
+      }
+    ],
+    "governmentSeats": 157.0,
     "notes": [],
     "endDay": 7300
   },
   {
     "number": 81,
     "day": 7300,
-    "results": [],
-    "governmentSeats": null,
-    "notes": [],
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 150,
+        "sourceValue": "150.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 150,
+        "sourceValue": "150.0"
+      }
+    ],
+    "governmentSeats": 300.0,
+    "notes": ["Per stallo elettorale, viene nominato un Governo Programmatico a Maggioranza Variabile, il primo della storia della Democrazia"],
     "endDay": 7350
   },
   {
     "number": 82,
     "day": 7350,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 130,
+        "sourceValue": "130.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 170,
+        "sourceValue": "170.0"
+      }
+    ],
+    "governmentSeats": 170.0,
     "notes": [],
     "endDay": 7400
   },
   {
     "number": 83,
     "day": 7400,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 151,
+        "sourceValue": "151.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 149,
+        "sourceValue": "149.0"
+      }
+    ],
+    "governmentSeats": 151.0,
     "notes": [],
     "endDay": 7450
   },
   {
     "number": 84,
     "day": 7450,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 139,
+        "sourceValue": "139.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 161,
+        "sourceValue": "161.0"
+      }
+    ],
+    "governmentSeats": 161.0,
     "notes": [],
     "endDay": 7500
   },
   {
     "number": 85,
     "day": 7500,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 141,
+        "sourceValue": "141.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 159,
+        "sourceValue": "159.0"
+      }
+    ],
+    "governmentSeats": 159.0,
     "notes": [],
     "endDay": 7550
   },
   {
     "number": 86,
     "day": 7550,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 135,
+        "sourceValue": "135.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 165,
+        "sourceValue": "165.0"
+      }
+    ],
+    "governmentSeats": 165.0,
     "notes": [],
     "endDay": 7600
   },
   {
     "number": 87,
     "day": 7600,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 168,
+        "sourceValue": "168.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 132,
+        "sourceValue": "132.0"
+      }
+    ],
+    "governmentSeats": 168.0,
     "notes": [],
     "endDay": 7650
   },
   {
     "number": 88,
     "day": 7650,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 152,
+        "sourceValue": "152.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 148,
+        "sourceValue": "148.0"
+      }
+    ],
+    "governmentSeats": 148.0,
     "notes": [],
     "endDay": 7700
   },
   {
     "number": 89,
     "day": 7700,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 147,
+        "sourceValue": "147.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 153,
+        "sourceValue": "153.0"
+      }
+    ],
+    "governmentSeats": 153.0,
     "notes": [],
     "endDay": 7750
   },
   {
     "number": 90,
     "day": 7750,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 132,
+        "sourceValue": "132.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 168,
+        "sourceValue": "168.0"
+      }
+    ],
+    "governmentSeats": 168.0,
     "notes": [],
     "endDay": 7800
   },
   {
     "number": 91,
     "day": 7800,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 143,
+        "sourceValue": "143.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 157,
+        "sourceValue": "157.0"
+      }
+    ],
+    "governmentSeats": 157.0,
     "notes": [],
     "endDay": 7850
-
   },
   {
     "number": 92,
     "day": 7850,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 156,
+        "sourceValue": "156.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 144,
+        "sourceValue": "144.0"
+      }
+    ],
+    "governmentSeats": 156.0,
     "notes": [],
     "endDay": 7900
   },
   {
     "number": 93,
     "day": 7900,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 160,
+        "sourceValue": "160.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 140,
+        "sourceValue": "140.0"
+      }
+    ],
+    "governmentSeats": 160.0,
     "notes": [],
     "endDay": 7950
   },
   {
     "number": 94,
     "day": 7950,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 162,
+        "sourceValue": "162.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 138,
+        "sourceValue": "138.0"
+      }
+    ],
+    "governmentSeats": 162.0,
     "notes": [],
     "endDay": 8000
   },
   {
     "number": 95,
     "day": 8000,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 158,
+        "sourceValue": "158.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 142,
+        "sourceValue": "142.0"
+      }
+    ],
+    "governmentSeats": 158.0,
     "notes": [],
     "endDay": 8050
   },
   {
     "number": 96,
     "day": 8050,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 151,
+        "sourceValue": "151.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 149,
+        "sourceValue": "149.0"
+      }
+    ],
+    "governmentSeats": 151.0,
     "notes": [],
     "endDay": 8100
   },
   {
     "number": 97,
     "day": 8100,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 140,
+        "sourceValue": "140.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 160,
+        "sourceValue": "160.0"
+      }
+    ],
+    "governmentSeats": 160.0,
     "notes": [],
     "endDay": 8150
   },
   {
     "number": 98,
     "day": 8150,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 167,
+        "sourceValue": "167.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 133,
+        "sourceValue": "133.0"
+      }
+    ],
+    "governmentSeats": 167.0,
     "notes": [],
     "endDay": 8200
   },
   {
     "number": 99,
     "day": 8200,
-    "results": [],
-    "governmentSeats": null,
+    "results": [
+      {
+        "partyId": "p-sviluppo-r",
+        "seats": 140,
+        "sourceValue": "140.0"
+      },
+      {
+        "partyId": "p-federalista-r",
+        "seats": 160,
+        "sourceValue": "160.0"
+      }
+    ],
+    "governmentSeats": 160.0,
     "notes": [],
     "endDay": 8250
+  },
+  {
+    "number": 100,
+    "day": 8250,
+    "results": [
+      {
+        "partyId": "partito-sviluppo",
+        "seats": 114,
+        "sourceValue": "114.0"
+      },
+      {
+        "partyId": "p-federalista",
+        "seats": 186,
+        "sourceValue": "186.0"
+      }
+    ],
+    "governmentSeats": null,
+    "notes": [],
+    "endDay": 8300
   }
 ]
