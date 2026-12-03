@@ -1227,3 +1227,59 @@ dialog::backdrop {
     .royal-profile-layout { grid-template-columns: 1fr; gap: 20px; }
     .royal-portrait { grid-row: 1; width: min(100%, 260px); }
 }
+
+/* v0.4.12 — Stadio archive and curated legal collection */
+.sport-shell { margin: 0 auto; padding: 32px clamp(18px,4vw,56px) 0; }
+.sport-masthead { display:flex; align-items:center; gap:clamp(20px,4vw,46px); padding:26px 0 32px; border-bottom:1px solid var(--line,#d9d3c8); }
+.sport-masthead h1 { margin: .18em 0; font-size:clamp(2rem,5vw,4rem); line-height:1.05; }
+.sport-masthead p { margin:0 0 8px; }
+.league-logo { width:clamp(86px,15vw,150px); min-width:86px; aspect-ratio:1; display:grid; place-items:center; border:1px solid #d6d0c4; background:#eeeae1; color:#6c6353; text-align:center; }
+.league-logo img,.club-crest img { width:100%; height:100%; object-fit:contain; }
+.league-logo>span { font-size:2.8rem; line-height:1; padding:10px; }
+.league-logo small { display:block; font-size:.68rem; line-height:1.3; margin-top:10px; }
+.sport-tabs { display:flex; flex-wrap:wrap; gap:8px 25px; border-bottom:1px solid #d6d0c4; }
+.sport-tabs a { padding:14px 0; text-decoration:none; border-bottom:3px solid transparent; }
+.sport-tabs a.selected { border-color:var(--sport-accent); font-weight:700; }
+.sport-content h2 { margin-top:34px; margin-bottom:16px; }
+.sport-content .stats { margin-bottom:24px; }
+.sport-champion { border:1px solid #d6d0c4; border-left:5px solid var(--sport-accent); padding:26px; margin:24px 0 36px; background:#f6f3ec; }
+.sport-champion h2 { margin:12px 0; }
+.sport-champion .eyebrow { margin-bottom:12px; }
+.club-crest { display:inline-grid; place-items:center; flex:0 0 auto; width:34px; height:40px; color:#645d51; background:#eeeae1; border:1px solid #d6d0c4; font-size:.65rem; font-weight:700; overflow:hidden; }
+.club-crest.large { width:80px; height:92px; font-size:1.2rem; }
+.club-link { display:inline-flex; align-items:center; gap:10px; text-decoration:none; }
+.club-link:hover span:last-child { text-decoration:underline; }
+.sport-hall { max-width:860px; }
+.sport-hall-row { display:grid; grid-template-columns:minmax(135px,1.4fr) minmax(60px,1fr) 30px; align-items:center; gap:16px; border-bottom:1px solid #d6d0c4; padding:10px 0; }
+.sport-hall-row>strong { text-align:right; font-size:1.3rem; }
+.sport-bar { height:8px; background:#e3ded4; }
+.sport-bar span { display:block; height:100%; background:var(--sport-accent); }
+.sport-card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:14px; margin:20px 0; }
+.sport-card { display:flex; flex-direction:column; gap:9px; padding:20px; background:#faf8f3; border:1px solid #d6d0c4; text-decoration:none; }
+.sport-card:hover { border-color:var(--sport-accent); }
+.sport-card h3 { margin:0; }
+.sport-winner,.club-profile-head { display:flex; align-items:center; gap:12px; }
+.sport-winner { padding:12px 0; border-top:1px solid #e3ded4; }
+.club-profile-head { margin-bottom:20px; }
+.club-profile-head h2 { margin:0; }
+.archive-table-wrap { overflow-x:auto; margin:18px 0; }
+.archive-table { width:100%; border-collapse:collapse; text-align:left; font-variant-numeric:tabular-nums; }
+.archive-table td,.archive-table th { padding:10px 12px; border-bottom:1px solid #d6d0c4; vertical-align:middle; }
+.archive-table th { background:#eeeae1; font-size:.83rem; }
+.champion-row { font-weight:700; background:#f4efdf; }
+.sport-chart { display:block; width:100%; max-width:900px; height:auto; margin:20px 0; }
+.detail-league-logo { float:right; max-width:80px; max-height:90px; object-fit:contain; }
+.archive-actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:18px 0; }
+.rules-block { max-width:780px; border-bottom:1px solid #d6d0c4; padding:12px 0; }
+.rules-block p { white-space:pre-wrap; }
+.legal-group { border:1px solid #d6d0c4; padding:14px 18px; margin:14px 0; }
+.legal-group summary { cursor:pointer; }
+.legal-group summary h2 { display:inline; font-size:1.25rem; }
+.legal-group summary small { font-size:.75rem; font-weight:400; margin-left:10px; }
+.legal-item { text-decoration:none; gap:18px; }
+.legal-item>span { white-space:nowrap; font-size:.84rem; }
+.legal-pdf { display:block; width:100%; height:min(75vh,900px); border:1px solid #d6d0c4; margin:14px 0; }
+.legal-scan { display:block; max-width:100%; height:auto; margin:14px auto; }
+.legal-reading { max-width:780px; margin:30px auto; font-size:1.02rem; line-height:1.75; }
+.legal-reading p { white-space:pre-wrap; }
+@media(max-width:620px) { .sport-masthead { align-items:flex-start; } .sport-tabs { gap:0 16px; } .sport-hall-row { gap:8px; grid-template-columns:minmax(135px,1.6fr) minmax(45px,1fr) 24px; } .legal-item { display:flex; justify-content:space-between; align-items:center; } .archive-table td,.archive-table th { padding:8px; } }

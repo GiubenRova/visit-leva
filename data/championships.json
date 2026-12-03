@@ -2,8 +2,1387 @@
   {
     "id": "championship-1",
     "edition": 1,
-    "day": null,
-    "winner": "",
-    "notes": ""
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Nord Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "nord-cismarina",
+        "points": 28
+      },
+      {
+        "position": 2,
+        "clubId": "a-c-villa",
+        "points": 22
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-ademia",
+        "points": 21
+      },
+      {
+        "position": 4,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 21
+      },
+      {
+        "position": 5,
+        "clubId": "popolare-del-deserto",
+        "points": 19
+      },
+      {
+        "position": 6,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 18
+      },
+      {
+        "position": 7,
+        "clubId": "atletico-q70",
+        "points": 17
+      },
+      {
+        "position": 8,
+        "clubId": "ex-reale-cismarina",
+        "points": 14
+      },
+      {
+        "position": 9,
+        "clubId": "a-s-grontolom",
+        "points": 12
+      },
+      {
+        "position": 10,
+        "clubId": "club-giungla-sud",
+        "points": 8
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-2",
+    "edition": 2,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "A.S. Ademia",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-ademia",
+        "points": 28
+      },
+      {
+        "position": 2,
+        "clubId": "nord-cismarina",
+        "points": 22
+      },
+      {
+        "position": 3,
+        "clubId": "ex-reale-cismarina",
+        "points": 21
+      },
+      {
+        "position": 4,
+        "clubId": "popolare-del-deserto",
+        "points": 21
+      },
+      {
+        "position": 5,
+        "clubId": "a-c-villa",
+        "points": 19
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-grontolom",
+        "points": 18
+      },
+      {
+        "position": 7,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 17
+      },
+      {
+        "position": 8,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 14
+      },
+      {
+        "position": 9,
+        "clubId": "atletico-q70",
+        "points": 12
+      },
+      {
+        "position": 10,
+        "clubId": "club-giungla-sud",
+        "points": 8
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "Nota: primo Campionato con vittorie da 3 punti.",
+    "notesEn": "First championship with three points awarded for a win."
+  },
+  {
+    "id": "championship-3",
+    "edition": 3,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Atletico Q70",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "atletico-q70",
+        "points": 33
+      },
+      {
+        "position": 2,
+        "clubId": "a-s-grontolom",
+        "points": 32
+      },
+      {
+        "position": 3,
+        "clubId": "popolare-del-deserto",
+        "points": 31
+      },
+      {
+        "position": 4,
+        "clubId": "a-c-villa",
+        "points": 28
+      },
+      {
+        "position": 5,
+        "clubId": "a-s-ademia",
+        "points": 28
+      },
+      {
+        "position": 6,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 27
+      },
+      {
+        "position": 7,
+        "clubId": "ex-reale-cismarina",
+        "points": 26
+      },
+      {
+        "position": 8,
+        "clubId": "nord-cismarina",
+        "points": 16
+      },
+      {
+        "position": 9,
+        "clubId": "club-giungla-sud",
+        "points": 15
+      },
+      {
+        "position": 10,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 14
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-4",
+    "edition": 4,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Nord Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "nord-cismarina",
+        "points": 38
+      },
+      {
+        "position": 2,
+        "clubId": "a-s-ademia",
+        "points": 33
+      },
+      {
+        "position": 3,
+        "clubId": "a-c-villa",
+        "points": 31
+      },
+      {
+        "position": 4,
+        "clubId": "a-s-grontolom",
+        "points": 29
+      },
+      {
+        "position": 5,
+        "clubId": "atletico-q70",
+        "points": 26
+      },
+      {
+        "position": 6,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 22
+      },
+      {
+        "position": 7,
+        "clubId": "popolare-del-deserto",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "ex-reale-cismarina",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 19
+      },
+      {
+        "position": 10,
+        "clubId": "club-giungla-sud",
+        "points": 10
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-5",
+    "edition": 5,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Canottieri Villaggio del Sole",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 38
+      },
+      {
+        "position": 2,
+        "clubId": "a-c-villa",
+        "points": 33
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-grontolom",
+        "points": 31
+      },
+      {
+        "position": 4,
+        "clubId": "popolare-del-deserto",
+        "points": 29
+      },
+      {
+        "position": 5,
+        "clubId": "nord-cismarina",
+        "points": 26
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-ademia",
+        "points": 22
+      },
+      {
+        "position": 7,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "club-giungla-sud",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "ex-reale-cismarina",
+        "points": 19
+      },
+      {
+        "position": 10,
+        "clubId": "atletico-q70",
+        "points": 10
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-6",
+    "edition": 6,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "A.S. Ademia",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-ademia",
+        "points": 36
+      },
+      {
+        "position": 2,
+        "clubId": "atletico-q70",
+        "points": 30
+      },
+      {
+        "position": 3,
+        "clubId": "a-c-villa",
+        "points": 30
+      },
+      {
+        "position": 4,
+        "clubId": "popolare-del-deserto",
+        "points": 29
+      },
+      {
+        "position": 5,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 26
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-grontolom",
+        "points": 26
+      },
+      {
+        "position": 7,
+        "clubId": "nord-cismarina",
+        "points": 20
+      },
+      {
+        "position": 8,
+        "clubId": "ex-reale-cismarina",
+        "points": 19
+      },
+      {
+        "position": 9,
+        "clubId": "club-giungla-sud",
+        "points": 19
+      },
+      {
+        "position": 10,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 10
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-7",
+    "edition": 7,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Nord Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "nord-cismarina",
+        "points": 32
+      },
+      {
+        "position": 2,
+        "clubId": "a-c-villa",
+        "points": 31
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-grontolom",
+        "points": 29
+      },
+      {
+        "position": 4,
+        "clubId": "a-s-ademia",
+        "points": 27
+      },
+      {
+        "position": 5,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 24
+      },
+      {
+        "position": 6,
+        "clubId": "popolare-del-deserto",
+        "points": 23
+      },
+      {
+        "position": 7,
+        "clubId": "atletico-q70",
+        "points": 23
+      },
+      {
+        "position": 8,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "ex-reale-cismarina",
+        "points": 19
+      },
+      {
+        "position": 10,
+        "clubId": "club-giungla-sud",
+        "points": 15
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "Nota: Grontolom perde il secondo campionato di fila all'ultima giornata",
+    "notesEn": "Grontolom loses a second consecutive championship on the final matchday."
+  },
+  {
+    "id": "championship-8",
+    "edition": 8,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Nord Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "nord-cismarina",
+        "points": 36
+      },
+      {
+        "position": 2,
+        "clubId": "a-c-villa",
+        "points": 34
+      },
+      {
+        "position": 3,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 27
+      },
+      {
+        "position": 4,
+        "clubId": "atletico-q70",
+        "points": 25
+      },
+      {
+        "position": 5,
+        "clubId": "a-s-grontolom",
+        "points": 24
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-ademia",
+        "points": 24
+      },
+      {
+        "position": 7,
+        "clubId": "club-giungla-sud",
+        "points": 20
+      },
+      {
+        "position": 8,
+        "clubId": "ex-reale-cismarina",
+        "points": 19
+      },
+      {
+        "position": 9,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 18
+      },
+      {
+        "position": 10,
+        "clubId": "popolare-del-deserto",
+        "points": 15
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "Nota: deciso all'ultimo tra le prime due, ma Nord sempre prima",
+    "notesEn": "Decided at the end between the top two teams, though Nord remained first throughout."
+  },
+  {
+    "id": "championship-9",
+    "edition": 9,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Atletico Q70",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "atletico-q70",
+        "points": 34
+      },
+      {
+        "position": 2,
+        "clubId": "popolare-del-deserto",
+        "points": 32
+      },
+      {
+        "position": 3,
+        "clubId": "ex-reale-cismarina",
+        "points": 30
+      },
+      {
+        "position": 4,
+        "clubId": "a-s-ademia",
+        "points": 24
+      },
+      {
+        "position": 5,
+        "clubId": "a-s-grontolom",
+        "points": 24
+      },
+      {
+        "position": 6,
+        "clubId": "nord-cismarina",
+        "points": 23
+      },
+      {
+        "position": 7,
+        "clubId": "a-c-villa",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "club-giungla-sud",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 19
+      },
+      {
+        "position": 10,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 14
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-10",
+    "edition": 10,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Atletico Q70",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "atletico-q70",
+        "points": 32
+      },
+      {
+        "position": 2,
+        "clubId": "a-s-ademia",
+        "points": 30
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-grontolom",
+        "points": 29
+      },
+      {
+        "position": 4,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 26
+      },
+      {
+        "position": 5,
+        "clubId": "club-giungla-sud",
+        "points": 26
+      },
+      {
+        "position": 6,
+        "clubId": "a-c-villa",
+        "points": 25
+      },
+      {
+        "position": 7,
+        "clubId": "popolare-del-deserto",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "nord-cismarina",
+        "points": 21
+      },
+      {
+        "position": 9,
+        "clubId": "ex-reale-cismarina",
+        "points": 20
+      },
+      {
+        "position": 10,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 17
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-11",
+    "edition": 11,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Ex Reale Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "ex-reale-cismarina",
+        "points": 33
+      },
+      {
+        "position": 2,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 30
+      },
+      {
+        "position": 3,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 29
+      },
+      {
+        "position": 4,
+        "clubId": "club-giungla-sud",
+        "points": 28
+      },
+      {
+        "position": 5,
+        "clubId": "nord-cismarina",
+        "points": 25
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-grontolom",
+        "points": 25
+      },
+      {
+        "position": 7,
+        "clubId": "a-c-villa",
+        "points": 23
+      },
+      {
+        "position": 8,
+        "clubId": "atletico-q70",
+        "points": 23
+      },
+      {
+        "position": 9,
+        "clubId": "popolare-del-deserto",
+        "points": 21
+      },
+      {
+        "position": 10,
+        "clubId": "a-s-ademia",
+        "points": 17
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-12",
+    "edition": 12,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "A.S. Ademia",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-ademia",
+        "points": 31
+      },
+      {
+        "position": 2,
+        "clubId": "nord-cismarina",
+        "points": 30
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-grontolom",
+        "points": 27
+      },
+      {
+        "position": 4,
+        "clubId": "popolare-del-deserto",
+        "points": 26
+      },
+      {
+        "position": 5,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 25
+      },
+      {
+        "position": 6,
+        "clubId": "atletico-q70",
+        "points": 24
+      },
+      {
+        "position": 7,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 24
+      },
+      {
+        "position": 8,
+        "clubId": "ex-reale-cismarina",
+        "points": 23
+      },
+      {
+        "position": 9,
+        "clubId": "a-c-villa",
+        "points": 20
+      },
+      {
+        "position": 10,
+        "clubId": "club-giungla-sud",
+        "points": 18
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-13",
+    "edition": 13,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Atletico Q70",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "atletico-q70",
+        "points": 36
+      },
+      {
+        "position": 2,
+        "clubId": "a-s-ademia",
+        "points": 31
+      },
+      {
+        "position": 3,
+        "clubId": "nord-cismarina",
+        "points": 30
+      },
+      {
+        "position": 4,
+        "clubId": "a-c-villa",
+        "points": 29
+      },
+      {
+        "position": 5,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 26
+      },
+      {
+        "position": 6,
+        "clubId": "club-giungla-sud",
+        "points": 25
+      },
+      {
+        "position": 7,
+        "clubId": "a-s-grontolom",
+        "points": 25
+      },
+      {
+        "position": 8,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 24
+      },
+      {
+        "position": 9,
+        "clubId": "popolare-del-deserto",
+        "points": 15
+      },
+      {
+        "position": 10,
+        "clubId": "ex-reale-cismarina",
+        "points": 13
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-14",
+    "edition": 14,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Nord Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "nord-cismarina",
+        "points": 38
+      },
+      {
+        "position": 2,
+        "clubId": "atletico-q70",
+        "points": 36
+      },
+      {
+        "position": 3,
+        "clubId": "ex-reale-cismarina",
+        "points": 27
+      },
+      {
+        "position": 4,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 24
+      },
+      {
+        "position": 5,
+        "clubId": "a-s-ademia",
+        "points": 22
+      },
+      {
+        "position": 6,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 22
+      },
+      {
+        "position": 7,
+        "clubId": "club-giungla-sud",
+        "points": 22
+      },
+      {
+        "position": 8,
+        "clubId": "a-c-villa",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "a-s-grontolom",
+        "points": 19
+      },
+      {
+        "position": 10,
+        "clubId": "popolare-del-deserto",
+        "points": 19
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-15",
+    "edition": 15,
+    "day": 5842,
+    "competition": "cismarina",
+    "winner": "Nord Cismarina",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "nord-cismarina",
+        "points": 38
+      },
+      {
+        "position": 2,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 34
+      },
+      {
+        "position": 3,
+        "clubId": "popolare-del-deserto",
+        "points": 28
+      },
+      {
+        "position": 4,
+        "clubId": "a-c-villa",
+        "points": 27
+      },
+      {
+        "position": 5,
+        "clubId": "a-s-grontolom",
+        "points": 25
+      },
+      {
+        "position": 6,
+        "clubId": "club-giungla-sud",
+        "points": 21
+      },
+      {
+        "position": 7,
+        "clubId": "atletico-q70",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 18
+      },
+      {
+        "position": 9,
+        "clubId": "ex-reale-cismarina",
+        "points": 18
+      },
+      {
+        "position": 10,
+        "clubId": "a-s-ademia",
+        "points": 15
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-16",
+    "edition": 16,
+    "day": 5849,
+    "competition": "cismarina",
+    "winner": "A.S. Grontolom",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-grontolom",
+        "points": 33
+      },
+      {
+        "position": 2,
+        "clubId": "atletico-q70",
+        "points": 33
+      },
+      {
+        "position": 3,
+        "clubId": "a-c-villa",
+        "points": 32
+      },
+      {
+        "position": 4,
+        "clubId": "popolare-del-deserto",
+        "points": 31
+      },
+      {
+        "position": 5,
+        "clubId": "nord-cismarina",
+        "points": 27
+      },
+      {
+        "position": 6,
+        "clubId": "club-giungla-sud",
+        "points": 27
+      },
+      {
+        "position": 7,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 26
+      },
+      {
+        "position": 8,
+        "clubId": "a-s-ademia",
+        "points": 19
+      },
+      {
+        "position": 9,
+        "clubId": "ex-reale-cismarina",
+        "points": 11
+      },
+      {
+        "position": 10,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 10
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "Nota: Grontolom vince per differenza reti dopo la costruzione dello Stadio",
+    "notesEn": "Grontolom wins on goal difference following the construction of the stadium."
+  },
+  {
+    "id": "championship-17",
+    "edition": 17,
+    "day": 5860,
+    "competition": "cismarina",
+    "winner": "A.S. Ademia",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-ademia",
+        "points": 42
+      },
+      {
+        "position": 2,
+        "clubId": "nord-cismarina",
+        "points": 37
+      },
+      {
+        "position": 3,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 28
+      },
+      {
+        "position": 4,
+        "clubId": "atletico-q70",
+        "points": 27
+      },
+      {
+        "position": 5,
+        "clubId": "a-s-grontolom",
+        "points": 27
+      },
+      {
+        "position": 6,
+        "clubId": "popolare-del-deserto",
+        "points": 25
+      },
+      {
+        "position": 7,
+        "clubId": "ex-reale-cismarina",
+        "points": 23
+      },
+      {
+        "position": 8,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 18
+      },
+      {
+        "position": 9,
+        "clubId": "a-c-villa",
+        "points": 14
+      },
+      {
+        "position": 10,
+        "clubId": "club-giungla-sud",
+        "points": 13
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-18",
+    "edition": 18,
+    "day": 5883,
+    "competition": "cismarina",
+    "winner": "Atletico Q70",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "atletico-q70",
+        "points": 34
+      },
+      {
+        "position": 2,
+        "clubId": "nord-cismarina",
+        "points": 31
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-ademia",
+        "points": 31
+      },
+      {
+        "position": 4,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 28
+      },
+      {
+        "position": 5,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 28
+      },
+      {
+        "position": 6,
+        "clubId": "a-c-villa",
+        "points": 21
+      },
+      {
+        "position": 7,
+        "clubId": "a-s-grontolom",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "ex-reale-cismarina",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "club-giungla-sud",
+        "points": 17
+      },
+      {
+        "position": 10,
+        "clubId": "popolare-del-deserto",
+        "points": 16
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-19",
+    "edition": 19,
+    "day": 5883,
+    "competition": "cismarina",
+    "winner": "Atletico Q70",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "atletico-q70",
+        "points": 34
+      },
+      {
+        "position": 2,
+        "clubId": "nord-cismarina",
+        "points": 29
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-ademia",
+        "points": 28
+      },
+      {
+        "position": 4,
+        "clubId": "popolare-del-deserto",
+        "points": 26
+      },
+      {
+        "position": 5,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 25
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-grontolom",
+        "points": 24
+      },
+      {
+        "position": 7,
+        "clubId": "club-giungla-sud",
+        "points": 21
+      },
+      {
+        "position": 8,
+        "clubId": "a-c-villa",
+        "points": 20
+      },
+      {
+        "position": 9,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 20
+      },
+      {
+        "position": 10,
+        "clubId": "ex-reale-cismarina",
+        "points": 16
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-20",
+    "edition": 20,
+    "day": 7850,
+    "competition": "federal-superior",
+    "winner": "Memorial Frank X Aggiunta",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 38
+      },
+      {
+        "position": 2,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 36
+      },
+      {
+        "position": 3,
+        "clubId": "a-s-grontolom",
+        "points": 34
+      },
+      {
+        "position": 4,
+        "clubId": "a-c-villa",
+        "points": 33
+      },
+      {
+        "position": 5,
+        "clubId": "atletico-q70",
+        "points": 23
+      },
+      {
+        "position": 6,
+        "clubId": "ex-reale-cismarina",
+        "points": 19
+      },
+      {
+        "position": 7,
+        "clubId": "nord-cismarina",
+        "points": 17
+      },
+      {
+        "position": 8,
+        "clubId": "a-s-ademia",
+        "points": 16
+      },
+      {
+        "position": 9,
+        "clubId": "club-giungla-sud",
+        "points": 15
+      },
+      {
+        "position": 10,
+        "clubId": "popolare-del-deserto",
+        "points": 14
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-21",
+    "edition": 21,
+    "day": 7900,
+    "competition": "federal-superior",
+    "winner": "A.S. Grontolom",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-grontolom",
+        "points": 36
+      },
+      {
+        "position": 2,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 34
+      },
+      {
+        "position": 3,
+        "clubId": "atletico-q70",
+        "points": 32
+      },
+      {
+        "position": 4,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 31
+      },
+      {
+        "position": 5,
+        "clubId": "ex-reale-cismarina",
+        "points": 26
+      },
+      {
+        "position": 6,
+        "clubId": "a-s-ademia",
+        "points": 22
+      },
+      {
+        "position": 7,
+        "clubId": "a-c-villa",
+        "points": 20
+      },
+      {
+        "position": 8,
+        "clubId": "nord-cismarina",
+        "points": 19
+      },
+      {
+        "position": 9,
+        "clubId": "club-giungla-sud",
+        "points": 18
+      },
+      {
+        "position": 10,
+        "clubId": "popolare-del-deserto",
+        "points": 15
+      }
+    ],
+    "titleIt": "",
+    "titleEn": "",
+    "notesIt": "",
+    "notesEn": ""
+  },
+  {
+    "id": "championship-22",
+    "edition": 22,
+    "day": 8000,
+    "competition": "federal-superior",
+    "winner": "A.S. Grontolom",
+    "standings": [
+      {
+        "position": 1,
+        "clubId": "a-s-grontolom",
+        "points": 38
+      },
+      {
+        "position": 2,
+        "clubId": "memorial-frank-x-aggiunta",
+        "points": 37
+      },
+      {
+        "position": 3,
+        "clubId": "canottieri-villaggio-del-sole",
+        "points": 33
+      },
+      {
+        "position": 4,
+        "clubId": "ex-reale-cismarina",
+        "points": 33
+      },
+      {
+        "position": 5,
+        "clubId": "atletico-q70",
+        "points": 28
+      },
+      {
+        "position": 6,
+        "clubId": "nord-cismarina",
+        "points": 20
+      },
+      {
+        "position": 7,
+        "clubId": "club-giungla-sud",
+        "points": 16
+      },
+      {
+        "position": 8,
+        "clubId": "a-s-ademia",
+        "points": 15
+      },
+      {
+        "position": 9,
+        "clubId": "a-c-villa",
+        "points": 14
+      },
+      {
+        "position": 10,
+        "clubId": "popolare-del-deserto",
+        "points": 12
+      }
+    ],
+    "titleIt": "Campionato Federale Superiore Celebrativo degli 8000 Giorni",
+    "titleEn": "Federal Superior Championship commemorating 8,000 days",
+    "notesIt": "",
+    "notesEn": ""
   }
 ]

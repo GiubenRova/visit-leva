@@ -1,0 +1,24 @@
+{
+  "logo": "",
+  "accent": "#847348",
+  "rulesIt": [
+    {
+      "title": "Regole del gioco",
+      "text": "[Inserire qui il regolamento ufficiale del Gioco dello Stadio.]"
+    },
+    {
+      "title": "Formato e punteggio",
+      "text": "[Descrivere il formato del campionato, il punteggio e i criteri di spareggio.]"
+    }
+  ],
+  "rulesEn": [
+    {
+      "title": "Rules of the game",
+      "text": "[Insert the official Stadio Game rules here.]"
+    },
+    {
+      "title": "Format and scoring",
+      "text": "[Describe the championship format, scoring and tie-break criteria here.]"
+    }
+  ]
+}

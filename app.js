@@ -1,5 +1,9 @@
 const names = ['site', 'calendar', 'eras', 'governors', 'mandates', 'elections', 'parties', 'history', 'neighborhoods', 'documents', 'culture', 'organisations', 'sports', 'sport-events', 'honours', 'symbols', 'referendums', 'governments', 'party-relationships', 'championships'];
 const D = Object.fromEntries(await Promise.all(names.map(async (n) => [n, await (await fetch(`data/${n}.json`)).json()])));
+// New archives are optional on older deployments.
+for (const [key, file, fallback] of [['clubs','clubs',[]],['stadio','stadio',{}],['legalCollection','legal-collection',[]]]) {
+    D[key] = await fetch(`data/${file}.json`).then(r => r.ok ? r.json() : fallback).catch(() => fallback);
+}
 // The royal archive is optional on older deployments.
 D.monarchs = await fetch('data/monarchs.json').then(response => response.ok ? response.json() : []).catch(() => []);
 if (!Array.isArray(D.monarchs)) D.monarchs = [];
@@ -57,7 +61,7 @@ function parentRoute() {
         monarchs: 'republic', monarch: 'monarchs',
         legal: 'republic', eras: 'republic', symbols: 'republic',
         referendums: 'elections', organisations: 'republic',
-        sports: 'culture', honours: 'culture', calendar: 'culture'
+        sports: 'culture', championship: 'sports/championships', club: 'sports/clubs', law: 'legal', honours: 'culture', calendar: 'culture'
     };
     return parents[route] || 'home';
 }
@@ -94,8 +98,9 @@ function openDetail(html) {
 ;
 $('.close').onclick = () => $('#dialog').close();
 $('#dialog').addEventListener('close', () => {
-    if (location.hash.startsWith('#election/'))
-        location.replace('#elections');
+    if (location.hash.startsWith('#election/')) location.replace('#elections');
+    if (location.hash.startsWith('#championship/')) location.replace('#sports/championships');
+    if (location.hash.startsWith('#law/') && !D.legalCollection.find(d => d.id === location.hash.split('/')[1])?.textIt) location.replace('#legal');
 });
 $('#dialog').addEventListener('click', e => {
     if (e.target === $('#dialog'))
@@ -165,9 +170,18 @@ function governor(id) {
     if (!g)
         return empty();
     let s = governorStats(g);
-    return head(g.name, g.name, s.eras.map(e => esc(it ? e.nameIt || e.name : e.name)).join(' · ')) + section(`<div class="stats">${stat(s.total, t('Days in office', 'Giorni in carica'))}${stat(s.ms.length, t('Mandates', 'Mandati'))}${stat(s.longest, t('Longest recorded mandate', 'Mandato più lungo'))}${stat(s.ls.length, t('Legislatures with dated records', 'Legislature con date'))}</div>${g.bio ? sourceParagraphs([g.bio]) : ''}${D.monarchs.some(k => k.governorId === g.id) ? `<p><a href="#monarch/${D.monarchs.find(k => k.governorId === g.id).id}">${t('Royal archive record', 'Scheda nell’archivio dei sovrani')} →</a></p>` : ''}${s.ms.map(m => `<div class="listrow"><strong>${m.startDay} – ${m.endDay ?? t('Present', 'Presente')}</strong>
+    return head(esc(g.name), esc(g.name), s.eras.map(e => esc(it ? e.nameIt || e.name : e.name)).join(' · ')) + section(`<div class="royal-profile-layout">
+    <div class="royal-profile-copy">
+    <div class="stats">${stat(s.total, t('Days in office', 'Giorni in carica'))}${stat(s.ms.length, t('Mandates', 'Mandati'))}${stat(s.longest, t('Longest recorded mandate', 'Mandato più lungo'))}${stat(s.ls.length, t('Legislatures with dated records', 'Legislature con date'))}</div>${g.bio ? sourceParagraphs([g.bio]) : ''}${D.monarchs.some(k => k.governorId === g.id) ? `<p><a href="#monarch/${D.monarchs.find(k => k.governorId === g.id).id}">${t('Royal archive record', 'Scheda nell’archivio dei sovrani')} →</a></p>` : ''}${s.ms.map(m => `<div class="listrow"><strong>${m.startDay} – ${m.endDay ?? t('Present', 'Presente')}</strong>
     <span>${m.affiliation && m.affiliation !== '-' ? esc(m.affiliation) : ''}${mandateEnding(m) ? `<small class="mandate-ending">${t('End of mandate', 'Fine del mandato')}: ${esc(mandateEnding(m))}</small>` : ''}</span>
-    </div>`).join('')}<h2>${t('Legislatures', 'Legislature')}</h2>
+    </div>`).join('')}
+    </div>
+    <figure class="royal-portrait">
+        ${g.portrait ? `<img src="${esc(g.portrait)}" alt="${esc(t('Portrait of', 'Ritratto di') + ' ' + g.name)}">` : `<div class="royal-portrait-placeholder"><span aria-hidden="true">♙</span><small>${t('Portrait pending', 'Ritratto da inserire')}</small></div>`}
+        <figcaption>${t('Portrait', 'Ritratto')} · ${esc(g.name)}</figcaption>
+    </figure>
+    </div>
+    <h2>${t('Legislatures', 'Legislature')}</h2>
     <div class="tiles">${s.ls.map(e => link('election/' + e.number, String(e.number), String(e.number))).join('')}</div>`);
 }
 // Optional historical reasons: only show a label when a source-backed value is supplied.
@@ -480,13 +494,44 @@ function history() {
 function directory(key, a, b) {
     return head(a, b) + section(D[key].length ? `<div class="grid">${D[key].map(x => card(x.name || x.title, para([x.description || '']), x.image || x.logo || '')).join('')}</div>` : empty());
 }
+const legalCategories = [
+    ['foundations', 'Constitutions, codes & electoral law', 'Costituzioni, codici e legge elettorale'],
+    ['laws', 'Legislation', 'Leggi'],
+    ['process', 'Legislative process', 'Processo legislativo'],
+    ['declarations', 'Official declarations', 'Dichiarazioni ufficiali'],
+    ['historical', 'Historical laws and constitutions', 'Leggi e costituzioni storiche']
+];
+function legalTitle(d) { return translated(d.title); }
 function legal() {
-    return head('Legal archive', 'Archivio legislativo') + section(`<p>${t('Document inventory; legal status and full texts require verification.', 'Inventario dei documenti; stato giuridico e testi da verificare.')}</p>
-    <input id="search" placeholder="Search / Cerca">${D.documents.map(d => `<div class="listrow document filter" data-search="${esc((d.title + ' ' + d.folder + ' ' + translated(d.title) + ' ' + translated(d.folder)).toLowerCase())}">
-    <div><strong>${esc(translated(d.title))}</strong><br>
-    <small>${esc(translated(d.folder))}</small>
-    </div>${d.path ? `<a href="${esc(d.path)}">${t('Open', 'Apri')} ↗</a>` : `<small>${t('Inventory', 'Inventario')}</small>`}</div>`).join('')}`);
+    const records = D.legalCollection;
+    return head('Legal archive', 'Archivio legislativo', t('Selected legislative texts and historical records.', 'Raccolta selezionata di testi legislativi e documenti storici.')) + section(`
+        <div class="stats">${stat(records.length, t('Published documents', 'Documenti pubblicati'))}${stat(records.filter(d => d.category === 'historical').length,t('Historical texts','Testi storici'))}</div>
+        <p class="note">${t('Grouped by subject and source archive; classification does not certify that a text is still in force. Original documents are in Italian unless otherwise indicated.', 'Raggruppati per materia e archivio di provenienza; la classificazione non certifica la vigenza. I documenti originali sono in italiano salvo diversa indicazione.')}</p>
+        <input id="search" placeholder="${t('Search documents','Cerca documenti')}" aria-label="${t('Search documents','Cerca documenti')}">
+        ${legalCategories.map(([key,en,ital]) => {
+            const docs = records.filter(d => d.category === key);
+            return docs.length ? `<details class="legal-group" ${key === 'historical' ? '' : 'open'}><summary><h2>${t(en,ital)} <small>${docs.length}</small></h2></summary>${docs.map(d => `<a class="listrow document filter legal-item" data-search="${esc([d.title,legalTitle(d),d.folder].join(' ').toLowerCase())}" href="#law/${esc(d.id)}"><div><strong>${esc(legalTitle(d))}</strong><br><small>${esc(translated(d.folder.split('/').at(-1)))}</small></div><span>${t('Open','Apri')} ↗</span></a>`).join('')}</details>` : '';
+        }).join('')}`);
 }
+function lawActions(d) {
+    return `<div class="archive-actions"><a class="pill" href="${esc(d.path)}" target="_blank" rel="noopener">${t('Open original','Apri originale')} ↗</a><a class="explore-link" href="${esc(d.path)}" download>${t('Download','Scarica')} ↓</a></div>`;
+}
+function legalViewer(d) {
+    return d.format === 'image' ? `<img class="legal-scan" src="${esc(d.path)}" alt="${esc(legalTitle(d))}">` : `<object class="legal-pdf" data="${esc(d.path)}" type="application/pdf" aria-label="${esc(legalTitle(d))}"><p>${t('PDF preview unavailable on this device. Use Open original above.','Anteprima PDF non disponibile su questo dispositivo. Usa Apri originale.')}</p></object>`;
+}
+function lawPage(d) {
+    if (!d) return head('Document not found','Documento non trovato') + section(empty());
+    const blocks = !it && d.textEn?.length ? d.textEn : d.textIt;
+    return head(esc(legalTitle(d)),esc(legalTitle(d))) + section(`${lawActions(d)}
+        <p class="note">${t('Reading copy extracted from the original; formatting and graphics may differ. Consult the PDF for the original layout.','Testo di lettura estratto dall’originale; impaginazione e grafica possono differire. Consulta il PDF per l’originale.')}</p>
+        ${!it && !d.textEn?.length ? '<p class="note">The following text is in Italian (English translation pending).</p>' : ''}
+        <details class="legal-group"><summary>${t('Original document preview','Anteprima del documento originale')}</summary>${legalViewer(d)}</details>
+        <div class="legal-reading" lang="${!it && d.textEn?.length ? 'en' : 'it'}">${(blocks || []).map(b => b.type === 'table' ? `<div class="archive-table-wrap"><table class="archive-table">${b.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>` : b.heading ? `<h3>${esc(b.text)}</h3>` : `<p>${esc(b.text)}</p>`).join('')}</div>`);
+}
+function lawOverlay(d) {
+    return d ? `<div class="eyebrow">${t('Legal archive','Archivio legislativo')}</div><h2>${esc(legalTitle(d))}</h2>${lawActions(d)}${legalViewer(d)}` : empty();
+}
+
 // Shared expandable archive panels. Titles and descriptions are editable in JSON.
 function archivePanel(title, body, colour = '') {
     const validColour = /^#[0-9a-f]{6}$/i.test(colour) ? colour : '#34365d';
@@ -641,17 +686,64 @@ function politicalEras() {
     }).join(''));
 }
 
-function sports() {
-    const records = D.championships.filter(c => c.winner);
-    const latest = [...records].sort((a, b) => b.edition - a.edition)[0];
-    const counts = new Map();
-    records.forEach(c => counts.set(c.winner, (counts.get(c.winner) || 0) + 1));
-    return directory('sports', 'Stadio Game', 'Stadio Game') + section(`
-        <h2>${t('Hall of Champions — Albo d’Oro', 'Albo d’Oro')}</h2>
-        <div class="stats">${stat(latest?.winner || '—', t('Reigning champion (recorded)', 'Campione in carica (registrato)'))}${stat(records.length, t('Recorded championships', 'Campionati registrati'))}</div>
-        ${D.championships.map(c => `<div class="listrow"><strong>${t('Edition', 'Edizione')} ${esc(c.edition)}</strong><span>${esc(c.day ?? '—')}</span><span>${esc(c.winner || t('Winner pending', 'Vincitore da inserire'))}</span></div>${c.notes ? para([c.notes]) : ''}`).join('')}
-        <h3>${t('Championship titles', 'Titoli vinti')}</h3>
-        ${[...counts].sort((a,b) => b[1] - a[1]).map(([name, count]) => `<p>${esc(name)} · ${count}</p>`).join('') || empty()}`);
+const clubById = Object.fromEntries(D.clubs.map(c => [c.id,c]));
+const championships = D.championships.filter(c => Array.isArray(c.standings) && c.standings.length).sort((a,b) => a.edition-b.edition);
+const sportTabs = [['overview','Overview','Panoramica'],['championships','Championships','Campionati'],['clubs','Clubs','Squadre'],['records','Records','Record'],['rules','Rules of the game','Regole del gioco']];
+const sportAccent = /^#[\da-f]{6}$/i.test(D.stadio.accent || '') ? D.stadio.accent : '#847348';
+function clubName(id) { return clubById[id]?.name || id; }
+function crest(c, large = false) {
+    const image = c?.crest;
+    return `<span class="club-crest ${large ? 'large' : ''}">${image ? `<img src="${esc(image)}" alt="${esc(c.name)}">` : `<span aria-hidden="true">${esc((c?.name || '?').split(' ').map(x => x[0]).join('').slice(0,3))}</span>`}</span>`;
+}
+function clubLink(id) { return `<a class="club-link" href="#club/${esc(id)}">${crest(clubById[id])}<span>${esc(clubName(id))}</span></a>`; }
+function competitionName(c) { return (it ? c.titleIt : c.titleEn) || (c.competition === 'federal-superior' ? t('Federal Superior Championship','Campionato Federale Superiore') : t('City of Cismarina Championship','Campionato della Città di Cismarina')); }
+function champion(c) { return c?.standings.find(s => s.position === 1); }
+function clubStats(c) {
+    const appearances = championships.flatMap(ch => ch.standings.filter(s => s.clubId === c.id).map(s => ({...s, edition:ch.edition, day:ch.day})));
+    const titles = appearances.filter(s => s.position === 1);
+    let streak = 0, run = 0, last = null;
+    for (const s of titles) { run = last === s.edition-1 ? run+1 : 1; streak = Math.max(streak,run); last = s.edition; }
+    return {...c, appearances, titles, streak, podiums:appearances.filter(s => s.position <= 3).length, points:appearances.reduce((a,s)=>a+s.points,0), best:appearances.length ? Math.min(...appearances.map(s=>s.position)) : null, average:appearances.length ? appearances.reduce((a,s)=>a+s.position,0)/appearances.length : null};
+}
+const sportStats = D.clubs.map(clubStats).sort((a,b)=>b.titles.length-a.titles.length || a.name.localeCompare(b.name));
+function sportHeader(tab) {
+    return `<div class="sport-shell" style="--sport-accent:${sportAccent}"><div class="sport-masthead"><div class="league-logo">${D.stadio.logo ? `<img src="${esc(D.stadio.logo)}" alt="${t('Official League logo','Logo ufficiale della Lega')}">` : `<span>♜<small>${t('League logo pending','Logo della Lega da inserire')}</small></span>`}</div><div><div class="eyebrow">${t('Life & Culture / Sport','Vita e cultura / Sport')}</div><h1>Gioco dello Stadio</h1><p>${t('Federal Superior Championship','Campionato Federale Superiore')}</p><small>${t('First recorded championship','Primo campionato registrato')} · ${championships[0]?.day ?? '—'}</small></div></div><nav class="sport-tabs" aria-label="${t('Stadio sections','Sezioni Stadio')}">${sportTabs.map(([id,en,ital])=>`<a href="#sports/${id}" ${tab === id ? 'aria-current="page" class="selected"' : ''}>${t(en,ital)}</a>`).join('')}</nav></div>`;
+}
+function hallOfChampions() {
+    const max = Math.max(1,...sportStats.map(c=>c.titles.length));
+    return `<h2>Albo d’Oro</h2><div class="sport-hall">${sportStats.filter(c=>c.titles.length).map(c=>`<div class="sport-hall-row">${clubLink(c.id)}<div class="sport-bar"><span style="width:${100*c.titles.length/max}%"></span></div><strong>${c.titles.length}</strong></div>`).join('') || empty()}</div>`;
+}
+function championshipCards(items) {
+    return `<div class="sport-card-grid">${items.map(c=>`<a class="sport-card filter" href="#championship/${c.edition}" data-search="${esc([c.edition,c.day,competitionName(c),clubName(champion(c)?.clubId)].join(' ').toLowerCase())}"><small>${t('Day','Giorno')} ${esc(c.day)}</small><h3>${t('Championship','Campionato')} ${c.edition}</h3><small>${esc(competitionName(c))}</small><div class="sport-winner">${crest(clubById[champion(c)?.clubId])}<strong>${esc(clubName(champion(c)?.clubId))}</strong></div><span>${champion(c)?.points ?? '—'} ${t('points','punti')} · ${t('View standings','Classifica')} ↗</span></a>`).join('')}</div>`;
+}
+function sportRecords() {
+    const maxTitles = Math.max(0,...sportStats.map(c=>c.titles.length)), maxStreak = Math.max(0,...sportStats.map(c=>c.streak));
+    const high = championships.flatMap(c=>c.standings.filter(s=>s.position===1).map(s=>({...s,edition:c.edition}))).sort((a,b)=>b.points-a.points)[0];
+    return `<h2>${t('All-time records','Record storici')}</h2><div class="stats">${stat(maxTitles,t('Most titles','Maggior numero di titoli'))}${stat(maxStreak,t('Consecutive titles','Titoli consecutivi'))}${stat(high?.points ?? '—',t('Highest winning points','Record punti del vincitore'))}</div>
+    <p>${t('Most titles','Maggior numero di titoli')}: ${sportStats.filter(c=>c.titles.length===maxTitles).map(c=>clubLink(c.id)).join(' · ')}</p><p>${t('Longest winning streak','Serie di vittorie più lunga')}: ${sportStats.filter(c=>c.streak===maxStreak).map(c=>clubLink(c.id)).join(' · ')}</p>${high ? `<p>${t('Highest winning points','Record punti del vincitore')}: ${clubLink(high.clubId)} · <a href="#championship/${high.edition}">${t('Championship','Campionato')} ${high.edition}</a></p>` : ''}
+    <h3>${t('All-time standings','Classifica storica')}</h3><p class="note">${t('Ordered by titles, then club name. Total points are not directly comparable across scoring systems: three points for a win were introduced in Championship 2.','Ordine per titoli, poi per nome. I punti totali non sono direttamente comparabili tra sistemi di punteggio: i tre punti per vittoria furono introdotti nel secondo campionato.')}</p><div class="archive-table-wrap"><table class="archive-table"><thead><tr>${[t('Club','Squadra'),t('Editions','Edizioni'),t('Titles','Titoli'),t('Podiums','Podi'),t('Average finish','Pos. media'),t('Points','Punti')].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${sportStats.map(c=>`<tr><td>${clubLink(c.id)}</td><td>${c.appearances.length}</td><td>${c.titles.length}</td><td>${c.podiums}</td><td>${c.average?.toFixed(2) ?? '—'}</td><td>${c.points}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function sports(tab = 'overview') {
+    if (!sportTabs.some(x=>x[0]===tab)) tab='overview';
+    const last=championships.at(-1), first=championships[0];
+    let body;
+    if (tab === 'championships') body=`<h2>${t('Championship archive','Archivio dei campionati')}</h2><input id="search" aria-label="${t('Search championships','Cerca campionati')}" placeholder="${t('Search championships','Cerca campionati')}">${championshipCards([...championships].reverse())}`;
+    else if (tab === 'clubs') body=`<h2>${t('Clubs','Squadre')}</h2><div class="sport-card-grid">${[...sportStats].sort((a,b)=>a.name.localeCompare(b.name)).map(c=>`<a class="sport-card" href="#club/${esc(c.id)}">${crest(c,true)}<h3>${esc(c.name)}</h3><small>${c.titles.length} ${t('titles','titoli')} · ${c.appearances.length} ${t('editions','edizioni')}</small></a>`).join('')}</div>`;
+    else if (tab === 'records') body=sportRecords();
+    else if (tab === 'rules') body=`<h2>${t('Rules of the game','Regole del gioco')}</h2>${(it ? D.stadio.rulesIt : D.stadio.rulesEn || []).map(r=>`<article class="rules-block"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></article>`).join('')}`;
+    else body=`<div class="stats">${stat(championships.length,t('Championships','Campionati'))}${stat(D.clubs.length,t('Clubs','Squadre'))}${stat(sportStats.filter(c=>c.titles.length).length,t('Different champions','Campioni diversi'))}${stat(last?.day ?? '—',t('Latest recorded day','Ultimo giorno registrato'))}</div>${last ? `<div class="sport-champion"><div class="eyebrow">${t('Reigning champion (recorded)','Campione in carica (registrato)')}</div>${crest(clubById[champion(last)?.clubId],true)}<h2>${esc(clubName(champion(last)?.clubId))}</h2><p>${esc(competitionName(last))} · ${champion(last)?.points} ${t('points','punti')}</p><a class="pill" href="#championship/${last.edition}">${t('View championship','Vedi campionato')} ↗</a></div>` : ''}${hallOfChampions()}<h2>${t('Latest championships','Ultimi campionati')}</h2>${championshipCards(championships.slice(-3).reverse())}<h2>${t('History of the competition','Storia della competizione')}</h2><div class="sport-history">${championships.filter(c=>c===first||c.notesIt||c.edition===20||c.edition===22).map(c=>`<div class="listrow"><a href="#championship/${c.edition}"><strong>${t('Championship','Campionato')} ${c.edition}</strong><br><small>${t('Day','Giorno')} ${c.day}</small></a><span>${esc((it ? c.notesIt:c.notesEn)||competitionName(c))}</span></div>`).join('')}</div><a class="explore-link" href="#sports/rules">${t('Rules of the game','Regole del gioco')} ↗</a>`;
+    return sportHeader(tab)+section(`<div class="sport-content" style="--sport-accent:${sportAccent}">${body}</div>`);
+}
+function championshipDetail(c) {
+    if (!c) return empty();
+    const index=championships.indexOf(c), prev=championships[index-1], next=championships[index+1];
+    return `<div class="sport-content" style="--sport-accent:${sportAccent}"><div class="eyebrow">${t('Day','Giorno')} ${esc(c.day)}</div>${D.stadio.logo ? `<img class="detail-league-logo" src="${esc(D.stadio.logo)}" alt="League">` : ''}<h2>${t('Championship','Campionato')} ${c.edition}</h2><p>${esc(competitionName(c))}</p><div class="archive-actions">${prev ? `<a class="page-back" href="#championship/${prev.edition}">← ${prev.edition}</a>` : ''}${next ? `<a class="page-back" href="#championship/${next.edition}">${next.edition} →</a>` : ''}</div><div class="archive-table-wrap"><table class="archive-table"><thead><tr><th>#</th><th>${t('Club','Squadra')}</th><th>${t('Points','Punti')}</th></tr></thead><tbody>${c.standings.map(s=>`<tr ${s.position===1?'class="champion-row"':''}><td>${s.position===1?'♛ ':''}${s.position}</td><td>${clubLink(s.clubId)}</td><td>${s.points}</td></tr>`).join('')}</tbody></table></div>${c.notesIt ? `<h3>${t('Historical note','Nota storica')}</h3><p>${esc(it ? c.notesIt : c.notesEn || c.notesIt)}</p>`:''}</div>`;
+}
+function clubPage(id) {
+    const c=sportStats.find(x=>x.id===id); if(!c) return sports('clubs');
+    const maxPos=Math.max(10,...c.appearances.map(s=>s.position)), W=640,H=220, x=i=>35+i*(W-60)/Math.max(1,c.appearances.length-1), y=p=>18+(p-1)*(H-48)/Math.max(1,maxPos-1);
+    const color=/^#[\da-f]{6}$/i.test(c.primaryColor||'') ? c.primaryColor : sportAccent;
+    return sportHeader('clubs')+section(`<div class="sport-content" style="--sport-accent:${color}"><div class="club-profile-head">${crest(c,true)}<div><h2>${esc(c.name)}</h2>${c.foundedDay != null ? `<p>${t('Founded','Fondazione')} · ${esc(c.foundedDay)}</p>`:''}${c.neighborhoodId ? `<a href="#neighborhood/${esc(c.neighborhoodId)}">${t('Explore neighborhood','Esplora quartiere')} ↗</a>`:''}</div></div>${(it ? c.descriptionIt : c.descriptionEn) ? `<p>${esc(it ? c.descriptionIt:c.descriptionEn)}</p>`:''}<div class="stats">${stat(c.titles.length,t('Titles','Titoli'))}${stat(c.appearances.length,t('Appearances','Partecipazioni'))}${stat(c.best ?? '—',t('Best finish','Miglior posizione'))}${stat(c.podiums,t('Podiums','Podi'))}</div><h3>${t('Historical performance','Andamento storico')}</h3><svg class="sport-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${t('Final positions by championship; first place is at the top','Posizioni finali per campionato; primo posto in alto')}">${Array.from({length:maxPos},(_,i)=>`<line x1="35" x2="${W-25}" y1="${y(i+1)}" y2="${y(i+1)}" stroke="currentColor" opacity=".12"/><text x="25" y="${y(i+1)+4}" text-anchor="end" fill="currentColor" font-size="11">${i+1}</text>`).join('')}<polyline fill="none" stroke="${color}" stroke-width="2" points="${c.appearances.map((s,i)=>`${x(i)},${y(s.position)}`).join(' ')}"/>${c.appearances.map((s,i)=>`<a href="#championship/${s.edition}"><circle cx="${x(i)}" cy="${y(s.position)}" r="${s.position===1?5:3}" fill="${color}"><title>${s.edition}: ${s.position}</title></circle>${i%5===0||i===c.appearances.length-1?`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="11" fill="currentColor">${s.edition}</text>`:''}</a>`).join('')}</svg><h3>${t('Championship titles','Titoli vinti')}</h3><div class="archive-actions">${c.titles.map(s=>`<a class="page-back" href="#championship/${s.edition}">♛ ${s.edition}</a>`).join('')||t('No titles recorded','Nessun titolo registrato')}</div><h3>${t('All championship results','Tutti i risultati')}</h3><div class="archive-table-wrap"><table class="archive-table"><thead><tr><th>${t('Edition','Edizione')}</th><th>${t('Day','Giorno')}</th><th>${t('Position','Posizione')}</th><th>${t('Points','Punti')}</th></tr></thead><tbody>${c.appearances.map(s=>`<tr><td><a href="#championship/${s.edition}">${s.edition} ↗</a></td><td>${s.day}</td><td>${s.position}</td><td>${s.points}</td></tr>`).join('')}</tbody></table></div></div>`);
 }
 
 function calendarPage() {
@@ -746,8 +838,19 @@ function render(force = false) {
             h = head('Life & Culture', 'Vita e cultura') + section(`<div class="tiles">${link('sports', 'Stadio Game', 'Stadio Game')}${link('organisations', 'Organisations', 'Organizzazioni')}${link('honours', 'Honours', 'Onorificenze')}${link('calendar', 'Calendar', 'Calendario')}</div>${sourceParagraphs(D.culture)}`);
             break;
         case 'sports':
-            h = sports();
+            h = sports(id);
             break;
+        case 'championship':
+            h = sports('championships');
+            break;
+        case 'club':
+            h = clubPage(id);
+            break;
+        case 'law': {
+            const doc = D.legalCollection.find(d => d.id === id);
+            h = doc?.textIt ? lawPage(doc) : legal();
+            break;
+        }
         case 'eras':
             h = politicalEras();
             break;
@@ -783,6 +886,7 @@ function render(force = false) {
             let city = x.closest('.history-group')?.querySelector('summary h2')?.textContent.toLowerCase() || '';
             x.hidden = !(x.dataset.search + ' ' + city).includes(q);
         });
+        document.querySelectorAll('.legal-group').forEach(x => { if(q) x.open=true; x.hidden=!!q && ![...x.querySelectorAll('.filter')].some(y=>!y.hidden); });
         document.querySelectorAll('.history-neighborhood,.history-group').forEach(x => {
             x.hidden = !!q && ![...x.querySelectorAll('.filter')].some(y => !y.hidden) && !x.querySelector('summary').textContent.toLowerCase().includes(q);
             if (q && !x.hidden)
@@ -792,11 +896,15 @@ function render(force = false) {
     document.querySelectorAll('[data-election]').forEach(b => b.onclick = () => {
         location.hash = 'election/' + b.dataset.election;
     });
-    if ($('#dialog').open && r !== 'election')
+    const law = r === 'law' ? D.legalCollection.find(d => d.id === id) : null;
+    const isOverlay = r === 'election' || r === 'championship' || (r === 'law' && !law?.textIt);
+    if ($('#dialog').open && !isOverlay)
         $('#dialog').close();
     if (r === 'election') {
         openDetail(election(D.elections.find(e => e.number === Number(id))));
     }
+    if (r === 'championship') openDetail(championshipDetail(championships.find(c=>c.edition===Number(id))));
+    if (r === 'law' && !law?.textIt) openDetail(lawOverlay(law));
     if (r === 'eras' && id) {
         const target = [...document.querySelectorAll('[data-era]')]
             .find(node => node.dataset.era === id);
