@@ -90,11 +90,11 @@
   {
     "id": "a-s-grontolom",
     "name": "A.S. Grontolom",
-    "crest": "",
+    "crest": "/assets/logos/stadio-teams/asgrontolom.png",
     "primaryColor": "",
     "secondaryColor": "",
     "foundedDay": null,
-    "neighborhoodId": null,
+    "neighborhoodId": "grontolom-quartiere-3-nuova-grontolom",
     "descriptionIt": "",
     "descriptionEn": ""
   },

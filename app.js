@@ -1,16 +1,48 @@
-const names = ['site', 'calendar', 'eras', 'governors', 'mandates', 'elections', 'parties', 'history', 'neighborhoods', 'documents', 'culture', 'organisations', 'sports', 'sport-events', 'honours', 'symbols', 'referendums', 'governments', 'party-relationships', 'championships'];
-const D = Object.fromEntries(await Promise.all(names.map(async (n) => [n, await (await fetch(`data/${n}.json`)).json()])));
-// New archives are optional on older deployments.
-for (const [key, file, fallback] of [['clubs','clubs',[]],['stadio','stadio',{}],['legalCollection','legal-collection',[]]]) {
-    D[key] = await fetch(`data/${file}.json`).then(r => r.ok ? r.json() : fallback).catch(() => fallback);
+// Load the core data before rendering. Report exact file errors instead of a blank page.
+const dataWarnings = new Map();
+const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+function showStartupError(error) {
+    const main = document.querySelector('#main');
+    if (main) {
+        main.innerHTML = '<section class="section"><h1>Website could not load / Impossibile caricare il sito</h1><p>Check that the original data folder and updated files are in the same folder as index.html.</p><p id="startup-error" role="alert"></p><p>After correcting the file, reload this page.</p></section>';
+        main.querySelector('#startup-error').textContent = error.message;
+    }
 }
-// The royal archive is optional on older deployments.
-D.monarchs = await fetch('data/monarchs.json').then(response => response.ok ? response.json() : []).catch(() => []);
-if (!Array.isArray(D.monarchs)) D.monarchs = [];
-// English translations are an optional sidecar. Original JSON values remain the source of truth.
-const translationData = await fetch('data/translations-en.json')
-    .then(response => response.ok ? response.json() : {})
-    .catch(() => ({}));
+async function loadData(file, validate, fallback, optional = false) {
+    const path = `data/${file}.json`;
+    try {
+        const response = await fetch(path, {cache: 'no-cache'});
+        if (!response.ok) throw new Error(`HTTP ${response.status ?? 'error'}`);
+        const value = await response.json();
+        if (!validate(value)) throw new Error('Unexpected JSON structure');
+        return value;
+    } catch (cause) {
+        const error = new Error(`${path}: ${cause.message}`);
+        if (!optional) throw error;
+        dataWarnings.set(file, error.message);
+        console.warn(error.message);
+        return fallback;
+    }
+}
+const names = ['site', 'calendar', 'eras', 'governors', 'mandates', 'elections', 'parties', 'history', 'neighborhoods', 'culture', 'organisations', 'honours', 'symbols', 'referendums', 'governments', 'party-relationships'];
+const D = await Promise.all(names.map(async name => [name, await loadData(name, name === 'site' || name === 'calendar' ? isObject : Array.isArray)]))
+    .then(Object.fromEntries)
+    .catch(error => { showStartupError(error); throw error; });
+// Independent archives must not prevent the rest of the site from loading.
+const optionalData = [
+    ['documents','documents',Array.isArray,[]],
+    ['sports','sports',Array.isArray,[]],
+    ['sport-events','sport-events',Array.isArray,[]],
+    ['championships','championships',Array.isArray,[]],
+    ['clubs','clubs',Array.isArray,[]],
+    ['stadio','stadio',isObject,{}],
+    ['legalCollection','legal-collection',Array.isArray,[]],
+    ['monarchs','monarchs',Array.isArray,[]]
+];
+await Promise.all(optionalData.map(async ([key,file,validate,fallback]) => {
+    D[key] = await loadData(file,validate,fallback,true);
+}));
+const translationData = await loadData('translations-en',isObject,{},true);
 const english = translationData && typeof translationData === 'object' && !Array.isArray(translationData) ? translationData : {};
 function translated(value) {
     if (it || typeof value !== 'string') return value;
@@ -686,8 +718,8 @@ function politicalEras() {
     }).join(''));
 }
 
-const clubById = Object.fromEntries(D.clubs.map(c => [c.id,c]));
-const championships = D.championships.filter(c => Array.isArray(c.standings) && c.standings.length).sort((a,b) => a.edition-b.edition);
+const clubById = Object.fromEntries(D.clubs.filter(c => c && typeof c.id === 'string' && typeof c.name === 'string').map(c => [c.id,c]));
+const championships = D.championships.filter(c => c && Array.isArray(c.standings) && c.standings.length && c.standings.every(s => s && typeof s.clubId === 'string' && Number.isFinite(s.position) && Number.isFinite(s.points))).sort((a,b) => a.edition-b.edition);
 const sportTabs = [['overview','Overview','Panoramica'],['championships','Championships','Campionati'],['clubs','Clubs','Squadre'],['records','Records','Record'],['rules','Rules of the game','Regole del gioco']];
 const sportAccent = /^#[\da-f]{6}$/i.test(D.stadio.accent || '') ? D.stadio.accent : '#847348';
 function clubName(id) { return clubById[id]?.name || id; }
@@ -705,7 +737,7 @@ function clubStats(c) {
     for (const s of titles) { run = last === s.edition-1 ? run+1 : 1; streak = Math.max(streak,run); last = s.edition; }
     return {...c, appearances, titles, streak, podiums:appearances.filter(s => s.position <= 3).length, points:appearances.reduce((a,s)=>a+s.points,0), best:appearances.length ? Math.min(...appearances.map(s=>s.position)) : null, average:appearances.length ? appearances.reduce((a,s)=>a+s.position,0)/appearances.length : null};
 }
-const sportStats = D.clubs.map(clubStats).sort((a,b)=>b.titles.length-a.titles.length || a.name.localeCompare(b.name));
+const sportStats = Object.values(clubById).map(clubStats).sort((a,b)=>b.titles.length-a.titles.length || a.name.localeCompare(b.name));
 function sportHeader(tab) {
     return `<div class="sport-shell" style="--sport-accent:${sportAccent}"><div class="sport-masthead"><div class="league-logo">${D.stadio.logo ? `<img src="${esc(D.stadio.logo)}" alt="${t('Official League logo','Logo ufficiale della Lega')}">` : `<span>♜<small>${t('League logo pending','Logo della Lega da inserire')}</small></span>`}</div><div><div class="eyebrow">${t('Life & Culture / Sport','Vita e cultura / Sport')}</div><h1>Gioco dello Stadio</h1><p>${t('Federal Superior Championship','Campionato Federale Superiore')}</p><small>${t('First recorded championship','Primo campionato registrato')} · ${championships[0]?.day ?? '—'}</small></div></div><nav class="sport-tabs" aria-label="${t('Stadio sections','Sezioni Stadio')}">${sportTabs.map(([id,en,ital])=>`<a href="#sports/${id}" ${tab === id ? 'aria-current="page" class="selected"' : ''}>${t(en,ital)}</a>`).join('')}</nav></div>`;
 }
@@ -730,7 +762,7 @@ function sports(tab = 'overview') {
     if (tab === 'championships') body=`<h2>${t('Championship archive','Archivio dei campionati')}</h2><input id="search" aria-label="${t('Search championships','Cerca campionati')}" placeholder="${t('Search championships','Cerca campionati')}">${championshipCards([...championships].reverse())}`;
     else if (tab === 'clubs') body=`<h2>${t('Clubs','Squadre')}</h2><div class="sport-card-grid">${[...sportStats].sort((a,b)=>a.name.localeCompare(b.name)).map(c=>`<a class="sport-card" href="#club/${esc(c.id)}">${crest(c,true)}<h3>${esc(c.name)}</h3><small>${c.titles.length} ${t('titles','titoli')} · ${c.appearances.length} ${t('editions','edizioni')}</small></a>`).join('')}</div>`;
     else if (tab === 'records') body=sportRecords();
-    else if (tab === 'rules') body=`<h2>${t('Rules of the game','Regole del gioco')}</h2>${(it ? D.stadio.rulesIt : D.stadio.rulesEn || []).map(r=>`<article class="rules-block"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></article>`).join('')}`;
+    else if (tab === 'rules') body=`<h2>${t('Rules of the game','Regole del gioco')}</h2>${(Array.isArray(it ? D.stadio.rulesIt : D.stadio.rulesEn) ? (it ? D.stadio.rulesIt : D.stadio.rulesEn) : []).map(r=>`<article class="rules-block"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></article>`).join('')}`;
     else body=`<div class="stats">${stat(championships.length,t('Championships','Campionati'))}${stat(D.clubs.length,t('Clubs','Squadre'))}${stat(sportStats.filter(c=>c.titles.length).length,t('Different champions','Campioni diversi'))}${stat(last?.day ?? '—',t('Latest recorded day','Ultimo giorno registrato'))}</div>${last ? `<div class="sport-champion"><div class="eyebrow">${t('Reigning champion (recorded)','Campione in carica (registrato)')}</div>${crest(clubById[champion(last)?.clubId],true)}<h2>${esc(clubName(champion(last)?.clubId))}</h2><p>${esc(competitionName(last))} · ${champion(last)?.points} ${t('points','punti')}</p><a class="pill" href="#championship/${last.edition}">${t('View championship','Vedi campionato')} ↗</a></div>` : ''}${hallOfChampions()}<h2>${t('Latest championships','Ultimi campionati')}</h2>${championshipCards(championships.slice(-3).reverse())}<h2>${t('History of the competition','Storia della competizione')}</h2><div class="sport-history">${championships.filter(c=>c===first||c.notesIt||c.edition===20||c.edition===22).map(c=>`<div class="listrow"><a href="#championship/${c.edition}"><strong>${t('Championship','Campionato')} ${c.edition}</strong><br><small>${t('Day','Giorno')} ${c.day}</small></a><span>${esc((it ? c.notesIt:c.notesEn)||competitionName(c))}</span></div>`).join('')}</div><a class="explore-link" href="#sports/rules">${t('Rules of the game','Regole del gioco')} ↗</a>`;
     return sportHeader(tab)+section(`<div class="sport-content" style="--sport-accent:${sportAccent}">${body}</div>`);
 }
@@ -871,7 +903,9 @@ function render(force = false) {
             break;
         default: h = head('About', 'Informazioni') + section(`<p>${esc(D.site.publisher)}</p>${D.site.legacyUrl ? `<a href="${esc(D.site.legacyUrl)}">Legacy site</a>` : empty()}`);
     }
-    $('#main').innerHTML = (r === 'home' ? '' : `<div class="back-bar">${backButton()}</div>`) + h;
+    const relevantFiles = ['sports','championship','club'].includes(r) ? ['championships','clubs','stadio'] : ['legal','law'].includes(r) ? ['legal-collection'] : ['monarchs','monarch'].includes(r) ? ['monarchs'] : [];
+    const warnings = relevantFiles.filter(file => dataWarnings.has(file)).map(file => `<p class="note" role="alert">${esc(dataWarnings.get(file))}</p>`).join('');
+    $('#main').innerHTML = (r === 'home' ? '' : `<div class="back-bar">${backButton()}</div>`) + warnings + h;
     if (r === 'parties') {
         drawGenealogy();
         document.querySelectorAll('.party-node details').forEach(x => x.addEventListener('toggle', drawGenealogy));
@@ -952,4 +986,4 @@ window.addEventListener('hashchange', () => {
     }
     render();
 });
-render();
+try { render(); } catch (error) { showStartupError(error); throw error; }
