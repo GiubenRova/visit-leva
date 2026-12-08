@@ -28,6 +28,25 @@ const names = ['site', 'calendar', 'eras', 'governors', 'mandates', 'elections',
 const D = await Promise.all(names.map(async name => [name, await loadData(name, name === 'site' || name === 'calendar' ? isObject : Array.isArray)]))
     .then(Object.fromEntries)
     .catch(error => { showStartupError(error); throw error; });
+// Current institutional identity is separate from historical records and editable site assets.
+const identityDefaults = {
+    "name": "Visit Leva",
+    "country": "Leva",
+    "domain": "visit-leva.uk",
+    "republicEn": "Federal Republic of Leva",
+    "republicIt": "Repubblica Federale di Leva",
+    "publisherEn": "Tourism Authority of Leva",
+    "publisherIt": "Autorità turistica di Leva",
+    "citizensEn": "Levese",
+    "citizensIt": "Levesi",
+    "adjectiveEn": "Levesque",
+    "adjectiveIt": "Levasco, Levasca, Levaschi, Levasche"
+};
+const identityData = await loadData('identity', isObject, {}, true);
+const identity = {...identityDefaults};
+for (const key of Object.keys(identityDefaults)) {
+    if (typeof identityData[key] === 'string' && identityData[key].trim()) identity[key] = identityData[key];
+}
 // Independent archives must not prevent the rest of the site from loading.
 const optionalData = [
     ['documents','documents',Array.isArray,[]],
@@ -69,7 +88,7 @@ const routes = [['home', 'Home', 'Home'], ['discover', 'Discover', 'Esplora'], [
 const link = (r, a, b) => `<a class="tile" href="#${r}">
     <h3>${t(a, b)} ↗</h3>
     </a>`, head = (a, b, sub = '') => `<div class="page-head">
-    <div class="eyebrow">VISIT LEVANTIA / ${t('Explore the Republic', 'Esplora la Repubblica')}</div>
+    <div class="eyebrow">${esc(identity.name.toUpperCase())} / ${t('Explore the Republic', 'Esplora la Repubblica')}</div>
     <h1>${t(a, b)}</h1>
     <p>${sub}</p>
     </div>`, section = h => `<section class="section">${h}</section>`, photo = (src, label) => `<div class="photo">${src ? `<img src="${esc(src)}" alt="${esc(label)}">` : esc(label) + ' · ' + t('IMAGE PENDING', 'IMMAGINE DA INSERIRE')}</div>`, card = (title, body, img = '', href = '') => `<article class="card">${photo(img, title)}<div class="pad">
@@ -139,7 +158,7 @@ $('#dialog').addEventListener('click', e => {
         $('#dialog').close();
 });
 function heroArt() {
-    return D.site.heroImage ? `<img src="${esc(D.site.heroImage)}" alt="The Federal Republic">` : `<div class="hero-placeholder">
+    return D.site.heroImage ? `<img src="${esc(D.site.heroImage)}" alt="${esc(t(identity.republicEn, identity.republicIt))}">` : `<div class="hero-placeholder">
     <span>01 / 03</span>
     <svg viewBox="0 0 600 500" aria-hidden="true"><g fill="none" stroke="#ffffff" stroke-opacity=".27" stroke-width="1.5"><path d="M40 410H560 M75 410V240H525V410 M55 240L300 95 545 240Z M100 255H500 M100 380H500 M125 255V380 M195 255V380 M265 255V380 M335 255V380 M405 255V380 M475 255V380 M60 430H540 M40 450H560"/><path d="M300 65V470 M20 240H580" stroke-dasharray="5 8"/></g>
     </svg>
@@ -149,9 +168,9 @@ function heroArt() {
 function home() {
     return `<div class="hero">
     <div class="hero-copy">
-    <div class="eyebrow">${t('The Federal Republic · The Sister Cities', 'La Repubblica Federale · Le Città Sorelle')}</div>
+    <div class="eyebrow">${esc(t(identity.republicEn, identity.republicIt))} · ${t('The Sister Cities', 'Le Città Sorelle')}</div>
     <h1>${t('Three cities. One Republic.', 'Tre città. Una Repubblica.')}</h1>
-    <p>${t('Discover the places, stories and heritage of Cismarina, Grontolom and Vestia.', 'Scopri i luoghi, la storia e il patrimonio di Cismarina, Grontolom e Vestia.')}</p>
+    <p>${t('Discover Levesque culture and the places, stories and heritage of Cismarina, Grontolom and Vestia.', 'Scopri la cultura levasca e i luoghi, la storia e il patrimonio di Cismarina, Grontolom e Vestia.')}</p>
     <a class="pill" href="#discover">${t('Explore the Republic', 'Esplora la Repubblica')} →</a>
     </div>
     <div class="hero-art">${heroArt()}</div>
@@ -818,9 +837,16 @@ function render(force = false) {
     $('#nav').innerHTML = routes.map(([k, a, b]) => `<a class="${k === r ? 'active' : ''}" href="#${k}">${t(a, b)}</a>`).join('');
     let n = day;
     $('#date').textContent = n == null ? t('Official date pending', 'Data ufficiale da aggiornare') : `${((n - 1) % 73) + 1} / ${Math.floor(((n - 1) % 365) / 73) + 1} / ${Math.floor((n - 1) / 365) + 1} · ${t('Day', 'Giorno')} ${n}`;
-    $('#foot').textContent = t('Official Tourism Authority', 'Autorità turistica ufficiale');
-    if (D.site.logo)
-        $('#brand').innerHTML = `<img src="${esc(D.site.logo)}" alt="Visit Levantia" style="max-height:70px">`;
+    document.title = `${identity.name} — ${t('Discover the Republic', 'Esplora la Repubblica')}`;
+    const description = t('Discover Leva, its three sister cities, Levesque culture and the history of the Republic.', 'Scopri Leva, le sue tre città sorelle, la cultura levasca e la storia della Repubblica.');
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', document.title);
+    document.querySelector('meta[property="og:locale"]')?.setAttribute('content', it ? 'it_IT' : 'en_GB');
+    document.querySelector('meta[property="og:site_name"]')?.setAttribute('content', identity.name);
+    $('#foot').textContent = t(identity.publisherEn, identity.publisherIt);
+    $('#brand').innerHTML = `${D.site.logo ? `<img src="${esc(D.site.logo)}" alt="" style="max-height:70px;max-width:100px;object-fit:contain">` : '<span aria-hidden="true" class="mark"></span>'}<span>${esc(identity.name)}<small>${t('TOURISM AUTHORITY', 'AUTORITÀ TURISTICA')}</small></span>`;
+    document.querySelector('#brand-name')?.replaceChildren(identity.name + '.');
     let h;
     switch (r) {
         case 'home':
@@ -864,7 +890,7 @@ function render(force = false) {
             h = head('National atlas', 'Atlante nazionale') + section(`<div class="map">${D.site.mapImage ? `<img src="${esc(D.site.mapImage)}" alt="National map">` : t('Original map awaiting production', 'Mappa in preparazione')}</div>`);
             break;
         case 'republic':
-            h = head('The Republic', 'La Repubblica') + section(`<div class="tiles">${link('governors', 'Governors', 'Governatori')}${link('monarchs', 'Monarchs', 'Sovrani')}${link('elections', 'Parliamentary archive', 'Archivio parlamentare')}${link('legal', 'Legal archive', 'Archivio legislativo')}${link('eras', 'Political Eras', 'Ere politiche')}${link('symbols', 'Official identities', 'Identità ufficiali')}${link('organisations', 'Organisations', 'Organizzazioni')}</div>`);
+            h = head(esc(identity.republicEn), esc(identity.republicIt)) + section(`<div class="tiles">${link('governors', 'Governors', 'Governatori')}${link('monarchs', 'Monarchs', 'Sovrani')}${link('elections', 'Parliamentary archive', 'Archivio parlamentare')}${link('legal', 'Legal archive', 'Archivio legislativo')}${link('eras', 'Political Eras', 'Ere politiche')}${link('symbols', 'Official identities', 'Identità ufficiali')}${link('organisations', 'Organisations', 'Organizzazioni')}</div>`);
             break;
         case 'culture':
             h = head('Life & Culture', 'Vita e cultura') + section(`<div class="tiles">${link('sports', 'Stadio Game', 'Stadio Game')}${link('organisations', 'Organisations', 'Organizzazioni')}${link('honours', 'Honours', 'Onorificenze')}${link('calendar', 'Calendar', 'Calendario')}</div>${sourceParagraphs(D.culture)}`);
@@ -896,12 +922,12 @@ function render(force = false) {
             h = honours();
             break;
         case 'symbols':
-            h = directory('symbols', 'Official identities', 'Identità ufficiali');
+            h = head('Official identities', 'Identità ufficiali') + section(D.symbols.length ? `<div class="grid">${D.symbols.map(x => card(x.id === 'federal republic' ? t(identity.republicEn, identity.republicIt) : x.name || x.title, para([x.description || '']), x.image || x.logo || '')).join('')}</div>` : empty());
             break;
         case 'referendums':
             h = directory('referendums', 'Referendums', 'Referendum');
             break;
-        default: h = head('About', 'Informazioni') + section(`<p>${esc(D.site.publisher)}</p>${D.site.legacyUrl ? `<a href="${esc(D.site.legacyUrl)}">Legacy site</a>` : empty()}`);
+        default: h = head('About', 'Informazioni') + section(`<h2>${esc(identity.name)}</h2><p>${esc(t(identity.publisherEn, identity.publisherIt))}</p><p>${esc(t(identity.republicEn, identity.republicIt))}</p><h3>${t('Official terminology', 'Terminologia ufficiale')}</h3><dl><dt>${t('Country', 'Paese')}</dt><dd>${esc(identity.country)}</dd><dt>${t('Citizens', 'Cittadini')}</dt><dd>${esc(t(identity.citizensEn, identity.citizensIt))}</dd><dt>${t('National adjective', 'Aggettivo nazionale')}</dt><dd>${esc(t(identity.adjectiveEn, identity.adjectiveIt))}</dd></dl>${D.site.legacyUrl ? `<a href="${esc(D.site.legacyUrl)}">${t('Legacy site', 'Sito storico')}</a>` : ''}`);
     }
     const relevantFiles = ['sports','championship','club'].includes(r) ? ['championships','clubs','stadio'] : ['legal','law'].includes(r) ? ['legal-collection'] : ['monarchs','monarch'].includes(r) ? ['monarchs'] : [];
     const warnings = relevantFiles.filter(file => dataWarnings.has(file)).map(file => `<p class="note" role="alert">${esc(dataWarnings.get(file))}</p>`).join('');
