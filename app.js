@@ -56,7 +56,9 @@ const optionalData = [
     ['clubs','clubs',Array.isArray,[]],
     ['stadio','stadio',isObject,{}],
     ['legalCollection','legal-collection',Array.isArray,[]],
-    ['monarchs','monarchs',Array.isArray,[]]
+    ['monarchs','monarchs',Array.isArray,[]],
+    ['officeholderStatus','officeholder-status',isObject,{}],
+    ['honourDetails','honour-details',isObject,{}]
 ];
 await Promise.all(optionalData.map(async ([key,file,validate,fallback]) => {
     D[key] = await loadData(file,validate,fallback,true);
@@ -112,7 +114,7 @@ function parentRoute() {
         monarchs: 'republic', monarch: 'monarchs',
         legal: 'republic', eras: 'republic', symbols: 'republic',
         referendums: 'elections', organisations: 'republic',
-        sports: 'culture', championship: 'sports/championships', club: 'sports/clubs', law: 'legal', honours: 'culture', calendar: 'culture'
+        sports: 'culture', championship: 'sports/championships', club: 'sports/clubs', law: 'legal', honours: 'culture', honour: 'honours', 'officeholder-endings': 'republic', calendar: 'culture'
     };
     return parents[route] || 'home';
 }
@@ -183,9 +185,12 @@ function home() {
     </section>`;
 }
 function discover(city) {
-    return head(city ? cityName(city) : 'Discover the Republic', city ? cityName(city) : 'Esplora la Repubblica') + section(`<div class="tiles">${D.site.cities.map(c => link('city/' + c.name, cityName(c.name), cityName(c.name))).join('')}</div>
-    <h2>${t('Neighborhoods', 'Quartieri')}</h2>
-    <div class="grid">${D.neighborhoods.filter(n => !city || n.city === city).map(n => card(translated(n.name), `<small>${esc(cityName(n.city))}</small>`, n.image, 'neighborhood/' + n.id)).join('')}</div>`);
+    const cities = D.site.cities.filter(c => !city || c.name === city);
+    const groups = cities.map(c => {
+        const neighborhoods = D.neighborhoods.filter(n => n.city === c.name);
+        return `<section class="neighborhood-city"><h3><a href="#city/${esc(c.name)}">${esc(cityName(c.name))}</a></h3><p class="note">${neighborhoods.length} ${t('neighborhoods', 'quartieri')}</p><div class="grid">${neighborhoods.map(n => card(translated(n.name), `<small>${esc(cityName(n.city))}</small>`, n.image, 'neighborhood/' + n.id)).join('')}</div></section>`;
+    }).join('');
+    return head(city ? cityName(city) : 'Discover the Republic', city ? cityName(city) : 'Esplora la Repubblica') + section(`<div class="tiles">${D.site.cities.map(c => link('city/' + c.name, cityName(c.name), cityName(c.name))).join('')}</div><h2>${t('Neighborhoods', 'Quartieri')}</h2>${groups}`);
 }
 function neighborhood(id) {
     let n = D.neighborhoods.find(n => n.id === id);
@@ -203,15 +208,15 @@ function governorStats(g) {
 }
 function governors() {
     let gs = D.governors.filter(g => !D.monarchs.some(k => k.governorId === g.id)).map(governorStats), sorted = [...gs].sort((a, b) => b.total - a.total), top = sorted[0];
-    return head('Governors', 'Governatori') + section(`<div class="tiles">${link('monarchs', 'Monarchs', 'Sovrani')}</div><p class="note">${day == null ? t('Ongoing statistics use an unconfirmed preview date. Legislature counts cover dated records only.', 'Le statistiche in corso usano una data provvisoria.') : ''}</p>
+    return head('Governors', 'Governatori') + section(`<div class="tiles">${link('monarchs', 'Monarchs', 'Sovrani')}${link('officeholder-endings','End of mandate archive','Archivio delle cessazioni')}</div><p class="note">${day == null ? t('Ongoing statistics use an unconfirmed preview date. Legislature counts cover dated records only.', 'Le statistiche in corso usano una data provvisoria.') : ''}</p>
     <div class="stats">${stat(gs.length, t('Registered officeholders', 'Titolari registrati'))}${stat(top?.g.name, t('Longest cumulative service', 'Servizio cumulativo più lungo'))}${stat(top?.total, t('Days in office', 'Giorni in carica'))}${stat(Math.max(...gs.map(g => g.ls.length)), t('Most legislatures (dated records)', 'Maggior numero di legislature'))}</div>
     <input id="search" placeholder="Search / Cerca">
     <div class="grid searchable">${gs.map(s => `<article class="card filter" data-search="${esc(s.g.name.toLowerCase())}">
     <div class="portrait">${s.g.portrait ? `<img src="${esc(s.g.portrait)}" alt="">` : '♙'}</div>
     <div class="pad">
     <h3>
-    <a href="#governor/${s.g.id}">${esc(s.g.name)}</a>
-    </h3>
+    <a href="#governor/${s.g.id}">${esc(s.g.name)}</a> ${personSymbols(s.g,'governor',s.ms)}
+    </h3>${personHonours(s.g,'governor')}
     <small>${s.eras.map(e => esc(it ? e.nameIt || e.name : e.name)).join(' · ')}</small>
     <p>${s.total} ${t('days', 'giorni')} · ${s.ls.length} ${t('legislatures', 'legislature')}</p>${s.ms.map(m => mandateEnding(m)).filter(Boolean).map(label => `<p class="mandate-ending">${esc(label)}</p>`).join('')}${s.ms.some(m => m.endDay === null) ? `<span class="badge">${t('In office', 'In carica')}</span>` : ''}</div>
     </article>`).join('')}</div>`);
@@ -223,6 +228,7 @@ function governor(id) {
     let s = governorStats(g);
     return head(esc(g.name), esc(g.name), s.eras.map(e => esc(it ? e.nameIt || e.name : e.name)).join(' · ')) + section(`<div class="royal-profile-layout">
     <div class="royal-profile-copy">
+    <div class="profile-status">${personSymbols(g,'governor',s.ms)}${personHonours(g,'governor')}</div>
     <div class="stats">${stat(s.total, t('Days in office', 'Giorni in carica'))}${stat(s.ms.length, t('Mandates', 'Mandati'))}${stat(s.longest, t('Longest recorded mandate', 'Mandato più lungo'))}${stat(s.ls.length, t('Legislatures with dated records', 'Legislature con date'))}</div>${g.bio ? sourceParagraphs([g.bio]) : ''}${D.monarchs.some(k => k.governorId === g.id) ? `<p><a href="#monarch/${D.monarchs.find(k => k.governorId === g.id).id}">${t('Royal archive record', 'Scheda nell’archivio dei sovrani')} →</a></p>` : ''}${s.ms.map(m => `<div class="listrow"><strong>${m.startDay} – ${m.endDay ?? t('Present', 'Presente')}</strong>
     <span>${m.affiliation && m.affiliation !== '-' ? esc(m.affiliation) : ''}${mandateEnding(m) ? `<small class="mandate-ending">${t('End of mandate', 'Fine del mandato')}: ${esc(mandateEnding(m))}</small>` : ''}</span>
     </div>`).join('')}
@@ -235,17 +241,78 @@ function governor(id) {
     <h2>${t('Legislatures', 'Legislature')}</h2>
     <div class="tiles">${s.ls.map(e => link('election/' + e.number, String(e.number), String(e.number))).join('')}</div>`);
 }
-// Optional historical reasons: only show a label when a source-backed value is supplied.
-function mandateEnding(m) {
-    if (m.endDay == null || !m.endReason) return '';
-    const labels = {
-        death: ['Died in office', 'Deceduto in carica'],
-        succession: ['Political succession', 'Successione politica'],
-        resignation: ['Resigned', 'Dimissioni'],
-        removal: ['Removed from office', 'Destituito'],
-        abdication: ['Abdicated', 'Abdicazione']
-    };
-    return labels[m.endReason] ? t(...labels[m.endReason]) : '';
+// Historical endings and honours are kept separate from dates and personal records.
+const endingLabels = {
+    death: ['Died in office','Deceduto in carica','†'],
+    execution: ['Died in office — executed','Deceduto in carica — giustiziato','†'],
+    suicide: ['Died in office — suicide','Deceduto in carica — suicidio','†'],
+    'electoral-loss': ['Resigned following electoral defeat','Dimessosi a seguito di sconfitta elettorale','↘'],
+    resignation: ['Resigned','Dimissioni',''],
+    'mandate-limit': ['Mandate limit reached','Limite di mandato raggiunto',''],
+    'electoral-merge': ['Electoral merger','Fusione elettorale',''],
+    'political-change': ['Political change','Cambiamento politico',''],
+    'presumed-death': ['Unknown, presumed death','Non noto, presumibilmente deceduto',''],
+    removal: ['Removed from office','Destituito',''],
+    abdication: ['Abdicated','Abdicazione',''],
+    incumbent: ['Currently in office','In carica','●'],
+    unknown: ['Unknown','Non noto','']
+};
+function endingReason(record, kind) {
+    if (kind === 'mandates' && record.endDay == null) return 'incumbent';
+    const reason = record.endReason ?? D.officeholderStatus[kind]?.[record.id]?.endReason;
+    return reason === 'incumbent' ? '' : reason || '';
+}
+function endingLabel(reason) { const label = endingLabels[reason]; return label ? t(label[0],label[1]) : ''; }
+function endingSymbol(reason) {
+    const label = endingLabels[reason];
+    return label?.[2] ? `<span class="ending-symbol" title="${esc(endingLabel(reason))}" aria-label="${esc(endingLabel(reason))}">${label[2]}</span>` : '';
+}
+function mandateEnding(m) { return m.endDay == null ? '' : endingLabel(endingReason(m,'mandates')); }
+function personSymbols(person, kind, mandates = []) {
+    const reasons = kind === 'monarch' ? [endingReason(person,'monarchs')] : mandates.map(m => endingReason(m,'mandates'));
+    const symbols = [...new Set(reasons.filter(r => endingLabels[r]?.[2]))];
+    const seen = new Set();
+    const html = symbols.filter(r => {const sym=endingLabels[r][2]; if(seen.has(sym))return false;seen.add(sym);return true;}).map(endingSymbol).join('');
+    return html + (person.deceased === true && !seen.has('†') ? `<span class="ending-symbol" title="${t('Deceased','Deceduto')}" aria-label="${t('Deceased','Deceduto')}">†</span>` : '');
+}
+function honourName(h) { return h.id === 'father-of-the-state' ? t('Father of the State','Padre dello Stato') : t(h.nameEn || h.name,h.nameIt || h.name); }
+function honourAwards(h) {
+    const records = [...(D.honourDetails[h.id]?.awards || []), ...(h.awards || [])];
+    for (const [kind,people] of [['governor',D.governors],['monarch',D.monarchs]]) {
+        for (const person of people) {
+            if (kind === 'governor' && D.monarchs.some(k => k.governorId === person.id)) continue;
+            for (const item of person.honours || []) {
+                const id = typeof item === 'string' ? item : item.id;
+                if (id === h.id) records.push({kind,personId:person.id,day:typeof item === 'object' ? item.day : null});
+            }
+        }
+    }
+    const unique = new Map();
+    for (const a of records) {
+        const people = a.kind === 'monarch' ? D.monarchs : a.kind === 'governor' ? D.governors : [];
+        const person = people.find(p => p.id === a.personId);
+        if (!person) continue;
+        const key = `${a.kind}/${a.personId}`;
+        if (!unique.has(key) || (unique.get(key).day == null && a.day != null)) unique.set(key,{...a,person});
+    }
+    return [...unique.values()];
+}
+function personHonours(person, kind) {
+    if (!person) return '';
+    const honours = D.honours.filter(h => honourAwards(h).some(a => a.kind === kind && a.personId === person.id));
+    return honours.length ? `<span class="person-honours">${honours.map(h => `<a href="#honour/${esc(h.id)}">${esc(honourName(h))}</a>`).join(' · ')}</span>` : '';
+}
+function officeholderEndings() {
+    const kings = D.monarchs.map(k => ({name:k.name,route:'monarch/'+k.id,number:k.number,reason:endingReason(k,'monarchs')}));
+    const governors = D.mandates.filter(m => !D.monarchs.some(k => k.governorId === m.governorId)).map(m => ({name:D.governors.find(g=>g.id===m.governorId)?.name || m.governorId,route:'governor/'+m.governorId,number:m.number,reason:endingReason(m,'mandates')}));
+    const groups = [
+        [t('Died in office','Deceduti in carica'),['death','execution','suicide']],
+        [t('Electoral defeat','Sconfitta elettorale'),['electoral-loss']],
+        [t('Other recorded endings','Altre cause registrate'),['resignation','mandate-limit','electoral-merge','political-change','removal','abdication']],
+        [t('Unconfirmed or unknown','Non confermati o ignoti'),['presumed-death','unknown','']],
+        [t('Currently in office','In carica'),['incumbent']]
+    ];
+    return head('End of mandate archive','Archivio delle cessazioni dalla carica') + section(`<p class="note">${t('Counts refer to reigns and mandates, not unique people. An electoral defeat does not establish whether someone later died.','I conteggi si riferiscono a regni e mandati, non a persone distinte. Una sconfitta elettorale non indica se una persona sia deceduta in seguito.')}</p>${[['Monarchs','Sovrani',kings],['Governors','Governatori',governors]].map(([en,itName,records]) => `<h2>${t(en,itName)}</h2><div class="ending-groups">${groups.map(([title,reasons])=>{const rows=records.filter(r=>reasons.includes(r.reason) || (title===groups[3][0]&&!endingLabels[r.reason]));return `<details class="ending-group"><summary>${esc(title)} <span>${rows.length}</span></summary>${rows.map(r=>`<div class="listrow"><a href="#${esc(r.route)}">${esc(r.name)} ${endingSymbol(r.reason)}</a><small>${esc(endingLabel(r.reason) || t('Unknown','Non noto'))}</small></div>`).join('') || empty()}</details>`;}).join('')}</div>`).join('')}`);
 }
 
 // Preserve approximate and unknown dates rather than deriving them from adjacent reigns.
@@ -270,7 +337,7 @@ function monarchs() {
     const records = [...D.monarchs].sort((a, b) => a.number - b.number);
     const exact = records.filter(k => k.startDay != null && k.endDay != null && !k.startApproximate && !k.endApproximate);
     return head('Monarchs', 'Sovrani') + section(`
-        <div class="tiles">${link('governors', 'Governors', 'Governatori')}</div>
+        <div class="tiles">${link('governors', 'Governors', 'Governatori')}${link('officeholder-endings','End of mandate archive','Archivio delle cessazioni')}</div>
         <div class="stats">${stat(records.length, t('Recorded monarchs', 'Sovrani registrati'))}${stat(exact.length, t('Precisely dated reigns', 'Regni con date certe'))}</div>
         <p class="note">${t('The succession follows the surviving historical records. Approximate and unknown dates are retained; numbers do not imply a known reign length.', 'La successione segue le fonti storiche conservate. Le date approssimative o ignote sono mantenute; i numeri non implicano una durata nota del regno.')}</p>
         <input id="search" placeholder="Search / Cerca">
@@ -279,7 +346,7 @@ function monarchs() {
             if (!group.length) return '';
             return `<h2>${royalKingdom(group[0])}</h2><div class="royal-list searchable">${group.map(k => `<article class="royal-row filter" data-search="${esc((k.name + ' ' + k.bio + ' ' + translated(k.bio)).toLowerCase())}">
                 <span class="royal-number">${k.number}</span>
-                <div class="royal-person"><h3><a href="#monarch/${encodeURIComponent(k.id)}">${esc(k.name)}</a></h3><small>${esc(royalDates(k))}</small></div>
+                <div class="royal-person"><div class="royal-list-portrait">${k.portrait ? `<img src="${esc(k.portrait)}" alt="" loading="lazy">` : '♔'}</div><div><h3><a href="#monarch/${encodeURIComponent(k.id)}">${esc(k.name)}</a> ${personSymbols(k,'monarch')}</h3>${personHonours(k,'monarch')}<small>${esc(royalDates(k))}</small><small>${esc(endingLabel(endingReason(k,'monarchs')))}</small></div></div>
                 <span class="royal-duration">${esc(royalDuration(k))}</span>
             </article>`).join('')}</div>`;
         }).join('')}${records.length ? '' : empty()}`);
@@ -293,6 +360,7 @@ function monarch(id) {
     return head(esc(k.name), esc(k.name), royalKingdom(k)) + section(`
         <div class="royal-profile-layout">
         <div class="royal-profile-copy">
+        <div class="profile-status">${personSymbols(k,'monarch')}${personHonours(k,'monarch')}</div><p class="mandate-ending">${esc(endingLabel(endingReason(k,'monarchs')))}</p>
         <div class="stats">${stat(k.number, t('Succession number', 'Numero nella successione'))}${stat(royalDate(k.startDay, k.startApproximate), t('Beginning of reign', 'Inizio del regno'))}${stat(royalDate(k.endDay, k.endApproximate), t('End of reign', 'Fine del regno'))}${stat(royalDuration(k), t('Recorded duration', 'Durata registrata'))}</div>
         ${k.bio ? sourceParagraphs([k.bio]) : empty()}
         </div>
@@ -417,7 +485,7 @@ function legislatureGovernors(e) {
             const ongoing = mandate.endDay == null && finish === effective;
             return `<div class="officeholder-row">
                 <div class="officeholder-portrait" style="border-bottom-color:${colours[i % colours.length]}">${governor?.portrait ? `<img src="${esc(governor.portrait)}" alt="" loading="lazy">` : '<span aria-hidden="true">♙</span>'}</div>
-                <div class="officeholder-info"><strong>${profile}</strong>
+                <div class="officeholder-info"><strong>${profile} ${endingSymbol(endingReason(mandate,'mandates'))}</strong>${personHonours(governor,'governor')}
                     <small>${dateRange}${affiliation}${ongoing ? ` · ${t('In office', 'In carica')}` : ''}</small>
                     ${mandate.endDay != null && finish === mandate.endDay && mandateEnding(mandate) ? `<small class="mandate-ending">${esc(mandateEnding(mandate))}</small>` : ''}
                     ${sameDay && mandate.sourceDurationDays != null ? `<small>${t('Source mandate duration', 'Durata del mandato dalla fonte')}: ${daysLabel(mandate.sourceDurationDays)} · ${t('dated overlap unavailable', 'sovrapposizione non determinabile')}</small>` : ''}
@@ -601,11 +669,18 @@ function organisations() {
     return head('Organisations', 'Organizzazioni', t('Discover the independent associations, agencies and organisations active in the Republic.', 'Scopri le associazioni, le agenzie e le organizzazioni indipendenti attive nella Repubblica.')) + section(D.organisations.map(o => archivePanel(o.name, (o.logo ? photo(o.logo, o.name) : '') + para([o.description]))).join('') || empty());
 }
 function honours() {
-    return head('Honours', 'Onorificenze') + section(D.honours.map(h => archivePanel(h.name, `
-            ${para([h.description])}
-            <h3>${t('Recipients', 'Insigniti')}</h3>
-            <ul>${(h.recipients || []).map(r => `<li>${esc(typeof r === 'string' ? r : r.name)}</li>`).join('')}</ul>
-        `)).join('') || empty());
+    return head('Honours','Onorificenze') + section(`<div class="grid">${D.honours.map(h=>{const d={...D.honourDetails[h.id],...h};return card(honourName(h), `<p>${honourAwards(h).length} ${t('linked recipients','insigniti collegati')}</p>${d.establishedDay != null ? `<small>${t('Established','Istituita')}: ${esc(d.establishedDay)}</small>` : ''}`,d.insignia || '', 'honour/'+h.id);}).join('')}</div>`);
+}
+function honour(id) {
+    const h = D.honours.find(x=>x.id===id);
+    if (!h) return empty();
+    const d = {...D.honourDetails[id],...h};
+    const law = D.legalCollection.find(x=>x.id===d.lawId);
+    const description = t(d.descriptionEn,d.descriptionIt);
+    const legacy = d.description && !/^\[/.test(d.description) ? d.description : '';
+    const awards = honourAwards(h);
+    const legacyRecipients = (h.recipients || []).map(r=>typeof r==='string'?r:r.name).filter(r=>r && !/^\[/.test(r) && !awards.some(a=>a.person.name===r));
+    return head(esc(honourName(h)),esc(honourName(h))) + section(`<div class="royal-profile-layout"><div><div class="stats">${stat(d.establishedDay ?? t('Not documented','Non documentato'),t('Established — day','Istituzione — giorno'))}</div><h3>${t('Establishing legislation','Legge istitutiva')}</h3><p>${law ? `<a href="#law/${esc(law.id)}">${esc(d.lawName || translated(law.titleIt || law.title || law.name || law.id))} ↗</a>` : esc(d.lawName || t('Not documented','Non documentata'))}</p><h2>${t('Description','Descrizione')}</h2>${description ? `<p>${esc(description)}</p>` : legacy ? sourceParagraphs([legacy]) : empty()}</div><figure class="royal-portrait">${d.insignia ? `<img src="${esc(d.insignia)}" alt="${esc(honourName(h))}">` : `<div class="royal-portrait-placeholder"><span aria-hidden="true">♔</span><small>${t('Insignia pending','Insegna da inserire')}</small></div>`}</figure></div><h2>${t('Recipients','Insigniti')}</h2>${awards.map(a=>`<div class="officeholder-row"><div class="officeholder-portrait">${a.person.portrait ? `<img src="${esc(a.person.portrait)}" alt="">` : '♙'}</div><div class="officeholder-info"><a href="#${a.kind}/${esc(a.personId)}">${esc(a.person.name)}</a>${a.day != null ? `<small>${t('Awarded on day','Conferita il giorno')} ${esc(a.day)}</small>` : ''}</div></div>`).join('')}${legacyRecipients.map(r=>`<p>${esc(r)}</p>`).join('')}${!awards.length&&!legacyRecipients.length?empty():''}`);
 }
 // Optional editorial labels are never inferred from seat totals.
 function manualGovernmentStatus(status) {
@@ -890,7 +965,7 @@ function render(force = false) {
             h = head('National atlas', 'Atlante nazionale') + section(`<div class="map">${D.site.mapImage ? `<img src="${esc(D.site.mapImage)}" alt="National map">` : t('Original map awaiting production', 'Mappa in preparazione')}</div>`);
             break;
         case 'republic':
-            h = head(esc(identity.republicEn), esc(identity.republicIt)) + section(`<div class="tiles">${link('governors', 'Governors', 'Governatori')}${link('monarchs', 'Monarchs', 'Sovrani')}${link('elections', 'Parliamentary archive', 'Archivio parlamentare')}${link('legal', 'Legal archive', 'Archivio legislativo')}${link('eras', 'Political Eras', 'Ere politiche')}${link('symbols', 'Official identities', 'Identità ufficiali')}${link('organisations', 'Organisations', 'Organizzazioni')}</div>`);
+            h = head(esc(identity.republicEn), esc(identity.republicIt)) + section(`<div class="tiles">${link('governors', 'Governors', 'Governatori')}${link('monarchs', 'Monarchs', 'Sovrani')}${link('elections', 'Parliamentary archive', 'Archivio parlamentare')}${link('legal', 'Legal archive', 'Archivio legislativo')}${link('eras', 'Political Eras', 'Ere politiche')}${link('honours','Honours','Onorificenze')}${link('officeholder-endings','End of mandate archive','Archivio delle cessazioni')}${link('symbols', 'Official identities', 'Identità ufficiali')}${link('organisations', 'Organisations', 'Organizzazioni')}</div>`);
             break;
         case 'culture':
             h = head('Life & Culture', 'Vita e cultura') + section(`<div class="tiles">${link('sports', 'Stadio Game', 'Stadio Game')}${link('organisations', 'Organisations', 'Organizzazioni')}${link('honours', 'Honours', 'Onorificenze')}${link('calendar', 'Calendar', 'Calendario')}</div>${sourceParagraphs(D.culture)}`);
@@ -920,6 +995,12 @@ function render(force = false) {
             break;
         case 'honours':
             h = honours();
+            break;
+        case 'honour':
+            h = honour(id);
+            break;
+        case 'officeholder-endings':
+            h = officeholderEndings();
             break;
         case 'symbols':
             h = head('Official identities', 'Identità ufficiali') + section(D.symbols.length ? `<div class="grid">${D.symbols.map(x => card(x.id === 'federal republic' ? t(identity.republicEn, identity.republicIt) : x.name || x.title, para([x.description || '']), x.image || x.logo || '')).join('')}</div>` : empty());

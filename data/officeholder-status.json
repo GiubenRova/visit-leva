@@ -1,0 +1,862 @@
+{
+  "source": "https://docs.google.com/spreadsheets/d/19O6JG2dmbf7GiIYAuqVFPLO5AA_XluSsr_pRG2WsHdM/edit",
+  "monarchs": {
+    "king-1": {
+      "name": "Grontolom Rex",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-2": {
+      "name": "Frank I",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-3": {
+      "name": "Frank II \"L'Allevatore\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-4": {
+      "name": "Frank III",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-5": {
+      "name": "Frank IV",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-6": {
+      "name": "Frank V",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-7": {
+      "name": "Frank VI \"Il Reverendo\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-8": {
+      "name": "Frank VII \"Il Santissimo\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-9": {
+      "name": "Paolo I \"Il Ferroviere\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-10": {
+      "name": "Paolo II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-11": {
+      "name": "Paolo III \"Inquisitore\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-12": {
+      "name": "Paolo IV",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-13": {
+      "name": "Ademo I \"Cismarino\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-14": {
+      "name": "Ademo II di Cismarina",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-15": {
+      "name": "Filippo I",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-16": {
+      "name": "Filippo II \"Magno Costruttore\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-17": {
+      "name": "Ozzo I \"Urbano\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-18": {
+      "name": "Ozzo II \"della Torre\" \"Ribelle\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-19": {
+      "name": "Gentile I \"Primo Mappatore\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-20": {
+      "name": "Gentile II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-21": {
+      "name": "Stefano I \"Dei Villaggi\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-22": {
+      "name": "Stefano II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-23": {
+      "name": "Frank VIII",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-24": {
+      "name": "Frank IX",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-25": {
+      "name": "Lucio I \"Costituente Giustissimo\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-26": {
+      "name": "Grontolom II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-27": {
+      "name": "Re Grontolom III",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-28": {
+      "name": "Re Arduino I \"L'Esploratore\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-29": {
+      "name": "Re Gregorio I \"Il Breve\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-30": {
+      "name": "Re Gregorio II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-31": {
+      "name": "Re Ademo III",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-32": {
+      "name": "Re Paolo V",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-33": {
+      "name": "Re Altero I",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-34": {
+      "name": "Re Frank X",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-35": {
+      "name": "Re Frank XI",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-36": {
+      "name": "Re Frank Felice I \"Clinomane\"",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-37": {
+      "name": "Re Giacomo I",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-38": {
+      "name": "Re Elio Felice",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-39": {
+      "name": "Re Elio Felice II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-40": {
+      "name": "Re Giacomo II",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "king-41": {
+      "name": "Re Boz",
+      "endReason": "resignation",
+      "sourceReason": "Resigned"
+    }
+  },
+  "mandates": {
+    "m-41": {
+      "name": "Re Boz",
+      "endReason": "resignation",
+      "sourceReason": "Resigned"
+    },
+    "m-42": {
+      "name": "Paolo Simone",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-43": {
+      "name": "Elio Tesini",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-44": {
+      "name": "Gioele Vinnali",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-45": {
+      "name": "Ademo Ademi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-46": {
+      "name": "Giustino Ademi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-47": {
+      "name": "Patrizio Morrissi",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-48": {
+      "name": "Pal Vilagin",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-49": {
+      "name": "Pal Kalcutin",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-50": {
+      "name": "Gaetano Poppi",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-51": {
+      "name": "Todd Tergi",
+      "endReason": "mandate-limit",
+      "sourceReason": "Mandate limit"
+    },
+    "m-52": {
+      "name": "Nero Necchis",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-53": {
+      "name": "Fiorenzo Giganti",
+      "endReason": "execution",
+      "sourceReason": "Died, executed"
+    },
+    "m-54": {
+      "name": "Brianno Adami",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-55": {
+      "name": "Gianni Eltoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-56": {
+      "name": "Adelmo Raffi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-57": {
+      "name": "Bjorno Ulvausi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-58": {
+      "name": "Ozzo Sborni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-59": {
+      "name": "Gaudenzio Lori",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-60": {
+      "name": "Stefano Breburi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-61": {
+      "name": "Fulgenzio Baresi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-62": {
+      "name": "Battista Sfilacci",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-63": {
+      "name": "Filippo Belli",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-64": {
+      "name": "Franco Draffetti",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-65": {
+      "name": "Giorgio Risoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-66": {
+      "name": "Abelardo Bianchi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-67": {
+      "name": "Vittorio Esterni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-68": {
+      "name": "Emilio Festoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-69": {
+      "name": "Gianni Strummeri",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-70": {
+      "name": "Vittorio Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-71": {
+      "name": "Vittorino Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-72": {
+      "name": "Lucio Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-73": {
+      "name": "Luciano Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-74": {
+      "name": "Reginaldo Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-75": {
+      "name": "Reginaldo II Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-76": {
+      "name": "Reginaldo III Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-77": {
+      "name": "Vittorio II Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-78": {
+      "name": "Vittorino II Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-79": {
+      "name": "Cristiano Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-80": {
+      "name": "Cristiano II Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-81": {
+      "name": "Cristiano III Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-82": {
+      "name": "Cristiano IV Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-83": {
+      "name": "Elone Del Progresso",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-84": {
+      "name": "Aurelio Del Progresso (I)",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-85": {
+      "name": "Lorenzo Brianni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-86": {
+      "name": "Tempesto Brianni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-87": {
+      "name": "Gioele Brianni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-88": {
+      "name": "Felice Brianni (I)",
+      "endReason": "electoral-merge",
+      "sourceReason": "Electoral merge"
+    },
+    "m-89": {
+      "name": "Raspo Dello Sviluppo",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-90": {
+      "name": "Bildo Dello Sviluppo",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-91": {
+      "name": "Gentile Dello Sviluppo",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-92": {
+      "name": "Filippo Dello Sviluppo",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-93": {
+      "name": "Filippo Di Filippo D.S.",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-94": {
+      "name": "Filippetto Dello Sviluppo",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-95": {
+      "name": "Tommaso Di Filippo D.S.",
+      "endReason": "presumed-death",
+      "sourceReason": "Unknown, presumably died"
+    },
+    "m-96": {
+      "name": "Tomaso di Tommaso D.F.D.S. (I)",
+      "endReason": "electoral-merge",
+      "sourceReason": "Electoral merge"
+    },
+    "m-97": {
+      "name": "Dimitri Cardini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-98": {
+      "name": "Pietro Farini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-99": {
+      "name": "Gilberto Tre",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-100": {
+      "name": "Giacomo Lennoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-101": {
+      "name": "Tomaso di Tommaso D.F.D.S. (II)",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-102": {
+      "name": "Carlo Tre",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-103": {
+      "name": "Filippo Tre",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-104": {
+      "name": "Aurelio Del Progresso (II)",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-105": {
+      "name": "Felice Brianni (II)",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-106": {
+      "name": "Ludovico Sitroni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-107": {
+      "name": "Alessandro Armi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-108": {
+      "name": "Noran Telmi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-109": {
+      "name": "Fante Del Progresso-Sitroni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-110": {
+      "name": "Roberto Dominici",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-111": {
+      "name": "Manfredi Del Progresso",
+      "endReason": "electoral-loss",
+      "sourceReason": "Electoral loss"
+    },
+    "m-112": {
+      "name": "Roberto Carlo Dominici",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-113": {
+      "name": "Todd Andres Tergi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-114": {
+      "name": "Ludvigo Tergi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-115": {
+      "name": "Carles Tergi Dominici",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-116": {
+      "name": "Andres Svensoni",
+      "endReason": "political-change",
+      "sourceReason": "Political change"
+    },
+    "m-117": {
+      "name": "Prudenzio Mattana",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-118": {
+      "name": "Arnoldo Occhineri",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-119": {
+      "name": "Ciriaco Marchesi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-120": {
+      "name": "Tiberio Casadio",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-121": {
+      "name": "Carlo Navarra",
+      "endReason": "suicide",
+      "sourceReason": "Suicide"
+    },
+    "m-122": {
+      "name": "Davide Postini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-123": {
+      "name": "Carlo Vinnali",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-124": {
+      "name": "Oleg Mornintoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-125": {
+      "name": "Paolo Cartini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-126": {
+      "name": "Alessandro Arrisoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-127": {
+      "name": "Nico Vinnisoci",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-128": {
+      "name": "Felice Cobàra",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-129": {
+      "name": "Elezario Cobàra",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-130": {
+      "name": "Lucio Vinnisoci",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-131": {
+      "name": "Giacomo Parri",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-132": {
+      "name": "Silvio Parri",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-133": {
+      "name": "Giuseppe Carsoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-134": {
+      "name": "Giacomo Croce",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-135": {
+      "name": "Alessandro Croce",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-136": {
+      "name": "Giulio Croce",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-137": {
+      "name": "Gianni Vescovi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-138": {
+      "name": "Alessandro Masoni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-139": {
+      "name": "Giuseppe Bentivogli",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-140": {
+      "name": "Andrea Consoli",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-141": {
+      "name": "Filippo Turchi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-142": {
+      "name": "Omobono Campionesi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-143": {
+      "name": "Caio Vinti",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-144": {
+      "name": "Riccardo Anvisi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-145": {
+      "name": "Gaudenzio Donati",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-146": {
+      "name": "Giovanni Portinari",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-147": {
+      "name": "Giovanni Cercati",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-148": {
+      "name": "Orazio Balli",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-149": {
+      "name": "Michele Palini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-150": {
+      "name": "Dario Labanti",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-151": {
+      "name": "Carlo Federici",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-152": {
+      "name": "Nuccio Altanti",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-153": {
+      "name": "Pietro Agnesi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-154": {
+      "name": "Giobbe Arisini (il Demolitore)",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-155": {
+      "name": "Luigi Galli",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-156": {
+      "name": "Giuseppe Crescenti (l'Artista)",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-157": {
+      "name": "Andrea Galeri",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-158": {
+      "name": "Giacomo Stadeli",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-159": {
+      "name": "Gianni Pitini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-160": {
+      "name": "Cristiano Derasi",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-161": {
+      "name": "Luciano Vesti",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-162": {
+      "name": "Alessandro Pasini",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-163": {
+      "name": "Rocco Loggia",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-164": {
+      "name": "Andrea Delle Camelie",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-165": {
+      "name": "Teodoro Amada",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-166": {
+      "name": "Attilio Amada",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-167": {
+      "name": "Alessandro Castri",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-168": {
+      "name": "Gervasio Boni",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-169": {
+      "name": "Galeazzo Pirani",
+      "endReason": "death",
+      "sourceReason": "Died"
+    },
+    "m-170": {
+      "name": "Pietro Levanti",
+      "endReason": "incumbent",
+      "sourceReason": "Currently in office"
+    }
+  }
+}

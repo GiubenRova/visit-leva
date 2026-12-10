@@ -1283,3 +1283,22 @@ dialog::backdrop {
 .legal-reading { max-width:780px; margin:30px auto; font-size:1.02rem; line-height:1.75; }
 .legal-reading p { white-space:pre-wrap; }
 @media(max-width:620px) { .sport-masthead { align-items:flex-start; } .sport-tabs { gap:0 16px; } .sport-hall-row { gap:8px; grid-template-columns:minmax(135px,1.6fr) minmax(45px,1fr) 24px; } .legal-item { display:flex; justify-content:space-between; align-items:center; } .archive-table td,.archive-table th { padding:8px; } }
+
+/* v0.4.14 — city groups, honours, historical endings */
+.neighborhood-city { margin: 2.5rem 0 3rem; }
+.neighborhood-city + .neighborhood-city { border-top: 1px solid var(--line, #d9d9d9); padding-top: 2rem; }
+.neighborhood-city > h3 { margin-bottom: .25rem; font-size: 1.55rem; }
+.person-honours { display: block; color: #806b38; font-size: .9rem; margin: .2rem 0 .45rem; }
+.person-honours a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.ending-symbol { color: #555; font-size: .95em; margin-inline-start: .3em; white-space: nowrap; }
+.profile-status { margin: 0 0 .75rem; }
+.profile-status:empty { display: none; }
+.royal-person { display: flex; align-items: center; gap: .8rem; min-width: 0; }
+.royal-list-portrait { flex: 0 0 46px; height: 60px; background: #e8e5df; display: grid; place-items: center; overflow: hidden; }
+.royal-list-portrait img { width: 100%; height: 100%; object-fit: cover; }
+.ending-groups { margin: 1rem 0 3rem; }
+.ending-group { border-top: 1px solid var(--line, #d9d9d9); padding: .7rem 0; }
+.ending-group summary { cursor: pointer; font-weight: 600; }
+.ending-group summary span { float: right; font-variant-numeric: tabular-nums; }
+.ending-group .listrow { gap: 1rem; padding: .6rem .3rem; }
+@media(max-width:600px) { .royal-list-portrait { flex-basis: 36px; height: 48px; } .ending-group .listrow { flex-wrap: wrap; } }
